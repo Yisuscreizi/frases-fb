@@ -320,12 +320,14 @@ def render(idx, wav, out, thumb):
         th = bg[160:160 + H, 80:80 + W].copy()
         tim = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         dd = ImageDraw.Draw(tim)
-        g0 = seg_imgs[0][0].resize((900, 900), Image.LANCZOS)
-        tim.alpha_composite(g0, ((W - 900) // 2, 820))
         tg = pill(cfg['tag'], font(52), acc + (255,), (15, 15, 15, 255))
-        tim.alpha_composite(tg, ((W - tg.width) // 2, 180))
         bf = font(120)
         ls = wrap(title.upper(), bf, 980)
+        ytxt_end = 200 + tg.height + 40 + 138 * len(ls)
+        gs_ = max(560, min(900, 1820 - ytxt_end))
+        g0 = seg_imgs[0][0].resize((gs_, gs_), Image.LANCZOS)
+        tim.alpha_composite(g0, ((W - gs_) // 2, max(820, ytxt_end - 40)))
+        tim.alpha_composite(tg, ((W - tg.width) // 2, 180))
         y = 200 + tg.height + 40
         for i, ln in enumerate(ls):
             lw = bf.getlength(ln)
