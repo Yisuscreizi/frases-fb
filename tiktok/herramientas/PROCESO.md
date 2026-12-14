@@ -8,7 +8,7 @@ SOLO dos tipos de video, de la vida diaria y que le interesen a cualquiera:
 - **Datos curiosos del día a día**: cosas cotidianas que casi nadie sabe (carros, casa, cuerpo humano, comida, dinero, tecnología). Ejemplos: por qué no debes calentar el carro 10 minutos, qué significa cada luz del tablero, por qué el aguacate se pone negro, el truco para que no se empañe el parabrisas, qué pasa en tu cuerpo si dejas el azúcar.
 - Mezcla cada día: 2 "¿Qué pasaría si...?" + 1 dato curioso (o al revés). Rota los temas: carros/manejo, casa, cuerpo/salud, naturaleza/animales, dinero/tecnología.
 - Cuando el tema es de seguridad (frenos, agua, fuego, atragantamiento, picaduras), los pasos que digas tienen que salir de fuentes serias (Cruz Roja, protección civil, manuales de manejo, autoridades de salud). Búscalos con WebSearch y no inventes nada. Cierra con "en una emergencia llama al 911".
-- Nada de noticias, violencia, crimen ni política. No repitas temas que ya estén en `tiktok/` del repo.
+- Nada de noticias, violencia, crimen ni política. No repitas temas que ya estén en `tiktok/` del repo NI en las carpetas de `C:\Users\Eduardo Aguilera\Downloads\Videos` (míralas con device_list_dir: el usuario ya tiene videos de llantas que truenan, sin frenos, carro al agua, acelerador pegado, luces del tablero, líneas de carretera, números de llanta, semáforo, gasolina, aviones, barcos, la Luna, etc.).
 - Estilo de escenas: bg "news" o "nature" para la vida diaria, "stars" solo para temas de espacio. Tag: "🤯 ¿QUÉ PASARÍA SI...?" o "💡 DATO CURIOSO".
 
 ## 2. Guiones
