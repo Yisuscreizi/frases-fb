@@ -2,11 +2,14 @@
 
 Todo en español (México). Videos verticales 1080x1920, de 63 a 75 s (TikTok solo paga videos de 1 minuto o más).
 
-## 1. Temas
-- Busca en la web lo más viral de HOY en TikTok y en noticias (México / mundo): noticias impactantes, gaming, ciencia, curiosidades.
-- Mezcla 1 o 2 noticias del momento con 1 o 2 de "¿Qué pasaría si...?".
-- No repitas temas que ya estén en `tiktok/` del repo.
-- No uses temas de violencia, crimen, narco ni política partidista.
+## 1. Temas (nicho de la cuenta, pedido por el usuario el 14-dic-2026)
+SOLO dos tipos de video, de la vida diaria y que le interesen a cualquiera:
+- **"¿Qué pasaría si...?" de la vida diaria**: situaciones reales que le pueden pasar a cualquiera y qué hacer. Ejemplos: si te quedas sin frenos en la carretera, si tu carro cae a un canal o al agua, si se te poncha una llanta a alta velocidad, si te quedas encerrado en un elevador, si te pica un alacrán, si te cae un rayo cerca, si se incendia tu cocina, si te atragantas comiendo solo, si te quedas sin gasolina en la carretera, si tu celular se moja, si no duermes en 3 días, si tomas solo refresco un mes, si te pierdes en el desierto, si te arrastra una corriente en el mar.
+- **Datos curiosos del día a día**: cosas cotidianas que casi nadie sabe (carros, casa, cuerpo humano, comida, dinero, tecnología). Ejemplos: por qué no debes calentar el carro 10 minutos, qué significa cada luz del tablero, por qué el aguacate se pone negro, el truco para que no se empañe el parabrisas, qué pasa en tu cuerpo si dejas el azúcar.
+- Mezcla cada día: 2 "¿Qué pasaría si...?" + 1 dato curioso (o al revés). Rota los temas: carros/manejo, casa, cuerpo/salud, naturaleza/animales, dinero/tecnología.
+- Cuando el tema es de seguridad (frenos, agua, fuego, atragantamiento, picaduras), los pasos que digas tienen que salir de fuentes serias (Cruz Roja, protección civil, manuales de manejo, autoridades de salud). Búscalos con WebSearch y no inventes nada. Cierra con "en una emergencia llama al 911".
+- Nada de noticias, violencia, crimen ni política. No repitas temas que ya estén en `tiktok/` del repo.
+- Estilo de escenas: bg "news" o "nature" para la vida diaria, "stars" solo para temas de espacio. Tag: "🤯 ¿QUÉ PASARÍA SI...?" o "💡 DATO CURIOSO".
 
 ## 2. Guiones
 - De 175 a 190 palabras cada uno. Primera frase = gancho fuerte. Cierre = pregunta para comentarios o "sígueme".
