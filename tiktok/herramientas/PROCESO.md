@@ -36,4 +36,5 @@ Crea `proyecto.json` con el formato de `ejemplo_proyecto.json`: slug, titulo, gu
   - texto = descripción corta + 7 u 8 hashtags
   - tiktokData.title = título, isAigc = true
   - En la MISMA publicación agrega YouTube (canal laloplus, ya conectado en la marca): providers [tiktok, youtube] y youtubeData {title: título + " #shorts", type "short", privacy "public", madeForKids false, isAiGeneratedContent true, category (EDUCATION, SCIENCE_TECHNOLOGY o AUTOS_VEHICLES según el tema), tags: 5 palabras clave}.
+  - Y también Facebook (página Josbel Reacciona, ya conectada en la marca): agrega {network: facebook} a providers y facebookData {type: "REEL", title: título}. Así cada video sale a la misma hora en TikTok, YouTube y Facebook.
 - Deja una copia en la carpeta del día en la PC: video, miniatura y titulo_y_descripcion.txt.
