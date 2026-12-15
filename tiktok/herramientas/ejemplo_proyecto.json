@@ -66,7 +66,20 @@
     "🤍",
     "DESCANSA, PUNCH"
    ]
-  ]
+  ],
+  "portada": {
+   "escena": {
+    "preset": "calle",
+    "hora": "tarde",
+    "colores": [
+     "blanco"
+    ]
+   },
+   "kicker": "Noticia · Japón",
+   "linea1": "Adiós a",
+   "linea2": "Punch",
+   "franja": "El mono del peluche"
+  }
  },
  {
   "slug": "02_GTA_6_arraso_en_The_Game_Awards",

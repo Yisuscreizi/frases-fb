@@ -20,13 +20,25 @@ SOLO dos tipos de video, de la vida diaria y que le interesen a cualquiera:
 Crea `proyecto.json` con el formato de `ejemplo_proyecto.json`: slug, titulo, guion, tag, bg (news | stars | nature), c1, c2, acc (colores RGB) y seg.
 `seg` es una lista de 8 a 10 escenas [palabra_que_la_activa, emoji, TEXTO CORTO EN MAYÚSCULAS]. La primera escena lleva palabra "". Cada palabra tiene que aparecer en el guion y en orden.
 
+### Portada 3D (obligatoria, pedida por el usuario el 14-dic-2026: estilo de la página "Mundo Motor")
+Cada video del proyecto.json lleva un campo `portada`:
+```
+"portada": {"escena": {"preset": "carretera", "hora": "tarde", "lluvia": true, "colores": ["azul","rojo"], "extra": ["agua"]},
+            "kicker": "Sin pánico · Frenos", "linea1": "Te quedaste", "linea2": "sin frenos", "franja": "Haz esto en 10 segundos"}
+```
+- render.py la arma sola con `escena3d.py` (Blender, `pip install bpy --break-system-packages`, ~1-2 min por escena) y `portada.py`, la guarda como miniatura y la pone como el primer medio segundo del video (así TikTok, Reels y Shorts la muestran de portada).
+- Presets de escena: `calle` (ciudad con edificios), `carretera` (campo y cerros), `estacionamiento`, `elevador`, `cocina` (con extra `fuego`). Opciones: hora dia|tarde|noche, lluvia true/false, colores de los carros (azul, rojo, blanco, gris, amarillo, negro, verde, naranja; el 2.º color pone otro carro atrás), tipo sedan|suv, extra: semaforo, camion, humo (carro recalentado), agua (charco), conos.
+- Elige la escena que mejor cuente el tema. Si el tema no tiene preset, usa el más cercano (casi todo lo de carros va en calle o carretera).
+- Textos: kicker corto ("Sin pánico · Tema", "¿Qué harías? · Tema", "Dato curioso · Tema"); linea1 blanca de 2-3 palabras; linea2 amarilla de 2-3 palabras (lo más llamativo); franja = promesa corta ("Haz esto antes de parar", "Nunca hagas esto").
+- Revisa la miniatura y el primer cuadro antes de publicar.
+
 ## 4. Voz (en la PC del usuario, gratis)
 - Escribe `guiones_voz.json` (lista de los guiones) y `GENERAR_VOCES.bat` en `C:\Users\Eduardo Aguilera\Downloads\Videos\TikTok_Virales\AAAA-MM-DD\` con device_commit_files. Usa el .bat de esta carpeta, cambiando la ruta DST a esa carpeta del día.
 - Ejecútalo con computer use: abre el Explorador de archivos, navega a esa carpeta y haz doble clic en GENERAR_VOCES.bat.
 - Revisa con device_list_dir hasta que aparezca `voz\LISTO.txt` (unos 100 s por video). Sube los wav con device_stage_files.
 
 ## 5. Render (en la nube)
-`python3 render.py proyecto.json N voz_(N-1).wav video.mp4 miniatura.jpg` (pip: soundfile, opencv, pillow). Revisa 2 o 3 cuadros de cada video.
+`python3 render.py proyecto.json N voz_(N-1).wav video.mp4 miniatura.jpg` (pip: soundfile, opencv, pillow, bpy). Revisa 2 o 3 cuadros de cada video.
 
 ## 6. Publicar
 - Copia el mp4 y el jpg a `tiktok/` del repo (Yisuscreizi/frases-fb) con el nombre del slug, haz commit y push.

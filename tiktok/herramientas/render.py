@@ -227,6 +227,19 @@ def render(idx, wav, out, thumb):
             st = 0.0
         segs.append((st, e, c))
     bg = make_bg(cfg, idx)
+    cover = None
+    if v.get('portada'):
+        pv = v['portada']
+        here = os.path.dirname(os.path.abspath(__file__))
+        esc = os.path.splitext(thumb)[0] + '_escena.png'
+        ej = dict(pv.get('escena', {})); ej.setdefault('samples', 20)
+        subprocess.run([sys.executable, os.path.join(here, 'escena3d.py'), json.dumps(ej), esc], check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        sys.path.insert(0, here)
+        from portada import portada
+        portada(esc, thumb, pv['kicker'], pv['linea1'], pv['linea2'], pv['franja'], pv.get('marca', 'lalo tv'))
+        cover = cv2.imread(thumb)
+    NCOV = int(0.5 * FPS) if cover is not None else 0
     # capa superior fija
     top = Image.new('RGBA', (W, 560), (0, 0, 0, 0))
     d = ImageDraw.Draw(top)
@@ -263,16 +276,18 @@ def render(idx, wav, out, thumb):
     parts = [[rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(1.5, 4), rnd.uniform(15, 60)] for _ in range(45)]
     pcol = tuple(int(v) for v in acc[::-1])
 
-    nfr = int(math.ceil((dur + 0.6) * FPS))
+    nfr = int(math.ceil((dur + 0.6) * FPS)) + NCOV
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}',
                            '-r', str(FPS), '-i', '-', '-i', wav, '-i', PAD,
-                           '-filter_complex', '[1:a]volume=1.0,apad=pad_dur=0.6[v];[2:a]volume=0.10[m];[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]',
+                           '-filter_complex', '[1:a]volume=1.0,adelay=' + str(int(NCOV * 1000 / FPS)) + ':all=1,apad=pad_dur=0.6[v];[2:a]volume=0.10[m];[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]',
                            '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
                            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out],
                           stdin=subprocess.PIPE)
     lay_cache = {}
     for fi in range(nfr):
-        t = fi / FPS
+        if fi < NCOV:
+            ff.stdin.write(cover.tobytes()); continue
+        t = (fi - NCOV) / FPS
         ox = int(80 + 70 * math.sin(t * 0.21))
         oy = int(160 + 150 * math.sin(t * 0.13 + 1))
         frame = bg[oy:oy + H, ox:ox + W].copy()
@@ -316,7 +331,7 @@ def render(idx, wav, out, thumb):
             pass
     ff.stdin.close(); ff.wait()
     # miniatura
-    if thumb:
+    if thumb and cover is None:
         th = bg[160:160 + H, 80:80 + W].copy()
         tim = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         dd = ImageDraw.Draw(tim)
