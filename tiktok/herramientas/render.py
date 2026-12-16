@@ -220,12 +220,49 @@ def render(idx, wav, out, thumb):
     nw = [norm(w) for w in words]
     # segmentos visuales
     segs, pos = [], 0
-    for trig, e, c in cfg['seg']:
+    seg_esc = []
+    for item in cfg['seg']:
+        trig, e, c = item[0], item[1], item[2]
+        seg_esc.append(item[3] if len(item) > 3 else None)
         if trig:
             k = nw.index(norm(trig), pos); pos = k + 1; st = times[k][0]
         else:
             st = 0.0
         segs.append((st, e, c))
+    # escenas 3D por segmento (se renderizan de 2 en 2)
+    here_ = os.path.dirname(os.path.abspath(__file__))
+    esc_img = [None] * len(segs)
+    jobs = []
+    for i, ej in enumerate(seg_esc):
+        if ej:
+            ej = dict(ej); ej.setdefault('samples', 14); ej.setdefault('seed', i + 1)
+            if ej.get('preset', 'calle') in ('calle', 'carretera'):
+                ej.setdefault('cam', [7.5, -9.5, 4.2]); ej.setdefault('mira', [-0.4, -1.8, -0.1])
+            pth = os.path.splitext(out)[0] + f'_seg{i:02d}.png'
+            jobs.append((i, pth, ej))
+    for a in range(0, len(jobs), 2):
+        procs = [(i, pth, subprocess.Popen([sys.executable, os.path.join(here_, 'escena3d.py'), json.dumps(ej), pth],
+                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)) for i, pth, ej in jobs[a:a + 2]]
+        for i, pth, p in procs:
+            p.wait()
+            im = cv2.imread(pth)
+            if im is not None:
+                esc_img[i] = cv2.resize(im, (int(W * 1.1), int(H * 1.1)), interpolation=cv2.INTER_AREA)
+    seg_end = [segs[i + 1][0] if i + 1 < len(segs) else dur + 0.6 for i in range(len(segs))]
+    yy = np.linspace(0, 1, H)[:, None]
+    shade = np.clip(1 - 0.55 * np.clip((0.3 - yy) / 0.3, 0, 1) - 0.6 * np.clip((yy - 0.55) / 0.3, 0, 1), 0.3, 1)
+    shade = np.repeat((shade * 255).astype(np.uint8)[:, :, None], W, axis=1).repeat(3, axis=2)
+
+    def escena_frame(i, t):
+        img = esc_img[i]; d0 = max(0.5, seg_end[i] - segs[i][0])
+        p = min(1, max(0, (t - segs[i][0]) / d0))
+        k = 1.0 - 0.09 * p
+        bw, bh = img.shape[1], img.shape[0]
+        cw, ch = int(bw * k / 1.1 * 1.0), int(bh * k / 1.1)
+        cw, ch = max(W // 2, int(W * k * 1.0)), max(H // 2, int(H * k))
+        x0 = (bw - cw) // 2 + int((i % 2 * 2 - 1) * 20 * p); y0 = (bh - ch) // 2
+        crop = img[y0:y0 + ch, x0:x0 + cw]
+        return cv2.resize(crop, (W, H), interpolation=cv2.INTER_LINEAR)
     bg = make_bg(cfg, idx)
     cover = None
     if v.get('portada'):
@@ -290,8 +327,17 @@ def render(idx, wav, out, thumb):
         t = (fi - NCOV) / FPS
         ox = int(80 + 70 * math.sin(t * 0.21))
         oy = int(160 + 150 * math.sin(t * 0.13 + 1))
-        frame = bg[oy:oy + H, ox:ox + W].copy()
-        for p in parts:
+        si = max(i for i, s_ in enumerate(segs) if s_[0] <= t + 1e-6)
+        if esc_img[si] is not None:
+            frame = escena_frame(si, t)
+            lt0 = t - segs[si][0]
+            if lt0 < 0.3 and si > 0 and esc_img[si - 1] is not None:
+                frame = cv2.addWeighted(escena_frame(si - 1, t), 1 - lt0 / 0.3, frame, lt0 / 0.3, 0)
+            frame = cv2.multiply(frame, shade, scale=1 / 255.0)
+            con_esc = True
+        else:
+            frame = bg[oy:oy + H, ox:ox + W].copy(); con_esc = False
+        for p in (parts if not con_esc else []):
             p[1] -= p[3] / FPS
             if p[1] < -10: p[1] = H + 10; p[0] = rnd.uniform(0, W)
             cv2.circle(frame, (int(p[0] + 12 * math.sin(t + p[3])), int(p[1])), int(p[2]), pcol, -1, cv2.LINE_AA)
@@ -302,7 +348,8 @@ def render(idx, wav, out, thumb):
         glow, cp = seg_imgs[si]
         s = 0.55 + 0.45 * back(lt / 0.45)
         s *= 1 + 0.03 * math.sin(t * 2.2)
-        blend_scaled(frame, glow, W / 2, 880 + 14 * math.sin(t * 1.7), s)
+        if not con_esc:
+            blend_scaled(frame, glow, W / 2, 880 + 14 * math.sin(t * 1.7), s)
         cs = back((lt - 0.12) / 0.4)
         if cs > 0:
             key = ('c', si)

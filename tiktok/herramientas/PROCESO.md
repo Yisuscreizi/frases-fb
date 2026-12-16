@@ -20,6 +20,12 @@ SOLO dos tipos de video, de la vida diaria y que le interesen a cualquiera:
 Crea `proyecto.json` con el formato de `ejemplo_proyecto.json`: slug, titulo, guion, tag, bg (news | stars | nature), c1, c2, acc (colores RGB) y seg.
 `seg` es una lista de 8 a 10 escenas [palabra_que_la_activa, emoji, TEXTO CORTO EN MAYÚSCULAS]. La primera escena lleva palabra "". Cada palabra tiene que aparecer en el guion y en orden.
 
+### Escenas 3D en TODO el video (pedido del usuario el 16-dic-2026: los videos con iconos no retenían)
+Cada elemento de `seg` lleva un 4.º valor con su escena 3D: `["bombea", "🔁", "BOMBEA EL FRENO", {"preset": "carretera", "hora": "noche", "colores": ["azul"], "extra": ["conos"]}]`.
+- Cambia algo en cada escena (preset, hora, lluvia, colores, extra o cámara con "cam"/"mira") para que el video no se vea igual todo el tiempo, pero que cuente la historia (ej. carro que se recalienta → extra humo; lluvia → lluvia true + agua).
+- render.py las hace de 2 en 2 (~40 s cada una), con zoom lento y transición suave. Un video de 9 escenas tarda ~4-5 min.
+- Si un segmento no lleva escena, sale el fondo viejo con el emoji (evítalo).
+
 ### Portada 3D (obligatoria, pedida por el usuario el 14-dic-2026: estilo de la página "Mundo Motor")
 Cada video del proyecto.json lleva un campo `portada`:
 ```
