@@ -213,6 +213,16 @@ def person(ctx, x, y, s=1.0, body='#2b6cb0', hat=None, mood='normal', talk=False
     elif hat == 'hard':
         ctx.arc(0, hy - 30, 82, math.pi, 2 * math.pi); fill_stroke(ctx, rgb('#f2c94c'), 5)
         rrect(ctx, -95, hy - 38, 190, 18, 9); fill_stroke(ctx, rgb('#f2c94c'), 4)
+    elif hat == 'lady':
+        ctx.save(); ctx.translate(0, hy - 55); ctx.scale(1.0, 0.28); ctx.arc(0, 0, 120, 0, 2 * math.pi); ctx.restore(); fill_stroke(ctx, rgb('#6a4c93'), 5)
+        ctx.arc(0, hy - 70, 62, math.pi, 2 * math.pi); fill_stroke(ctx, rgb('#6a4c93'), 5)
+        ctx.arc(45, hy - 85, 16, 0, 2 * math.pi); fill_stroke(ctx, rgb('#ff8fab'), 3)
+        ctx.arc(-70, hy + 10, 24, 0, 2 * math.pi); ctx.set_source_rgb(0.35, 0.2, 0.1); ctx.fill()
+    elif hat == 'girl':
+        ctx.arc(0, hy - 20, 80, math.pi * 1.05, math.pi * 1.95); ctx.set_source_rgb(0.45, 0.25, 0.1); ctx.set_line_width(26); ctx.stroke()
+        for sx in (-1, 1):
+            ctx.arc(sx * 85, hy - 10, 26, 0, 2 * math.pi); ctx.set_source_rgb(0.45, 0.25, 0.1); ctx.fill()
+            ctx.arc(sx * 70, hy - 40, 10, 0, 2 * math.pi); ctx.set_source_rgb(*rgb('#ff4d6d')); ctx.fill()
     elif hat == 'glasses':
         for sx in (-1, 1):
             ctx.arc(ex * sx + 8, hy - 8, 19, 0, 2 * math.pi); ctx.set_source_rgb(*OUT); ctx.set_line_width(4); ctx.stroke()
@@ -594,3 +604,80 @@ def render_video(G, S, SCENES, OUT, THUMB, booms=(), pops=(), sub_y=1530, no_sub
     if ff:
         ff.stdin.close(); ff.wait()
         if ff.returncode == 0: os.replace(tmp, OUT); print('OK', OUT)
+
+
+def snow(ctx, t, n=60, a=0.9):
+    for i in range(n):
+        x = (i * 173 + math.sin(t + i) * 30) % W
+        y = (i * 97 + t * (120 + (i % 5) * 30)) % H
+        ctx.arc(x, y, 5 + i % 4, 0, 2 * math.pi); ctx.set_source_rgba(1, 1, 1, a); ctx.fill()
+
+
+def tram(ctx, x, y, s, t, col='#2a9d8f', snowy=0.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.set_source_rgb(*OUT); ctx.set_line_width(6); ctx.move_to(-100, -470); ctx.line_to(-40, -600); ctx.stroke()
+    rrect(ctx, -330, -470, 660, 380, 40); fill_stroke(ctx, rgb(col), 7)
+    for k in range(4):
+        ctx.rectangle(-290 + k * 150, -420, 120, 140); fill_stroke(ctx, rgb('#cfe8ff'), 5)
+        if snowy > 0:
+            ctx.rectangle(-290 + k * 150, -420 + 140 * (1 - snowy), 120, 140 * snowy); ctx.set_source_rgba(1, 1, 1, 0.95); ctx.fill()
+    ctx.rectangle(-330, -150, 660, 30); ctx.set_source_rgb(*rgb('#e9c46a')); ctx.fill()
+    wheel(ctx, -200, -70, 50, t); wheel(ctx, 200, -70, 50, t)
+    ctx.restore()
+
+
+def windshield(ctx, x, y, w, h, snowy, wiper_ang=None):
+    """parabrisas visto desde adentro con nieve y pluma."""
+    rrect(ctx, x - w / 2, y - h / 2, w, h, 50); fill_stroke(ctx, rgb('#bfe3ff'), 12)
+    if snowy > 0:
+        ctx.save(); rrect(ctx, x - w / 2, y - h / 2, w, h, 50); ctx.clip()
+        ctx.rectangle(x - w / 2, y - h / 2, w, h); ctx.set_source_rgba(1, 1, 1, 0.9 * snowy); ctx.fill()
+        if wiper_ang is not None:  # zona limpia en abanico
+            ctx.move_to(x, y + h / 2); ctx.arc(x, y + h / 2, h * 0.95, math.pi + 0.15, math.pi + 0.15 + (wiper_ang + 1) / 2 * (math.pi - 0.3))
+            ctx.close_path(); ctx.set_source_rgb(*rgb('#bfe3ff')); ctx.fill()
+        ctx.restore()
+    if wiper_ang is not None:
+        a = math.pi + 0.15 + (wiper_ang + 1) / 2 * (math.pi - 0.3)
+        ctx.move_to(x, y + h / 2); ctx.line_to(x + h * 0.95 * math.cos(a), y + h / 2 + h * 0.95 * math.sin(a))
+        ctx.set_source_rgb(*OUT); ctx.set_line_width(16); ctx.stroke()
+
+
+def airbag(ctx, x, y, p, s=1.0):
+    if p <= 0: return
+    r = 170 * ease(min(1, p * 2)) * s
+    ctx.save(); ctx.translate(x, y); ctx.scale(1, 0.85)
+    ctx.arc(0, 0, r, 0, 2 * math.pi); ctx.restore(); fill_stroke(ctx, (0.97, 0.97, 0.97), 6)
+
+
+def torpedo(ctx, x, y, s, p=0.0):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -300, -60, 560, 120, 60); fill_stroke(ctx, rgb('#6c757d'), 6)
+    ctx.move_to(260, -60); ctx.line_to(330, -100); ctx.line_to(330, 100); ctx.line_to(260, 60); ctx.close_path(); fill_stroke(ctx, rgb('#495057'), 5)
+    if p > 0:  # lona que sale volando
+        yy = -120 - ease(min(1, p)) * 500
+        ctx.move_to(-280, yy); ctx.curve_to(-100, yy - 80, 100, yy - 80, 240, yy); ctx.curve_to(100, yy + 40, -100, yy + 40, -280, yy)
+        fill_stroke(ctx, rgb('#d4a373'), 5)
+        for k in range(6):
+            ctx.move_to(-200 + k * 80, -70); ctx.line_to(-200 + k * 80, -70 - 200 * ease(min(1, p)))
+        ctx.set_source_rgba(1, 1, 1, 0.7 * (1 - min(1, p))); ctx.set_line_width(8); ctx.stroke()
+    ctx.restore()
+
+
+def rock(ctx, x, y, s):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.move_to(-120, 0); ctx.line_to(-90, -110); ctx.line_to(10, -150); ctx.line_to(110, -90); ctx.line_to(130, 0); ctx.close_path()
+    fill_stroke(ctx, rgb('#8d8d8d'), 6); ctx.restore()
+
+
+def firetruck(ctx, x, y, s, t):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -320, -230, 640, 150, 20); fill_stroke(ctx, RED, 6)
+    rrect(ctx, 150, -330, 170, 110, 16); fill_stroke(ctx, RED, 6)
+    ctx.rectangle(180, -310, 110, 60); fill_stroke(ctx, rgb('#cfe8ff'), 4)
+    ctx.set_source_rgb(0.85, 0.85, 0.85); ctx.set_line_width(10)
+    ctx.move_to(-280, -260); ctx.line_to(120, -260); ctx.stroke()
+    for k in range(8): ctx.move_to(-270 + k * 50, -260); ctx.line_to(-270 + k * 50, -240)
+    ctx.stroke()
+    lamp(ctx, 230, -350, 18, RED if int(t * 6) % 2 else rgb('#3a86ff'), True)
+    wheel(ctx, -200, -70, 60, t); wheel(ctx, 200, -70, 60, t)
+    ctx.restore()
