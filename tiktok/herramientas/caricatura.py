@@ -406,6 +406,7 @@ class Guion:
         self.times = [(a + delay, b + delay) for a, b in R.align(self.words, R.speech_regions(wav, self.dur))]
         self.n = [R.norm(w) for w in self.words]
         self.delay = delay
+        self.wav = wav
 
     def at(self, palabra, k=1, after=0):
         """tiempo en que se dice la k-ésima aparición de 'palabra' (normalizada, puede ser 'a b')."""
@@ -416,3 +417,180 @@ class Guion:
                 c += 1
                 if c == k: return self.times[i][0] + after
         raise KeyError(palabra)
+
+
+# ---------- piezas extra ----------
+def benz(ctx, x, y, s, t, col='#2b2d42', driver=True):
+    """carro de 1896 (tipo Benz): ruedas grandes de rayos, asiento alto, sin techo."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    vib = math.sin(t * 50) * 3
+    ctx.translate(0, vib)
+    rrect(ctx, -170, -200, 300, 70, 14); fill_stroke(ctx, rgb(col), 6)
+    rrect(ctx, -150, -290, 120, 95, 18); fill_stroke(ctx, rgb('#7a2e2e'), 6)  # asiento
+    ctx.set_source_rgb(*OUT); ctx.set_line_width(8); ctx.move_to(90, -200); ctx.line_to(60, -330); ctx.stroke()
+    ctx.arc(60, -335, 14, 0, 2 * math.pi); fill_stroke(ctx, (0.3, 0.3, 0.3), 4)
+    if driver:
+        ctx.restore(); ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.translate(0, vib)
+        person(ctx, -80, -190, 0.62, '#4a4e69', 'top', 'happy', t=t, seed=11)
+    wheel(ctx, -130, -90, 95, t); wheel(ctx, 150, -70, 65, t)
+    for k in range(3):  # humo
+        a = (t * 1.5 + k / 3) % 1
+        ctx.arc(-230 - a * 160, -150 - a * 60, 20 + 40 * a, 0, 2 * math.pi); ctx.set_source_rgba(0.55, 0.55, 0.58, 0.7 * (1 - a)); ctx.fill()
+    ctx.restore()
+
+
+def bike_cop(ctx, x, y, s, t, sweat=False):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    a = t * 9
+    wheel(ctx, -130, -70, 70, t * 1.5); wheel(ctx, 130, -70, 70, t * 1.5)
+    ctx.set_source_rgb(*rgb('#1d3557')); ctx.set_line_width(12)
+    ctx.move_to(-130, -70); ctx.line_to(-20, -70); ctx.line_to(60, -190); ctx.line_to(-60, -190); ctx.close_path()
+    ctx.move_to(60, -190); ctx.line_to(130, -70); ctx.move_to(60, -190); ctx.line_to(80, -240); ctx.stroke()
+    person(ctx, -40, -60, 0.75, '#1c2a4a', 'police', 'shock' if sweat else 'normal', t=t, seed=12)
+    if sweat:
+        for k in range(3):
+            q = (t * 2 + k / 3) % 1
+            ctx.save(); ctx.translate(30 + 40 * k, -420 + q * 120); ctx.scale(0.7, 1); ctx.arc(0, 0, 12, 0, 2 * math.pi); ctx.restore()
+            ctx.set_source_rgba(0.4, 0.7, 1, 1 - q); ctx.fill()
+    ctx.restore()
+
+
+def speed_sign(ctx, x, y, s, num, p=1.0):
+    if p <= 0: return
+    ctx.save(); ctx.translate(x, y); ctx.scale(s * pop(p), s * pop(p))
+    ctx.rectangle(-12, 0, 24, 380); fill_stroke(ctx, (0.6, 0.6, 0.62), 4)
+    ctx.arc(0, 0, 150, 0, 2 * math.pi); fill_stroke(ctx, RED, 5)
+    ctx.arc(0, 0, 115, 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.fill()
+    ts = text_surf(str(num), 130, fill=(20, 20, 20), stroke=0)
+    ctx.set_source_surface(ts, -ts.get_width() / 2, -ts.get_height() / 2 - 15); ctx.paint()
+    us = text_surf('km/h', 34, fill=(20, 20, 20), stroke=0)
+    ctx.set_source_surface(us, -us.get_width() / 2, 50); ctx.paint()
+    ctx.restore()
+
+
+def gauge(ctx, x, y, r, val, vmax, label='km/h', p=1.0):
+    if p <= 0: return
+    ctx.save(); ctx.translate(x, y); ctx.scale(pop(p), pop(p))
+    ctx.arc(0, 0, r, 0, 2 * math.pi); fill_stroke(ctx, rgb('#1d1d22'), 8, (1, 1, 1))
+    for k in range(11):
+        a = math.pi * 0.75 + k / 10 * math.pi * 1.5
+        ctx.move_to(r * 0.8 * math.cos(a), r * 0.8 * math.sin(a)); ctx.line_to(r * 0.92 * math.cos(a), r * 0.92 * math.sin(a))
+    ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(6); ctx.stroke()
+    a = math.pi * 0.75 + min(1, val / vmax) * math.pi * 1.5
+    ctx.move_to(0, 0); ctx.line_to(r * 0.78 * math.cos(a), r * 0.78 * math.sin(a)); ctx.set_source_rgb(*RED); ctx.set_line_width(12); ctx.stroke()
+    ctx.arc(0, 0, 18, 0, 2 * math.pi); ctx.set_source_rgb(*RED); ctx.fill()
+    ts = text_surf(f'{int(val)}', int(r * 0.55)); ctx.set_source_surface(ts, -ts.get_width() / 2, r * 0.15); ctx.paint()
+    ls = text_surf(label, int(r * 0.18), stroke=0); ctx.set_source_surface(ls, -ls.get_width() / 2, r * 0.62); ctx.paint()
+    ctx.restore()
+
+
+def item_row(ctx, x, y, emoji, txt, p, w=880, col='#ffffff'):
+    if p <= 0: return
+    ctx.save(); ctx.translate(x + (1 - ease(p)) * 700, y)
+    rrect(ctx, -w / 2, -60, w, 120, 30); fill_stroke(ctx, rgb(col), 6)
+    paint_img(ctx, emoji_surf(emoji, 80), -w / 2 + 75, 0)
+    ts = text_surf(txt, 50, fill=(20, 20, 20), stroke=0, maxw=w - 180)
+    ctx.set_source_surface(ts, -w / 2 + 140, -ts.get_height() / 2); ctx.paint()
+    ctx.restore()
+
+
+def seat_person(ctx, x, y, s, t, belt=0.0, lap=False, mood='normal', body='#2b6cb0'):
+    """persona sentada de lado en un asiento (vista lateral); belt 0..1 dibuja el cinturón de 3 puntos."""
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -170, -560, 90, 520, 40); fill_stroke(ctx, rgb('#5c4033'), 6)  # respaldo
+    rrect(ctx, -170, -120, 360, 90, 30); fill_stroke(ctx, rgb('#5c4033'), 6)  # asiento
+    ctx.set_source_rgb(*OUT); ctx.set_line_width(10)
+    ctx.move_to(60, -110); ctx.line_to(230, -110); ctx.line_to(230, 40); ctx.stroke()
+    person(ctx, -20, -10, 0.95, body, None, mood, t=t, seed=21)
+    if lap:
+        ctx.move_to(-110, -150); ctx.line_to(90, -150); ctx.set_source_rgb(*RED); ctx.set_line_width(22); ctx.stroke()
+    if belt > 0:
+        ctx.set_source_rgb(*RED); ctx.set_line_width(24); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        p1 = (-120, -520); p2 = (70, -150); p3 = (-120, -150)
+        q = min(1, belt * 2)
+        ctx.move_to(*p1); ctx.line_to(p1[0] + (p2[0] - p1[0]) * q, p1[1] + (p2[1] - p1[1]) * q); ctx.stroke()
+        if belt > 0.5:
+            q2 = (belt - 0.5) * 2
+            ctx.move_to(*p2); ctx.line_to(p2[0] + (p3[0] - p2[0]) * q2, p2[1]); ctx.stroke()
+            ctx.arc(p2[0], p2[1], 22, 0, 2 * math.pi); fill_stroke(ctx, (0.8, 0.8, 0.82), 4)
+        ctx.set_line_cap(cairo.LINE_CAP_BUTT)
+    rrect(ctx, -260, -125, 560, 260, 40); fill_stroke(ctx, rgb('#c1121f'), 7)  # puerta del carro
+    ctx.rectangle(-200, -80, 440, 14); ctx.set_source_rgb(0.55, 0.05, 0.1); ctx.fill()
+    rrect(ctx, 150, -40, 90, 26, 12); fill_stroke(ctx, (0.85, 0.85, 0.88), 4)
+    ctx.restore()
+
+
+def coins(ctx, x, y, n, t):
+    for k in range(n):
+        cx = x + ((k * 73) % 300) - 150; cy = y - (k // 4) * 50 - (k % 4) * 8
+        ctx.save(); ctx.translate(cx, cy); ctx.scale(1, 0.45); ctx.arc(0, 0, 60, 0, 2 * math.pi); ctx.restore()
+        fill_stroke(ctx, rgb('#f2c94c'), 5)
+
+
+# ---------- render genérico ----------
+def render_video(G, S, SCENES, OUT, THUMB, booms=(), pops=(), sub_y=1530, no_subs_last=True, music_vol=0.12):
+    import soundfile as sfw, cv2
+    TOTAL = S[-1] - 1
+    sub_l, g_end = [], []
+    for g in R.groups(G.words):
+        sub_l.append([(G.times[g[a]][0], R.rgba_to_layers(R.sub_img([G.words[j] for j in g], a, (255, 204, 0), R.font(76)))) for a in range(len(g))])
+        g_end.append(G.times[g[-1]][1] + 0.2)
+    sr = 44100; n = int(TOTAL * sr); fx = np.zeros(n, np.float32)
+    def add(t0, sig):
+        i0 = int(t0 * sr); L = min(len(sig), n - i0)
+        if L > 0 and i0 >= 0: fx[i0:i0 + L] += sig[:L]
+    q = np.arange(int(0.9 * sr)) / sr
+    boom = (np.sin(2 * np.pi * (55 - 25 * q) * q) + np.random.default_rng(1).standard_normal(len(q)) * 0.5) * np.exp(-q * 4.5)
+    qq = np.arange(int(0.12 * sr)) / sr
+    popf = np.sin(2 * np.pi * (500 + 1800 * qq) * qq) * np.exp(-qq * 30) * 0.35
+    whoosh = np.random.default_rng(2).standard_normal(int(0.35 * sr)) * np.hanning(int(0.35 * sr)) * 0.12
+    for b in booms: add(b, boom * 0.8)
+    for s in S[1:-1]: add(s - 0.12, whoosh)
+    for p in pops: add(p, popf)
+    base = os.path.splitext(OUT)[0]
+    sfw.write(base + '_fx.wav', np.stack([fx, fx], 1), sr)
+    tmp = base + '_tmp.mp4'
+    ONLY = os.environ.get('ONLY')
+    ff = None if ONLY else subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                       '-i', G.wav, '-stream_loop', '-1', '-i', R.PAD, '-i', base + '_fx.wav', '-filter_complex',
+                       f'[1:a]adelay={int(G.delay * 1000)}:all=1,apad[v];[2:a]volume={music_vol}[m];[v][m][3:a]amix=inputs=3:duration=longest:normalize=0,atrim=0:{TOTAL:.2f},alimiter=limit=0.95[a]',
+                       '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+                       '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-t', f'{TOTAL:.2f}', tmp], stdin=subprocess.PIPE)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    frames = [float(x) * FPS for x in ONLY.split(',')] if ONLY else range(int(TOTAL * FPS))
+    XF = 0.22
+    for fi in frames:
+        t = fi / FPS
+        si = max(k for k in range(len(S) - 1) if S[k] <= t)
+        ctx = cairo.Context(surf)
+        lt = t - S[si]
+        z = 1.0 + 0.05 * min(1, lt / max(0.5, S[si + 1] - S[si]))
+        shake = 0
+        for b in booms:
+            if 0 <= t - b < 0.5: shake = (1 - (t - b) / 0.5) * 22
+        ctx.save()
+        ctx.translate(W / 2 + math.sin(t * 57) * shake, H / 2 + math.cos(t * 43) * shake); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2)
+        if si > 0 and lt < XF:
+            off = W * (1 - ease(lt / XF))
+            ctx.save(); ctx.translate(off - W, 0); SCENES[si - 1](ctx, t, t - S[si - 1]); ctx.restore()
+            ctx.save(); ctx.translate(off, 0); SCENES[si](ctx, t, lt); ctx.restore()
+        else:
+            SCENES[si](ctx, t, lt)
+        ctx.restore()
+        for b in booms:
+            if 0 <= t - b < 0.12:
+                ctx.rectangle(0, 0, W, H); ctx.set_source_rgba(1, 1, 1, 0.8); ctx.fill()
+        surf.flush()
+        fr = np.ndarray((H, W, 4), np.uint8, surf.get_data()).copy()
+        gi = max([k for k, g in enumerate(sub_l) if g[0][0] <= t] or [-1])
+        if gi >= 0 and t < g_end[gi] + 0.4 and not (no_subs_last and si == len(SCENES) - 1):
+            aa = max([a for a, (s0, _) in enumerate(sub_l[gi]) if s0 <= t] or [0])
+            pre, inv = sub_l[gi][aa][1]
+            bgr = np.ascontiguousarray(fr[:, :, :3]); R.blend(bgr, (pre, inv), (W - pre.shape[1]) // 2, sub_y); fr[:, :, :3] = bgr
+        if ONLY:
+            cv2.imwrite(f'/tmp/sm_{t:.1f}.png', fr[:, :, :3]); continue
+        if fi == int(1.0 * FPS): cv2.imwrite(THUMB, fr[:, :, :3], [cv2.IMWRITE_JPEG_QUALITY, 92])
+        ff.stdin.write(fr.tobytes())
+    if ff:
+        ff.stdin.close(); ff.wait()
+        if ff.returncode == 0: os.replace(tmp, OUT); print('OK', OUT)
