@@ -10,6 +10,8 @@ Investiga con WebSearch y no inventes datos (fechas, cifras, nombres). Nada de n
 Temas ya hechos (no repetir): primer semáforo explotó; primera multa a 13 km/h; cinturón regalado (Volvo);
 limpiaparabrisas inventado por una mujer; bolsa de aire (Hetrick); primera atropellada (Bridget Driscoll).
 Ve agregando aquí cada tema nuevo que hagas.
+Guiones LISTOS pero SIN voz ni video (19 dic, no hubo acceso a las carpetas de la PC): `tiktok/pendientes/guiones_voz_2026-12-19.json`
+(Eno, el del alto que nunca manejó; Ley de la Bandera Roja PARTE 1; primer parquímetro). Úsalos primero y luego pásalos a "ya hechos".
 
 ## Guion (por video)
 OBLIGATORIO: el video final debe durar MÁS DE 65 segundos (TikTok solo paga videos de 1 minuto o más).
