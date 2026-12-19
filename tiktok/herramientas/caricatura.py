@@ -694,3 +694,64 @@ def parking_meter(ctx, x, y, s, t=0, expired=False):
         rrect(ctx, -50, -470, 100, 30, 6); fill_stroke(ctx, RED, 3)
     ctx.rectangle(-8, -440, 16, 30); ctx.set_source_rgb(*OUT); ctx.fill()
     ctx.restore()
+
+
+def racecar(ctx, x, y, s, t, col='#e63946', num='7'):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.move_to(-330, -70); ctx.line_to(-320, -140); ctx.line_to(-120, -160); ctx.line_to(-40, -230); ctx.line_to(80, -230)
+    ctx.line_to(150, -160); ctx.line_to(320, -130); ctx.line_to(340, -70); ctx.close_path(); fill_stroke(ctx, rgb(col), 6)
+    ctx.move_to(-20, -220); ctx.line_to(70, -220); ctx.line_to(120, -165); ctx.line_to(-80, -165); ctx.close_path(); fill_stroke(ctx, rgb('#cfe8ff'), 4)
+    ctx.arc(-200, -120, 34, 0, 2 * math.pi); fill_stroke(ctx, (1, 1, 1), 4)
+    ns = text_surf(num, 40, fill=(20, 20, 20), stroke=0); ctx.set_source_surface(ns, -200 - ns.get_width() / 2, -120 - ns.get_height() / 2); ctx.paint()
+    wheel(ctx, -200, -60, 58, t, False); wheel(ctx, 210, -60, 58, t, False)
+    ctx.restore()
+
+
+def tractor(ctx, x, y, s, t, col='#f2c94c'):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -60, -260, 300, 130, 18); fill_stroke(ctx, rgb(col), 6)
+    ctx.rectangle(-200, -380, 160, 220); fill_stroke(ctx, rgb(col), 6)
+    ctx.rectangle(-175, -355, 110, 110); fill_stroke(ctx, rgb('#cfe8ff'), 4)
+    ctx.rectangle(150, -330, 24, 80); fill_stroke(ctx, (0.25, 0.25, 0.25), 4)
+    wheel(ctx, -130, -120, 120, t); wheel(ctx, 200, -70, 70, t)
+    ctx.restore()
+
+
+def moto(ctx, x, y, s, t, col='#e63946', rider=True):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    wheel(ctx, -150, -70, 70, t); wheel(ctx, 160, -70, 70, t)
+    ctx.move_to(-150, -70); ctx.line_to(-40, -170); ctx.line_to(110, -170); ctx.line_to(160, -70)
+    ctx.set_source_rgb(*rgb(col)); ctx.set_line_width(18); ctx.stroke()
+    rrect(ctx, -60, -220, 150, 60, 25); fill_stroke(ctx, rgb(col), 5)
+    ctx.move_to(110, -170); ctx.line_to(140, -260); ctx.set_source_rgb(*OUT); ctx.set_line_width(8); ctx.stroke()
+    if rider: person(ctx, 0, -110, 0.55, '#3d405b', 'cap', 'happy', t=t, seed=7)
+    ctx.restore()
+
+
+def avion(ctx, x, y, s, t, col='#8d99ae'):
+    ctx.save(); ctx.translate(x, y + math.sin(t * 2) * 15); ctx.scale(s, s)
+    rrect(ctx, -280, -40, 520, 80, 40); fill_stroke(ctx, rgb(col), 6)
+    for dy in (-90, 60):
+        rrect(ctx, -90, dy, 200, 30, 10); fill_stroke(ctx, rgb(col), 5)
+    ctx.move_to(-280, -20); ctx.line_to(-330, -110); ctx.line_to(-250, -40); ctx.close_path(); fill_stroke(ctx, rgb(col), 5)
+    ctx.save(); ctx.translate(250, 0); ctx.scale(0.25, 1); ctx.arc(0, 0, 110, 0, 2 * math.pi); ctx.restore()
+    ctx.set_source_rgba(0.2, 0.2, 0.2, 0.5); ctx.fill()
+    paint_img(ctx, emoji_surf('🐎', 60), -60, -2)
+    ctx.restore()
+
+
+def truck(ctx, x, y, s, t, col='#8d6e63'):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -330, -330, 420, 250, 14); fill_stroke(ctx, rgb(col), 6)
+    rrect(ctx, 100, -270, 200, 190, 20); fill_stroke(ctx, rgb('#c1121f'), 6)
+    ctx.rectangle(150, -245, 110, 70); fill_stroke(ctx, rgb('#cfe8ff'), 4)
+    for wx in (-250, -120, 220): wheel(ctx, wx, -70, 60, t)
+    ctx.restore()
+
+
+def taxi(ctx, x, y, s, t, col='#ffcc00'):
+    oldcar(ctx, x, y, s, t, col=col)
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    rrect(ctx, -110, -360, 120, 40, 8); fill_stroke(ctx, (0.15, 0.15, 0.15), 4)
+    ts = text_surf('TAXI', 26, fill=(255, 204, 0), stroke=0); ctx.set_source_surface(ts, -50 - ts.get_width() / 2, -357); ctx.paint()
+    ctx.restore()
