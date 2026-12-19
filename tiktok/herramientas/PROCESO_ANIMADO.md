@@ -8,7 +8,8 @@ Historias REALES y sorprendentes del día a día, sobre todo carros, calles y tr
 "lo inventó… y lo regaló / no le creyeron", inventos, primeras veces, leyes absurdas. Gancho en la primera frase.
 Investiga con WebSearch y no inventes datos (fechas, cifras, nombres). Nada de noticias.
 Temas ya hechos (no repetir): primer semáforo explotó; primera multa a 13 km/h; cinturón regalado (Volvo);
-limpiaparabrisas inventado por una mujer; bolsa de aire (Hetrick); primera atropellada (Bridget Driscoll).
+limpiaparabrisas inventado por una mujer; bolsa de aire (Hetrick); primera atropellada (Bridget Driscoll); Bertha Benz se robó el primer carro; control de crucero inventado por un ciego (Ralph Teetor); el primer parquímetro (Oklahoma 1935).
+Ejemplo de script de 2 videos de más de 1 minuto: hoy19.py; de 1 video: bertha.py.
 Ve agregando aquí cada tema nuevo que hagas.
 Guiones LISTOS pero SIN voz ni video (19 dic, no hubo acceso a las carpetas de la PC): `tiktok/pendientes/guiones_voz_2026-12-19.json`
 (Eno, el del alto que nunca manejó; Ley de la Bandera Roja PARTE 1; primer parquímetro). Úsalos primero y luego pásalos a "ya hechos".
