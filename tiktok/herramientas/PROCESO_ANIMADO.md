@@ -12,7 +12,13 @@ limpiaparabrisas inventado por una mujer; bolsa de aire (Hetrick); primera atrop
 Ve agregando aquí cada tema nuevo que hagas.
 
 ## Guion (por video)
-120-150 palabras, español mexicano, frases cortas, una historia con giro. Termina con una pregunta + "Te leo en los comentarios."
+OBLIGATORIO: el video final debe durar MÁS DE 65 segundos (TikTok solo paga videos de 1 minuto o más).
+Eso son ~170-200 palabras con la voz de Eduardo; si el render sale de menos de 65 s, alarga el guion y repite la voz.
+Español mexicano, frases cortas, una historia con giro. Gancho fuerte en los primeros 2 segundos.
+Para ganar SEGUIDORES (no solo vistas): cada día, 1 de los 3 videos se divide en "PARTE 1" y la PARTE 2 sale al día
+siguiente; la parte 1 se corta en el momento más tenso y termina con "Sígueme para que no te pierdas la parte 2".
+Los otros 2 terminan con una pregunta + "Sígueme para más historias así". Pon "PARTE 1" en el título del video y del post.
+Mantén la cuenta en un solo tema (historias reales de carros, calles e inventos del día a día); nada de noticias ni temas sueltos.
 Las 3 historias van en un solo `guiones_voz.json` (lista de 3 textos).
 
 ## Voz (en la PC de Eduardo, Chatterbox)
