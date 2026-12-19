@@ -430,7 +430,7 @@ class Guion:
 
 
 # ---------- piezas extra ----------
-def benz(ctx, x, y, s, t, col='#2b2d42', driver=True):
+def benz(ctx, x, y, s, t, col='#2b2d42', driver=True, hat='top', body='#4a4e69'):
     """carro de 1896 (tipo Benz): ruedas grandes de rayos, asiento alto, sin techo."""
     ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
     vib = math.sin(t * 50) * 3
@@ -441,7 +441,7 @@ def benz(ctx, x, y, s, t, col='#2b2d42', driver=True):
     ctx.arc(60, -335, 14, 0, 2 * math.pi); fill_stroke(ctx, (0.3, 0.3, 0.3), 4)
     if driver:
         ctx.restore(); ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.translate(0, vib)
-        person(ctx, -80, -190, 0.62, '#4a4e69', 'top', 'happy', t=t, seed=11)
+        person(ctx, -80, -190, 0.62, body, hat, 'happy', t=t, seed=11)
     wheel(ctx, -130, -90, 95, t); wheel(ctx, 150, -70, 65, t)
     for k in range(3):  # humo
         a = (t * 1.5 + k / 3) % 1
