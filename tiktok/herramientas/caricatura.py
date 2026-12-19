@@ -681,3 +681,16 @@ def firetruck(ctx, x, y, s, t):
     lamp(ctx, 230, -350, 18, RED if int(t * 6) % 2 else rgb('#3a86ff'), True)
     wheel(ctx, -200, -70, 60, t); wheel(ctx, 200, -70, 60, t)
     ctx.restore()
+
+
+def parking_meter(ctx, x, y, s, t=0, expired=False):
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s)
+    ctx.rectangle(-14, -420, 28, 420); fill_stroke(ctx, (0.45, 0.45, 0.48), 4)
+    rrect(ctx, -75, -600, 150, 200, 50); fill_stroke(ctx, rgb('#3d405b'), 6)
+    ctx.arc(0, -510, 52, math.pi, 2 * math.pi); fill_stroke(ctx, (0.95, 0.95, 0.9), 4)
+    a = math.pi + (0.1 if expired else 0.2 + 0.6 * (0.5 + 0.5 * math.sin(t)))*math.pi
+    ctx.move_to(0, -510); ctx.line_to(45 * math.cos(a), -510 + 45 * math.sin(a)); ctx.set_source_rgb(*RED); ctx.set_line_width(6); ctx.stroke()
+    if expired:
+        rrect(ctx, -50, -470, 100, 30, 6); fill_stroke(ctx, RED, 3)
+    ctx.rectangle(-8, -440, 16, 30); ctx.set_source_rgb(*OUT); ctx.fill()
+    ctx.restore()
