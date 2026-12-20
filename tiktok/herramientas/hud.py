@@ -24,6 +24,12 @@ COL = {'rojo': (235, 50, 50), 'verde': (60, 220, 110), 'amarillo': (255, 204, 0)
 files = sorted(glob.glob(os.path.join(CD, 'clip_*.mp4')))
 N = len(files)
 seg = TOTAL / N
+import bisect
+if P.get('cortes') and len(P['cortes']) == N:
+    ST = [0.0] + [T(a) - 0.1 for a in P['cortes'][1:]]
+else:
+    ST = [k * seg for k in range(N)]
+EN = ST[1:] + [TOTAL]
 _cache = {}
 def load(i):
     if i in _cache: return _cache[i]
@@ -48,14 +54,16 @@ vig = cv2.merge([vig] * 3)
 sharp_k = np.array([[0, -0.5, 0], [-0.5, 3, -0.5], [0, -0.5, 0]], np.float32)
 
 def clip_frame(t):
-    i = min(N - 1, int(t / seg)); fr = load(i)
-    u = (t - i * seg) / seg  # estira el clip para llenar su segmento
+    i = max(0, bisect.bisect_right(ST, t) - 1); fr = load(i)
+    u = min(1, (t - ST[i]) / (EN[i] - ST[i]))  # estira el clip para llenar su segmento
     im = up(fr[min(len(fr) - 1, int(u * (len(fr) - 1)))])
+    m = cv2.resize(im, (54, 96)).mean()
+    if m < 70: im = cv2.convertScaleAbs(im, alpha=min(1.9, 70 / max(m, 1)), beta=4)
     z = 1.0 + 0.06 * u
     M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
     im = cv2.warpAffine(im, M, (W, H), borderMode=cv2.BORDER_REFLECT)
-    if i > 0 and t - i * seg < 0.25:  # destello en el corte
-        a = 1 - (t - i * seg) / 0.25
+    if i > 0 and t - ST[i] < 0.25:  # destello en el corte
+        a = 1 - (t - ST[i]) / 0.25
         im = cv2.addWeighted(im, 1 - 0.5 * a, np.full_like(im, 255), 0.5 * a, 0)
     return im
 
@@ -144,7 +152,7 @@ q2 = np.arange(int(0.9 * sr)) / sr
 boom = (np.sin(2 * np.pi * (52 - 22 * q2) * q2) + np.random.default_rng(1).standard_normal(len(q2)) * 0.4) * np.exp(-q2 * 4)
 whoosh = np.random.default_rng(3).standard_normal(int(0.4 * sr)) * np.hanning(int(0.4 * sr)) * 0.12
 hit = np.sin(2 * np.pi * 90 * q2[:int(0.4 * sr)]) * np.exp(-q2[:int(0.4 * sr)] * 9) * 0.6
-for k in range(1, N): add(k * seg - 0.15, whoosh)
+for k in range(1, N): add(ST[k] - 0.15, whoosh)
 for t0, _ in kws: add(t0, hit)
 for s in istart: add(s, ping)
 for a in P.get('booms', []): add(T(a), boom, 0.8)
