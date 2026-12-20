@@ -1,0 +1,103 @@
+{
+ "texto": "Un submarino nuclear puede pasar meses debajo del mar sin salir ni una sola vez. ¿Cómo lo hace? Vamos a armar el kit. Primero: el casco. Allá abajo el agua aplasta con una fuerza brutal, así que el submarino tiene un casco de acero grueso, en forma de tubo, que aguanta la presión sin doblarse. Segundo: cómo se hunde. Tiene unos tanques que se llenan de agua de mar para bajar, y cuando quiere subir, los vacía con aire a presión. Así flota o se hunde cuando quiere. Tercero: el motor. Adentro lleva un reactor nuclear que calienta agua. El vapor mueve una turbina, y la turbina mueve la hélice. Puede navegar años sin cargar combustible. Cuarto: el aire. No necesita subir a respirar. Usa electricidad para separar el agua de mar y sacar oxígeno, y también la convierte en agua para tomar. Quinto: los oídos. Debajo del agua casi no se ve nada, así que escucha. El sonar capta el ruido de barcos a kilómetros de distancia, mientras el submarino trata de hacer el menor ruido posible. Lo único que lo obliga a regresar… es que se le acabe la comida. ¿Tú aguantarías meses ahí abajo? Sígueme para más videos así.",
+ "kit": "KIT DEL SUBMARINO",
+ "radar": "SONAR",
+ "fin_kit": "Lo único",
+ "items": [
+  [
+   "CASCO DE ACERO",
+   "Primero:"
+  ],
+  [
+   "TANQUES DE LASTRE",
+   "Segundo:"
+  ],
+  [
+   "REACTOR NUCLEAR",
+   "Tercero:"
+  ],
+  [
+   "FÁBRICA DE OXÍGENO",
+   "Cuarto:"
+  ],
+  [
+   "SONAR",
+   "Quinto:"
+  ]
+ ],
+ "keywords": [
+  [
+   "Un submarino",
+   "MESES BAJO EL AGUA",
+   "rojo"
+  ],
+  [
+   "kit.",
+   "¿CÓMO LO HACE?",
+   "amarillo"
+  ],
+  [
+   "aplasta",
+   "PRESIÓN BRUTAL",
+   "rojo"
+  ],
+  [
+   "acero",
+   "ACERO GRUESO",
+   "blanco"
+  ],
+  [
+   "tanques",
+   "TANQUES",
+   "verde"
+  ],
+  [
+   "vacía",
+   "AIRE A PRESIÓN",
+   "blanco"
+  ],
+  [
+   "reactor",
+   "REACTOR NUCLEAR",
+   "verde"
+  ],
+  [
+   "turbina,",
+   "TURBINA",
+   "blanco"
+  ],
+  [
+   "años",
+   "AÑOS SIN CARGAR",
+   "amarillo"
+  ],
+  [
+   "oxígeno,",
+   "FABRICA SU OXÍGENO",
+   "verde"
+  ],
+  [
+   "tomar.",
+   "AGUA PARA TOMAR",
+   "blanco"
+  ],
+  [
+   "sonar",
+   "SONAR",
+   "verde"
+  ],
+  [
+   "kilómetros",
+   "KILÓMETROS",
+   "amarillo"
+  ],
+  [
+   "comida.",
+   "LA COMIDA",
+   "rojo"
+  ]
+ ],
+ "booms": [
+  "aplasta"
+ ]
+}
