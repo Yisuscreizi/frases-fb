@@ -11,8 +11,12 @@ Temas ya hechos (no repetir): primer semáforo explotó; primera multa a 13 km/h
 limpiaparabrisas inventado por una mujer; bolsa de aire (Hetrick); primera atropellada (Bridget Driscoll); Bertha Benz se robó el primer carro; control de crucero inventado por un ciego (Ralph Teetor); el primer parquímetro (Oklahoma 1935).
 Ejemplo de script de 2 videos de más de 1 minuto: hoy19.py; de 1 video: bertha.py.
 Ve agregando aquí cada tema nuevo que hagas.
-Guiones LISTOS pero SIN voz ni video (19 dic, no hubo acceso a las carpetas de la PC): `tiktok/pendientes/guiones_voz_2026-12-19.json`
-(Eno, el del alto que nunca manejó; Ley de la Bandera Roja PARTE 1; primer parquímetro). Úsalos primero y luego pásalos a "ya hechos".
+PENDIENTES (20 dic, otra vez sin acceso a las carpetas de la PC: el permiso de carpeta no se pudo mostrar):
+guiones LISTOS en `tiktok/pendientes/guiones_voz_2026-12-20.json` y animación LISTA y probada (con voz de prueba) en `hoy20.py`
+(0 = Eno, el del alto que nunca manejó; 1 = Ley de la Bandera Roja PARTE 1; 2 = Florence Lawrence, la actriz que inventó la direccional y nunca la patentó).
+Solo falta: voz con Chatterbox → `python3 hoy20.py <json> <idx> voz_<idx>.wav <salida>.mp4 <mini>.jpg` (revisa cuadros con ONLY) → subir y programar.
+Úsalos primero y luego pásalos a "ya hechos". (El parquímetro del 19 ya se hizo.)
+OJO en los scripts: no llames OUT a la ruta de salida, OUT es el color de contorno del motor (usa OUTP).
 
 ## Guion (por video)
 OBLIGATORIO: el video final debe durar MÁS DE 65 segundos (TikTok solo paga videos de 1 minuto o más).
