@@ -1,6 +1,152 @@
-{"usados": [
- {"fecha": "2026-12-17", "video": "noche", "tema": "familias aprobadas (papás, familia de 4, bebé)", "evidencias": ["861c2ffd","34e455d8","6962fa6d","b40e12d8"]},
- {"fecha": "2026-12-18", "video": "am", "tema": "¿Sí funciona Visa Fast? mensajes de clientes", "evidencias": ["8741a1c5","a7d494b1","d83dc533","7c685fea","71073085"]},
- {"fecha": "2026-12-18", "video": "pm", "tema": "historia real: negada por no saber nombres de los suegros (Diario de Cuyo, abr 2025)"},
- {"fecha": "2026-12-18", "video": "noche", "tema": "preguntas de la entrevista de una clienta; no contradecirse", "evidencias": ["906a3136","00334378"]}
-]}
+{
+ "usados": [
+  {
+   "fecha": "2026-12-17",
+   "video": "noche",
+   "tema": "familias aprobadas (papás, familia de 4, bebé)",
+   "evidencias": [
+    "861c2ffd",
+    "34e455d8",
+    "6962fa6d",
+    "b40e12d8"
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "video": "am",
+   "tema": "¿Sí funciona Visa Fast? mensajes de clientes",
+   "evidencias": [
+    "8741a1c5",
+    "a7d494b1",
+    "d83dc533",
+    "7c685fea",
+    "71073085"
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "video": "pm",
+   "tema": "historia real: negada por no saber nombres de los suegros (Diario de Cuyo, abr 2025)"
+  },
+  {
+   "fecha": "2026-12-18",
+   "video": "noche",
+   "tema": "preguntas de la entrevista de una clienta; no contradecirse",
+   "evidencias": [
+    "906a3136",
+    "00334378"
+   ]
+  },
+  {
+   "fecha": "2026-12-19",
+   "video": "noche",
+   "tema": "renovación: ¿se te vence tu visa?"
+  },
+  {
+   "fecha": "2026-12-20",
+   "video": "am",
+   "tema": "así nos escriben cada semana"
+  },
+  {
+   "fecha": "2026-12-20",
+   "video": "pm",
+   "tema": "historia real: negada en 20 segundos, Nogales (El País jun 2025)"
+  },
+  {
+   "fecha": "2026-12-20",
+   "video": "noche",
+   "tema": "nervios en la entrevista: 3 consejos"
+  },
+  {
+   "fecha": "2026-12-21",
+   "video": "am",
+   "tema": "aprobadas en Hermosillo"
+  },
+  {
+   "fecha": "2026-12-21",
+   "video": "pm",
+   "tema": "historia real: negada por decir mal un año, 3er intento (El País jun 2025)"
+  },
+  {
+   "fecha": "2026-12-21",
+   "video": "noche",
+   "tema": "visa en familia, precio especial"
+  },
+  {
+   "fecha": "2026-12-22",
+   "video": "am",
+   "tema": "aprobadas en Ciudad Juárez"
+  },
+  {
+   "fecha": "2026-12-22",
+   "video": "pm",
+   "tema": "historia real: casada con estadounidense y negada (La Nación abr 2025)"
+  },
+  {
+   "fecha": "2026-12-22",
+   "video": "noche",
+   "tema": "qué es el DS-160 y errores"
+  },
+  {
+   "fecha": "2026-12-23",
+   "video": "am",
+   "tema": "aprobadas en Monterrey"
+  },
+  {
+   "fecha": "2026-12-23",
+   "video": "pm",
+   "tema": "historia real: solo dijo 'Nueva York' (El País ene 2026)"
+  },
+  {
+   "fecha": "2026-12-23",
+   "video": "noche",
+   "tema": "adelanto de cita"
+  },
+  {
+   "fecha": "2026-12-24",
+   "video": "am",
+   "tema": "Navidad: regálate tu visa, CDMX"
+  },
+  {
+   "fecha": "2026-12-24",
+   "video": "pm",
+   "tema": "exvicecónsul: qué no decir (La FM ene 2024)"
+  },
+  {
+   "fecha": "2026-12-24",
+   "video": "noche",
+   "tema": "viajar en vacaciones, empieza ya"
+  },
+  {
+   "fecha": "2026-12-25",
+   "video": "am",
+   "tema": "Feliz Navidad, familias aprobadas"
+  },
+  {
+   "fecha": "2026-12-25",
+   "video": "pm",
+   "tema": "mito del asterisco en la visa (La FM ene 2024)"
+  },
+  {
+   "fecha": "2026-12-25",
+   "video": "noche",
+   "tema": "¿te negaron la visa? puedes volver a aplicar"
+  },
+  {
+   "fecha": "2026-12-26",
+   "video": "am",
+   "tema": "aprobadas de todo México"
+  },
+  {
+   "fecha": "2026-12-26",
+   "video": "pm",
+   "tema": "221(g) y 214(b) explicadas (Uno TV 2026)"
+  },
+  {
+   "fecha": "2026-12-26",
+   "video": "noche",
+   "tema": "qué llevar a tu cita"
+  }
+ ],
+ "programado_hasta": "2026-12-26 19:00 (ya hay 3 videos diarios programados del 20 al 26 de diciembre)"
+}
