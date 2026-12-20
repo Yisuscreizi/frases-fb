@@ -1,7 +1,7 @@
 # Visa Fast — 3 videos diarios (10:00, 15:00, 19:00, hora de Hermosillo)
 
 Motor para hacer cada día 3 videos verticales (1080x1920) con la voz de Eduardo y publicarlos con Metricool
-en la marca **VisaFast** (blogId 9021091), en **TikTok, YouTube (Short) y Facebook (Reel)**.
+en la marca **VisaFast** (blogId 9021091), en **TikTok, Instagram (Reel), YouTube (Short) y Facebook (Reel)**.
 Negocio: Visa Fast, trámites de visa americana (trámite, asesoría, adelanto de cita, renovación; precio especial
 para familias y gestores; +1,500 referencias). WhatsApp 642 109 2078. Redes: IG @visafastmx, FB/YT @VisaFast.
 
@@ -39,6 +39,13 @@ Tipos de escena (campos opcionales entre paréntesis):
 - `cta`: `top`, `cap`.
 Evidencias disponibles: `evidencias.json` (id → qué muestra). Ya vienen con nombres y fotos de perfil difuminados.
 
+## Archivos privados (están en la compu de Eduardo, NO en este repo)
+Con `device_stage_files` (carpeta conectada `C:\Users\Eduardo Aguilera\Downloads\ChatterboxVoz`):
+- `voz_eduardo.wav` (muestra de su voz)
+- las 31 imágenes de `visafast_evidencias\` (lista los nombres con `device_list_dir`).
+Quedan en `/mnt/user-data/uploads/ChatterboxVoz/...`. Exporta `VF_VOZ=<ruta del wav>` y `VF_EVID=<carpeta de las imágenes>` antes de correr voz.py y final.sh.
+Si la compu no responde, dilo en el resumen de la corrida y no publiques nada ese día.
+
 ## Pasos
 ```bash
 pip install --break-system-packages -q chatterbox-tts faster-whisper soundfile cairocffi
@@ -52,7 +59,7 @@ for v in am pm noche; do bash $M/final.sh $v $(date +%Y%m%d)_$v.mp4; done
 - Sube los MP4 a `visafast/diario/` de este repo (commit y push a main) y usa la URL `https://raw.githubusercontent.com/Yisuscreizi/frases-fb/main/visafast/diario/<archivo>.mp4`.
 
 ## Publicar en Metricool (createScheduledPost, blogId 9021091, timezone America/Hermosillo)
-- providers: tiktok, youtube, facebook. `autoPublish` true. `videoCoverMilliseconds` 1000 (el primer cuadro ya es el gancho).
+- providers: tiktok, instagram, youtube, facebook. `instagramData`: {"type": "REEL", "showReelOnFeed": true}. `autoPublish` true. `videoCoverMilliseconds` 1000 (el primer cuadro ya es el gancho).
 - `tiktokData`: `title` (gancho corto), PUBLIC_TO_EVERYONE, `commercialContentOwnBrand` true.
 - `youtubeData`: `type` "short", `title` (gancho + " #shorts"), `madeForKids` false, `category` TRAVEL_EVENTS, `tags`.
 - `facebookData`: `type` "REEL".
