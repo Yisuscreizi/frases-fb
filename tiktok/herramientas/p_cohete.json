@@ -1,0 +1,101 @@
+{
+ "texto": "Un cohete pesa más que un edificio, y aun así sale disparado al espacio en menos de diez minutos. ¿Cómo lo hace? Vamos a armar el kit. Primero: el combustible. Casi todo el cohete es tanque. Lleva toneladas de combustible y de oxígeno líquido, porque en el espacio no hay aire para quemar nada. Segundo: los motores. Mezclan el combustible con el oxígeno y lo queman a más de tres mil grados. Los gases salen disparados hacia abajo, y el cohete sale empujado hacia arriba. Tercero: las etapas. Cuando un tanque se vacía, el cohete lo suelta para no cargar peso muerto. Así se va haciendo más ligero y más rápido. Cuarto: la velocidad. Para quedarse en órbita necesita ir a casi veintiocho mil kilómetros por hora. Más rápido que una bala. Quinto: el cerebro. Una computadora mueve los motores muchas veces por segundo para que no se ladee, como cuando equilibras una escoba en la mano. Y lo más loco… algunos cohetes ya regresan solos y aterrizan de pie, para volver a usarse. ¿Tú te subirías a uno? Sígueme para más videos así.",
+ "kit": "KIT DEL COHETE",
+ "radar": "ÓRBITA",
+ "fin_kit": "Y lo más",
+ "items": [
+  [
+   "COMBUSTIBLE",
+   "Primero:"
+  ],
+  [
+   "MOTORES",
+   "Segundo:"
+  ],
+  [
+   "ETAPAS",
+   "Tercero:"
+  ],
+  [
+   "VELOCIDAD",
+   "Cuarto:"
+  ],
+  [
+   "COMPUTADORA",
+   "Quinto:"
+  ]
+ ],
+ "keywords": [
+  [
+   "Un cohete",
+   "PESA MÁS QUE UN EDIFICIO",
+   "rojo"
+  ],
+  [
+   "kit.",
+   "¿CÓMO LO HACE?",
+   "amarillo"
+  ],
+  [
+   "tanque.",
+   "TODO ES TANQUE",
+   "blanco"
+  ],
+  [
+   "oxígeno",
+   "OXÍGENO LÍQUIDO",
+   "verde"
+  ],
+  [
+   "tres",
+   "3,000 GRADOS",
+   "rojo"
+  ],
+  [
+   "abajo,",
+   "EMPUJE",
+   "amarillo"
+  ],
+  [
+   "suelta",
+   "SUELTA EL TANQUE",
+   "verde"
+  ],
+  [
+   "veintiocho",
+   "28,000 KM/H",
+   "rojo"
+  ],
+  [
+   "bala.",
+   "MÁS QUE UNA BALA",
+   "amarillo"
+  ],
+  [
+   "escoba",
+   "EQUILIBRIO",
+   "verde"
+  ],
+  [
+   "aterrizan",
+   "ATERRIZA SOLO",
+   "rojo"
+  ]
+ ],
+ "booms": [
+  "disparado"
+ ],
+ "cortes": [
+  "",
+  "¿Cómo",
+  "Primero:",
+  "Segundo:",
+  "gases",
+  "Tercero:",
+  "ligero",
+  "Cuarto:",
+  "Quinto:",
+  "aterrizan",
+  "¿Tú"
+ ]
+}

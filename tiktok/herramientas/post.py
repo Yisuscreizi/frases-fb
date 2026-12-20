@@ -34,6 +34,8 @@ for i in range(len(ims)):
             for (x,y,s,sp) in P:
                 py=int(((y+ (-0.02 if MODE=='under' else -0.06)*sp*t*3)%1)*H); px=int((x+0.01*math.sin(t+x*10))*W)
                 c=int(70+70*s); cv2.circle(img,(px,py),1+int(s*2.2),(c,c,c-20),-1,cv2.LINE_AA)
+        if MODE=='space':
+            for (x,y,s_,sp) in P: cv2.circle(img,(int(x*W),int(y*H)),1 if s_<0.8 else 2,(200,200,210),-1,cv2.LINE_AA)
         img=cv2.LUT(img,lut)
         g=rng.normal(0,6,(H//2,W//2)).astype(np.float32); g=cv2.resize(g,(W,H))
         img=cv2.add(img.astype(np.int16),cv2.merge([g]*3).astype(np.int16)).clip(0,255).astype(np.uint8)

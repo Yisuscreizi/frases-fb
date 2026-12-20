@@ -1,0 +1,102 @@
+{
+ "texto": "Un elevador de rascacielos sube más de cien pisos en menos de un minuto, y casi nunca falla. ¿Cómo lo hace? Vamos a armar el kit. Primero: los cables. La cabina cuelga de varios cables de acero trenzado, y cada uno solito podría cargar el elevador completo. Segundo: el contrapeso. Del otro lado de los cables cuelga un bloque de metal que pesa casi lo mismo que la cabina. Así el motor casi no hace fuerza, solo lo balancea. Tercero: el motor. Arriba de todo hay un motor con una polea gigante que jala los cables, como en un pozo de agua. Cuarto: los frenos de seguridad. Si la cabina baja demasiado rápido, unas pinzas se clavan en los rieles y la detienen en seco. Por eso en las películas exageran. Quinto: el cerebro. Una computadora decide qué elevador te manda, para que todos lleguen más rápido y no se paren en cada piso. Y lo más loco… el elevador más rápido del mundo sube a más de setenta kilómetros por hora. ¿Tú te subirías? Sígueme para más videos así.",
+ "kit": "KIT DEL ELEVADOR",
+ "radar": "PISO 100",
+ "fin_kit": "Y lo más",
+ "items": [
+  [
+   "CABLES DE ACERO",
+   "Primero:"
+  ],
+  [
+   "CONTRAPESO",
+   "Segundo:"
+  ],
+  [
+   "MOTOR Y POLEA",
+   "Tercero:"
+  ],
+  [
+   "FRENOS",
+   "Cuarto:"
+  ],
+  [
+   "COMPUTADORA",
+   "Quinto:"
+  ]
+ ],
+ "keywords": [
+  [
+   "cien",
+   "100 PISOS",
+   "rojo"
+  ],
+  [
+   "kit.",
+   "¿CÓMO LO HACE?",
+   "amarillo"
+  ],
+  [
+   "trenzado,",
+   "ACERO TRENZADO",
+   "blanco"
+  ],
+  [
+   "solito",
+   "CADA UNO LO AGUANTA",
+   "verde"
+  ],
+  [
+   "contrapeso.",
+   "CONTRAPESO",
+   "amarillo"
+  ],
+  [
+   "balancea.",
+   "SOLO LO BALANCEA",
+   "verde"
+  ],
+  [
+   "polea",
+   "POLEA GIGANTE",
+   "blanco"
+  ],
+  [
+   "pinzas",
+   "PINZAS",
+   "rojo"
+  ],
+  [
+   "seco.",
+   "¡EN SECO!",
+   "rojo"
+  ],
+  [
+   "computadora",
+   "COMPUTADORA",
+   "verde"
+  ],
+  [
+   "setenta",
+   "+70 KM/H",
+   "rojo"
+  ]
+ ],
+ "booms": [
+  "seco."
+ ],
+ "cortes": [
+  "",
+  "¿Cómo",
+  "Primero:",
+  "trenzado,",
+  "Segundo:",
+  "Así",
+  "Tercero:",
+  "polea",
+  "Cuarto:",
+  "Quinto:",
+  "mundo",
+  "¿Tú"
+ ]
+}
