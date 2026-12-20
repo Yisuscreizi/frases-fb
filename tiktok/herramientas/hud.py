@@ -17,7 +17,7 @@ PJ, CD, WAV, OUT, THUMB = sys.argv[1:6]
 P = json.load(open(PJ, encoding='utf-8'))
 G = Guion(P['texto'], WAV, delay=0.25)
 T = lambda w, k=1: G.at(w, k)
-TOTAL = G.dur + G.delay + 0.8
+TOTAL = max(G.dur + G.delay + 0.8, 61.5)
 COL = {'rojo': (235, 50, 50), 'verde': (60, 220, 110), 'amarillo': (255, 204, 0), 'blanco': (255, 255, 255)}
 
 # ---------- clips: escalar a 1080x1920 y leer ----------
