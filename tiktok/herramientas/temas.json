@@ -1,0 +1,1328 @@
+[
+ {
+  "id": "barco",
+  "titulo": "¿Cómo flota un barco de acero que pesa más que una ciudad? 🚢",
+  "kit": "KIT DEL BARCO",
+  "items": [
+   "FORMA DE CASCO",
+   "AGUA DESPLAZADA",
+   "DOBLE CASCO",
+   "COMPARTIMENTOS",
+   "LASTRE"
+  ],
+  "radar": "CALADO",
+  "texto": "Un barco de acero pesa más de doscientas mil toneladas, y aun así no se hunde. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la forma. Un bloque de acero se hunde, pero si lo abres como una tina gigante, por dentro casi todo es aire. Segundo: el agua que empuja. El barco aparta una montaña de agua, y esa agua empuja hacia arriba con la misma fuerza que su peso. Si pesa menos que el agua que aparta, flota. Tercero: el doble casco. Tiene dos paredes de acero, una dentro de otra, por si un choque rompe la primera. Cuarto: los compartimentos. Por dentro está dividido en cuartos sellados. Si se inunda uno, los demás lo mantienen a flote. Quinto: el lastre. Cuando va vacío, llena tanques con agua de mar para no ir bailando con las olas. Y lo más loco… si pusieras el barco en una alberca suficientemente grande, flotaría hasta con muy poca agua debajo. ¿Tú te subirías a uno en plena tormenta? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "Un barco",
+    "200,000 TONELADAS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "aire.",
+    "CASI TODO ES AIRE",
+    "verde"
+   ],
+   [
+    "arriba",
+    "EL AGUA EMPUJA",
+    "amarillo"
+   ],
+   [
+    "flota.",
+    "¡FLOTA!",
+    "verde"
+   ],
+   [
+    "sellados.",
+    "CUARTOS SELLADOS",
+    "blanco"
+   ],
+   [
+    "olas.",
+    "NO BAILA",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "aerogenerador",
+  "titulo": "¿Cómo un molino gigante le da luz a miles de casas? 🌬️",
+  "kit": "KIT DEL AEROGENERADOR",
+  "items": [
+   "ASPAS",
+   "CAJA DE ENGRANES",
+   "GENERADOR",
+   "VELETA",
+   "FRENO"
+  ],
+  "radar": "VIENTO",
+  "texto": "Un solo molino de viento gigante puede darle luz a miles de casas, y no quema nada. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: las aspas. Cada una es más larga que un avión, y tienen forma de ala. El viento no las empuja, las jala, igual que a un avión. Segundo: la caja de engranes. Las aspas giran lento, unas quince vueltas por minuto, y los engranes multiplican esa vuelta más de cien veces. Tercero: el generador. Adentro hay imanes girando junto a bobinas de cobre, y eso crea electricidad, igual que el dinamo de una bicicleta. Cuarto: la veleta. Una computadora lee de dónde viene el viento y gira toda la cabeza del molino para verlo de frente. Quinto: el freno. Si el viento sopla demasiado fuerte, voltea las aspas de lado y se detiene para no romperse. Y lo más loco… la punta de las aspas va a más de trescientos kilómetros por hora, aunque desde lejos se ve lentísima. ¿Tú te subirías hasta arriba? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "miles",
+    "MILES DE CASAS",
+    "amarillo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "avión,",
+    "MÁS LARGA QUE UN AVIÓN",
+    "rojo"
+   ],
+   [
+    "jala,",
+    "EL VIENTO LAS JALA",
+    "verde"
+   ],
+   [
+    "cien",
+    "x100",
+    "rojo"
+   ],
+   [
+    "cobre,",
+    "IMANES + COBRE",
+    "verde"
+   ],
+   [
+    "trescientos",
+    "+300 KM/H",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "presa",
+  "titulo": "¿Cómo una presa convierte agua en electricidad? 💧⚡",
+  "kit": "KIT DE LA PRESA",
+  "items": [
+   "MURO DE CONCRETO",
+   "TUBERÍAS",
+   "TURBINAS",
+   "GENERADORES",
+   "VERTEDOR"
+  ],
+  "radar": "NIVEL",
+  "texto": "Una presa detiene un río completo y lo convierte en electricidad para ciudades enteras. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el muro. Es de concreto, mucho más grueso abajo que arriba, porque en el fondo el agua empuja con muchísima más fuerza. Segundo: las tuberías. El agua entra por túneles gigantes y cae desde muy alto, ganando velocidad como en un tobogán. Tercero: las turbinas. El chorro de agua pega contra unas hélices enormes y las hace girar a toda velocidad. Cuarto: los generadores. Cada turbina mueve un imán gigante dentro de bobinas de cobre, y eso fabrica la electricidad que llega a tu casa. Quinto: el vertedor. Cuando llueve demasiado, abren unas compuertas para soltar agua y que la presa no se desborde. Y lo más loco… el concreto de algunas presas sigue endureciéndose por dentro muchos años después de construirlas. ¿Tú te asomarías desde arriba? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "río",
+    "DETIENE UN RÍO",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "grueso",
+    "MÁS GRUESO ABAJO",
+    "blanco"
+   ],
+   [
+    "tobogán.",
+    "CAÍDA LIBRE",
+    "amarillo"
+   ],
+   [
+    "turbinas.",
+    "TURBINAS",
+    "verde"
+   ],
+   [
+    "casa.",
+    "LUZ PARA TU CASA",
+    "verde"
+   ],
+   [
+    "desborde.",
+    "¡ABREN COMPUERTAS!",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "avion",
+  "titulo": "¿Cómo vuela un avión que pesa 500 toneladas? ✈️",
+  "kit": "KIT DEL AVIÓN",
+  "items": [
+   "ALAS",
+   "TURBINAS",
+   "ALERONES",
+   "TREN DE ATERRIZAJE",
+   "PILOTO AUTOMÁTICO"
+  ],
+  "radar": "ALTITUD",
+  "texto": "Un avión de pasajeros puede pesar más de quinientas toneladas, y aun así se queda flotando en el aire. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: las alas. Están curvas e inclinadas, y al cortar el aire lo empujan hacia abajo. El aire, de regreso, empuja el avión hacia arriba. Segundo: las turbinas. Chupan aire por delante, lo comprimen, lo queman con combustible y lo escupen por detrás a toda velocidad. Tercero: los alerones. Son pedazos de ala que se mueven, y con ellos el piloto gira, sube o baja. Cuarto: el tren de aterrizaje. Las llantas aguantan el golpe de cientos de toneladas, y luego se esconden dentro del avión para no frenarlo. Quinto: el piloto automático. Una computadora puede volar casi todo el viaje sola, y hasta ayudar a aterrizar con niebla. Y lo más loco… un avión puede seguir planeando kilómetros y kilómetros aunque se le apaguen todos los motores. ¿Tú le tienes miedo a volar? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "quinientas",
+    "500 TONELADAS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "arriba.",
+    "SUSTENTACIÓN",
+    "verde"
+   ],
+   [
+    "escupen",
+    "EMPUJE",
+    "rojo"
+   ],
+   [
+    "gira,",
+    "GIRA, SUBE, BAJA",
+    "blanco"
+   ],
+   [
+    "niebla.",
+    "VUELA SOLO",
+    "verde"
+   ],
+   [
+    "planeando",
+    "¡SIGUE PLANEANDO!",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "rascacielos",
+  "titulo": "¿Cómo aguanta un rascacielos un terremoto? 🏙️",
+  "kit": "KIT ANTI-TERREMOTOS",
+  "items": [
+   "CIMIENTOS PROFUNDOS",
+   "ESQUELETO DE ACERO",
+   "AMORTIGUADORES",
+   "PÉNDULO GIGANTE",
+   "SENSORES"
+  ],
+  "radar": "SISMO",
+  "texto": "Un rascacielos de más de cien pisos puede aguantar un terremoto que tumbaría casas enteras. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: los cimientos. Lleva columnas clavadas decenas de metros bajo tierra, hasta llegar a roca firme. Segundo: el esqueleto. Por dentro tiene vigas de acero que se doblan un poquito sin romperse, como una caña de pescar. Tercero: los amortiguadores. Algunos edificios están parados sobre bloques de hule y resortes que se tragan el temblor. Cuarto: el péndulo. Arriba de todo cuelga una bola de acero de cientos de toneladas, que se mueve al revés del edificio y lo frena. Quinto: los sensores. Detectan el sismo y avisan para que los elevadores se detengan en el piso más cercano. Y lo más loco… en un temblor fuerte, la punta de algunos rascacielos se puede mover más de un metro de lado a lado, y está diseñado para eso. ¿Tú vivirías hasta arriba? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "cien",
+    "100 PISOS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "firme.",
+    "ROCA FIRME",
+    "blanco"
+   ],
+   [
+    "pescar.",
+    "SE DOBLA SIN ROMPERSE",
+    "verde"
+   ],
+   [
+    "hule",
+    "BLOQUES DE HULE",
+    "amarillo"
+   ],
+   [
+    "péndulo.",
+    "PÉNDULO GIGANTE",
+    "rojo"
+   ],
+   [
+    "metro",
+    "+1 METRO",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "estacion",
+  "titulo": "¿Cómo viven los astronautas en la Estación Espacial? 🛰️",
+  "kit": "KIT DE LA ESTACIÓN",
+  "items": [
+   "PANELES SOLARES",
+   "AIRE",
+   "AGUA RECICLADA",
+   "ESCUDOS",
+   "PROPULSORES"
+  ],
+  "radar": "ÓRBITA",
+  "texto": "La Estación Espacial da una vuelta completa a la Tierra cada hora y media, y hay gente viviendo ahí adentro. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: los paneles solares. Son alas gigantes que convierten la luz del Sol en electricidad para todo. Segundo: el aire. Fabrican oxígeno partiendo agua con electricidad, y unas máquinas limpian el aire que exhalan los astronautas. Tercero: el agua. Casi toda se recicla, hasta el sudor y la orina se limpian y se vuelven a tomar. Cuarto: los escudos. Tiene capas especiales que frenan las piedritas del espacio, que viajan más rápido que una bala. Quinto: los propulsores. Poco a poco la estación va cayendo hacia la Tierra, y cada cierto tiempo la empujan para subirla otra vez. Y lo más loco… ahí arriba ven unos dieciséis amaneceres al día. ¿Tú aguantarías meses flotando? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "hora",
+    "1 VUELTA = 90 MIN",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "Sol",
+    "ENERGÍA SOLAR",
+    "amarillo"
+   ],
+   [
+    "partiendo",
+    "OXÍGENO DEL AGUA",
+    "verde"
+   ],
+   [
+    "orina",
+    "SE RECICLA TODO",
+    "rojo"
+   ],
+   [
+    "bala.",
+    "MÁS RÁPIDO QUE UNA BALA",
+    "rojo"
+   ],
+   [
+    "dieciséis",
+    "16 AMANECERES",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "gps",
+  "titulo": "¿Cómo sabe tu celular dónde estás? 📍",
+  "kit": "KIT DEL GPS",
+  "items": [
+   "SATÉLITES",
+   "RELOJES ATÓMICOS",
+   "SEÑAL",
+   "TRIANGULACIÓN",
+   "MAPA"
+  ],
+  "radar": "SEÑAL GPS",
+  "texto": "Tu celular sabe exactamente en qué calle estás, aunque no tengas internet. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: los satélites. Hay como treinta satélites dando vueltas a la Tierra, a unos veinte mil kilómetros de altura. Segundo: los relojes atómicos. Cada satélite lleva un reloj tan exacto que casi no se atrasa ni un segundo en miles de años. Tercero: la señal. Cada satélite grita todo el tiempo su hora y su posición, y tu celular escucha. Cuarto: el cálculo. Tu celular mide cuánto tardó en llegar cada señal, y con cuatro satélites calcula dónde estás, como cuando adivinas qué tan lejos cayó un rayo por el trueno. Quinto: el mapa. Ese punto se pone encima del mapa y listo, ya sabes por dónde ir. Y lo más loco… el tiempo corre un poquito más rápido allá arriba, y si no lo corrigieran, el GPS se equivocaría kilómetros cada día. ¿Tú sabías esto? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "internet.",
+    "SIN INTERNET",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "veinte",
+    "20,000 KM",
+    "amarillo"
+   ],
+   [
+    "exacto",
+    "RELOJ ATÓMICO",
+    "verde"
+   ],
+   [
+    "grita",
+    "SEÑAL",
+    "verde"
+   ],
+   [
+    "cuatro",
+    "4 SATÉLITES",
+    "rojo"
+   ],
+   [
+    "kilómetros",
+    "ERROR DE KILÓMETROS",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "capsula",
+  "titulo": "¿Cómo regresa una cápsula del espacio sin quemarse? 🔥",
+  "kit": "KIT DEL REGRESO",
+  "items": [
+   "ESCUDO TÉRMICO",
+   "ÁNGULO",
+   "PARACAÍDAS",
+   "AMERIZAJE",
+   "RESCATE"
+  ],
+  "radar": "REENTRADA",
+  "texto": "Una cápsula regresa del espacio a casi treinta mil kilómetros por hora, y los astronautas llegan vivos. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el escudo térmico. Al chocar con el aire, la cápsula se rodea de fuego a miles de grados, y el escudo se va quemando poco a poco para proteger lo de adentro. Segundo: el ángulo. Si entra muy recto, se quema. Si entra muy acostado, rebota como piedra en el agua. Tercero: los paracaídas. Primero salen unos chiquitos para frenarla, y luego unos gigantes del tamaño de una casa. Cuarto: el aterrizaje. Muchas caen en el mar, porque el agua amortigua el golpe. Quinto: el rescate. Un barco ya está esperando cerca para sacar a los astronautas en minutos. Y lo más loco… durante varios minutos nadie puede hablar con ellos, porque el fuego bloquea la señal de radio. ¿Tú te subirías? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "treinta",
+    "30,000 KM/H",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "fuego",
+    "FUEGO",
+    "rojo"
+   ],
+   [
+    "rebota",
+    "¡REBOTA!",
+    "amarillo"
+   ],
+   [
+    "gigantes",
+    "PARACAÍDAS GIGANTES",
+    "verde"
+   ],
+   [
+    "mar,",
+    "AL MAR",
+    "blanco"
+   ],
+   [
+    "radio.",
+    "SIN SEÑAL",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "trenbala",
+  "titulo": "¿Cómo corre un tren a más de 300 km/h? 🚄",
+  "kit": "KIT DEL TREN BALA",
+  "items": [
+   "NARIZ AFILADA",
+   "VÍAS ESPECIALES",
+   "MOTORES EN CADA VAGÓN",
+   "FRENOS",
+   "SEÑALES"
+  ],
+  "radar": "VELOCIDAD",
+  "texto": "Un tren bala corre a más de trescientos kilómetros por hora y casi nunca llega tarde. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la nariz. Es larga y afilada como el pico de un pájaro, para cortar el aire y no hacer un estruendo al entrar a los túneles. Segundo: las vías. No tienen cruces con calles, casi no tienen curvas, y los rieles van soldados para que no haya brincos. Tercero: los motores. En lugar de una sola locomotora, casi todos los vagones tienen motores en las ruedas, y jalan juntos. Cuarto: los frenos. Los motores se vuelven generadores al frenar, y regresan electricidad a los cables. Quinto: las señales. No hay semáforos en la vía, la computadora le dice al tren a qué velocidad ir en cada momento. Y lo más loco… en Japón, el retraso promedio de estos trenes es de menos de un minuto al año. ¿Tú te subirías? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "trescientos",
+    "+300 KM/H",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "pájaro,",
+    "NARIZ DE PÁJARO",
+    "verde"
+   ],
+   [
+    "soldados",
+    "RIELES SOLDADOS",
+    "blanco"
+   ],
+   [
+    "juntos.",
+    "MOTORES EN TODOS",
+    "amarillo"
+   ],
+   [
+    "regresan",
+    "FRENA Y GENERA",
+    "verde"
+   ],
+   [
+    "minuto",
+    "< 1 MINUTO",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "helicoptero",
+  "titulo": "¿Cómo un helicóptero se queda quieto en el aire? 🚁",
+  "kit": "KIT DEL HELICÓPTERO",
+  "items": [
+   "ROTOR PRINCIPAL",
+   "PLATO OSCILANTE",
+   "ROTOR DE COLA",
+   "TURBINA",
+   "AUTORROTACIÓN"
+  ],
+  "radar": "ALTITUD",
+  "texto": "Un helicóptero puede quedarse quieto en el aire, ir de lado y hasta para atrás. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el rotor. Las aspas son alas que giran en círculo, y en cada vuelta empujan el aire hacia abajo. Segundo: el plato. Debajo del rotor hay un plato que inclina las aspas en cada vuelta, y así el helicóptero se va hacia donde el piloto quiera. Tercero: la cola. Sin el rotor de atrás, todo el helicóptero giraría como trompo, al revés de las aspas. Cuarto: la turbina. Un motor de avión en miniatura hace girar todo con muchísima fuerza. Quinto: el plan de emergencia. Si se apaga el motor, el aire que sube sigue girando las aspas, y el piloto puede bajar planeando. Y lo más loco… el piloto usa las dos manos y los dos pies al mismo tiempo, todo el tiempo. ¿Tú te subirías a uno? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "quieto",
+    "QUIETO EN EL AIRE",
+    "amarillo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "círculo,",
+    "ALAS QUE GIRAN",
+    "verde"
+   ],
+   [
+    "inclina",
+    "INCLINA LAS ASPAS",
+    "blanco"
+   ],
+   [
+    "trompo,",
+    "¡COMO TROMPO!",
+    "rojo"
+   ],
+   [
+    "miniatura",
+    "TURBINA",
+    "verde"
+   ],
+   [
+    "pies",
+    "MANOS Y PIES",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "motor",
+  "titulo": "¿Cómo funciona el motor de tu carro? 🚗",
+  "kit": "KIT DEL MOTOR",
+  "items": [
+   "PISTONES",
+   "CHISPA",
+   "CIGÜEÑAL",
+   "RADIADOR",
+   "COMPUTADORA"
+  ],
+  "radar": "RPM",
+  "texto": "El motor de tu carro hace miles de explosiones por minuto, y tú ni las sientes. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: los pistones. Son como latas de metal que suben y bajan dentro de unos tubos, metiendo aire y gasolina. Segundo: la chispa. Una bujía suelta un chispazo, la mezcla explota y empuja el pistón hacia abajo con fuerza. Tercero: el cigüeñal. Es un eje doblado que convierte ese sube y baja en vueltas, como tus piernas con los pedales de una bici. Cuarto: el radiador. Las explosiones calientan muchísimo, y un líquido pasa por el motor llevándose el calor hacia el frente del carro. Quinto: la computadora. Decide cuánta gasolina meter y cuándo soltar cada chispa, miles de veces por segundo. Y lo más loco… en carretera, cada pistón sube y baja más de treinta veces cada segundo. ¿Tú sabías esto? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "explosiones",
+    "MILES DE EXPLOSIONES",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "latas",
+    "PISTONES",
+    "verde"
+   ],
+   [
+    "explota",
+    "¡EXPLOTA!",
+    "rojo"
+   ],
+   [
+    "pedales",
+    "VUELTAS",
+    "amarillo"
+   ],
+   [
+    "calor",
+    "CALOR",
+    "rojo"
+   ],
+   [
+    "treinta",
+    "30 VECES POR SEGUNDO",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "puente",
+  "titulo": "¿Cómo aguanta un puente colgante sin columnas en medio? 🌉",
+  "kit": "KIT DEL PUENTE",
+  "items": [
+   "TORRES",
+   "CABLES PRINCIPALES",
+   "TIRANTES",
+   "ANCLAJES",
+   "JUNTAS"
+  ],
+  "radar": "VIENTO",
+  "texto": "Un puente colgante cruza kilómetros de mar sin una sola columna en medio. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: las torres. Son dos torres altísimas clavadas en el fondo del agua, y todo el puente cuelga de ellas. Segundo: los cables. Pasan por encima de las torres y están hechos de miles de alambres juntos, más gruesos que una persona. Tercero: los tirantes. De esos cables bajan cables más delgados que sostienen la carretera, como un columpio. Cuarto: los anclajes. En cada orilla, los cables están amarrados a bloques de concreto enormes enterrados en la roca. Quinto: las juntas. Con el calor el puente crece y con el frío se encoge, y unas juntas como dientes lo dejan moverse. Y lo más loco… un puente así se mueve con el viento varios metros, y está hecho para eso. ¿Tú lo cruzarías caminando? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "kilómetros",
+    "KILÓMETROS DE MAR",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "altísimas",
+    "TORRES ALTÍSIMAS",
+    "blanco"
+   ],
+   [
+    "alambres",
+    "MILES DE ALAMBRES",
+    "verde"
+   ],
+   [
+    "columpio.",
+    "COMO COLUMPIO",
+    "amarillo"
+   ],
+   [
+    "enterrados",
+    "ANCLADO A LA ROCA",
+    "verde"
+   ],
+   [
+    "metros.",
+    "¡SE MUEVE!",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "tunel",
+  "titulo": "¿Cómo se hace un túnel debajo del mar? 🌊",
+  "kit": "KIT DEL TÚNEL",
+  "items": [
+   "TOPO GIGANTE",
+   "CABEZA CORTADORA",
+   "ANILLOS DE CONCRETO",
+   "BOMBAS",
+   "VENTILACIÓN"
+  ],
+  "radar": "PROFUNDIDAD",
+  "texto": "Hay túneles que pasan por debajo del mar por más de cincuenta kilómetros, y no se inundan. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el topo. Es una máquina perforadora del largo de un edificio acostado que va escarbando bajo tierra. Segundo: la cabeza. Al frente tiene una rueda gigante llena de cuchillas que gira y muele la roca poco a poco. Tercero: los anillos. Mientras avanza, la misma máquina va poniendo anillos de concreto que forman las paredes del túnel. Cuarto: las bombas. Siempre se cuela un poco de agua, y unas bombas la sacan todo el día. Quinto: la ventilación. Ventiladores enormes empujan aire fresco hasta el fondo para que se pueda respirar. Y lo más loco… en el túnel del Canal de la Mancha empezaron a escarbar desde los dos lados y se encontraron en medio casi exactos. ¿Tú cruzarías por ahí? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "cincuenta",
+    "+50 KM",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "perforadora",
+    "TOPO GIGANTE",
+    "verde"
+   ],
+   [
+    "cuchillas",
+    "CUCHILLAS",
+    "rojo"
+   ],
+   [
+    "anillos",
+    "ANILLOS DE CONCRETO",
+    "blanco"
+   ],
+   [
+    "bombas",
+    "BOMBAS",
+    "verde"
+   ],
+   [
+    "exactos.",
+    "¡EXACTOS!",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "nuclear",
+  "titulo": "¿Cómo una planta nuclear hace electricidad sin quemar nada? ☢️",
+  "kit": "KIT DE LA PLANTA",
+  "items": [
+   "URANIO",
+   "BARRAS DE CONTROL",
+   "VAPOR",
+   "TORRES DE ENFRIAMIENTO",
+   "BLINDAJE"
+  ],
+  "radar": "REACTOR",
+  "texto": "Una planta nuclear le da luz a millones de casas con un combustible del tamaño de unas pastillas. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el uranio. Sus átomos se parten y sueltan un calor enorme. Una pastilla da tanta energía como toneladas de carbón. Segundo: las barras de control. Se meten entre el combustible para frenar la reacción, como el acelerador y el freno de un carro. Tercero: el vapor. Ese calor hierve agua, y el vapor sale a presión moviendo una turbina conectada a un generador. Cuarto: las torres. Esas torres gigantes no sacan humo, sacan vapor de agua para enfriar todo. Quinto: el blindaje. El reactor está dentro de paredes de concreto y acero de varios metros de grosor. Y lo más loco… el agua alrededor del reactor brilla de color azul. ¿Tú vivirías cerca de una? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "millones",
+    "MILLONES DE CASAS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "carbón.",
+    "= TONELADAS DE CARBÓN",
+    "rojo"
+   ],
+   [
+    "freno",
+    "ACELERADOR Y FRENO",
+    "amarillo"
+   ],
+   [
+    "turbina",
+    "TURBINA",
+    "verde"
+   ],
+   [
+    "humo,",
+    "NO ES HUMO",
+    "blanco"
+   ],
+   [
+    "azul.",
+    "¡BRILLA AZUL!",
+    "verde"
+   ]
+  ]
+ },
+ {
+  "id": "grua",
+  "titulo": "¿Cómo se sube sola una grúa de rascacielos? 🏗️",
+  "kit": "KIT DE LA GRÚA",
+  "items": [
+   "BASE",
+   "TORRE",
+   "PLUMA",
+   "CONTRAPESO",
+   "SE AUTO-SUBE"
+  ],
+  "radar": "ALTURA",
+  "texto": "Las grúas de los rascacielos levantan toneladas a cientos de metros de altura, y no se caen. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la base. Está atornillada a un bloque de concreto enorme, o amarrada al mismo edificio. Segundo: la torre. Está hecha de pedazos de acero en forma de rejilla, ligeros pero muy fuertes. Tercero: la pluma. Es el brazo largo, y por él corre un carrito que lleva la carga hacia adelante o hacia atrás. Cuarto: el contrapeso. Del otro lado del brazo cuelgan bloques de concreto para que no se vaya de boca. Quinto: el truco. Cuando el edificio crece, la grúa se levanta a sí misma, mete un pedazo nuevo de torre debajo y sube un piso más. Y lo más loco… el operador sube cada mañana por una escalera de decenas de pisos, y se queda allá arriba todo el turno. ¿Tú trabajarías ahí? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "toneladas",
+    "TONELADAS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "atornillada",
+    "ATORNILLADA",
+    "blanco"
+   ],
+   [
+    "rejilla,",
+    "REJILLA DE ACERO",
+    "verde"
+   ],
+   [
+    "carrito",
+    "CARRITO",
+    "amarillo"
+   ],
+   [
+    "boca.",
+    "CONTRAPESO",
+    "verde"
+   ],
+   [
+    "misma,",
+    "¡SE SUBE SOLA!",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "montana",
+  "titulo": "¿Por qué no te caes en el loop de una montaña rusa? 🎢",
+  "kit": "KIT DE LA MONTAÑA RUSA",
+  "items": [
+   "CADENA",
+   "GRAVEDAD",
+   "RUEDAS",
+   "FRENOS MAGNÉTICOS",
+   "SENSORES"
+  ],
+  "radar": "VELOCIDAD",
+  "texto": "Una montaña rusa te pone de cabeza a toda velocidad, y no te caes. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la cadena. Al principio una cadena sube el carrito hasta lo más alto. Es la única vez que algo lo jala. Segundo: la gravedad. Desde ahí, todo el viaje es pura caída. El carrito no tiene motor, solo baja y aprovecha el impulso. Tercero: las ruedas. Tiene ruedas arriba, abajo y a los lados del riel, abrazándolo, para que no se pueda salir nunca. Cuarto: los frenos. Al final usan imanes que frenan el carrito sin tocarlo, aunque se vaya la luz. Quinto: los sensores. Una computadora sabe dónde va cada carrito y no deja que dos se acerquen. Y lo más loco… en el loop, la fuerza te empuja contra el asiento, y aunque no llevaras cinturón no te caerías. ¿Tú te subirías hasta adelante? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "cabeza",
+    "DE CABEZA",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "jala.",
+    "LA ÚNICA VEZ",
+    "blanco"
+   ],
+   [
+    "motor,",
+    "SIN MOTOR",
+    "rojo"
+   ],
+   [
+    "abrazándolo,",
+    "RUEDAS QUE ABRAZAN",
+    "verde"
+   ],
+   [
+    "imanes",
+    "IMANES",
+    "verde"
+   ],
+   [
+    "asiento,",
+    "FUERZA CENTRÍFUGA",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "panama",
+  "titulo": "¿Cómo sube un barco gigante una montaña en el Canal de Panamá? 🚢",
+  "kit": "KIT DEL CANAL",
+  "items": [
+   "ESCLUSAS",
+   "COMPUERTAS",
+   "AGUA DEL LAGO",
+   "LOCOMOTORAS",
+   "GRAVEDAD"
+  ],
+  "radar": "NIVEL",
+  "texto": "En el Canal de Panamá, barcos gigantes suben como veintiséis metros, más alto que un edificio de ocho pisos. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: las esclusas. Son albercas gigantes una tras otra, como escalones de agua. Segundo: las compuertas. El barco entra, cierran la puerta de atrás, y queda encerrado en la alberca. Tercero: el agua. Llenan la alberca con agua de un lago que está más arriba, y el barco sube flotando, sin motor. Cuarto: las locomotoras. Unas mulitas de metal en las orillas lo jalan con cables para que no choque contra las paredes. Quinto: la gravedad. No usan bombas para llenar, el agua baja sola desde el lago por túneles. Y lo más loco… a algunos barcos les quedan apenas unos centímetros de cada lado para pasar. ¿Tú sabías esto? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "veintiséis",
+    "26 METROS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "escalones",
+    "ESCALONES DE AGUA",
+    "verde"
+   ],
+   [
+    "encerrado",
+    "ENCERRADO",
+    "rojo"
+   ],
+   [
+    "flotando,",
+    "SUBE FLOTANDO",
+    "verde"
+   ],
+   [
+    "mulitas",
+    "MULITAS",
+    "amarillo"
+   ],
+   [
+    "centímetros",
+    "CENTÍMETROS",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "faro",
+  "titulo": "¿Cómo se ve la luz de un faro a 40 km? 🌊💡",
+  "kit": "KIT DEL FARO",
+  "items": [
+   "TORRE",
+   "LENTE GIGANTE",
+   "FOCO",
+   "GIRO",
+   "CÓDIGO"
+  ],
+  "radar": "LUZ",
+  "texto": "La luz de un faro se puede ver a más de cuarenta kilómetros en el mar, en plena noche. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la torre. Mientras más alta, más lejos se ve la luz, porque la Tierra es curva. Segundo: el lente. Es un lente gigante hecho de anillos de vidrio, que junta toda la luz en un solo rayo, como una lupa. Tercero: el foco. Antes usaban fuego o aceite, hoy usan focos muy potentes. Cuarto: el giro. El lente da vueltas, y por eso desde el barco se ve un destello, luego oscuridad, luego otro destello. Quinto: el código. Cada faro parpadea a su propio ritmo, y así los marineros saben exactamente cuál es. Y lo más loco… ese lente de anillos se inventó hace doscientos años, y salvó miles de barcos. ¿Tú vivirías en un faro? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "cuarenta",
+    "40 KM",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "curva.",
+    "LA TIERRA ES CURVA",
+    "verde"
+   ],
+   [
+    "lupa.",
+    "UN SOLO RAYO",
+    "amarillo"
+   ],
+   [
+    "destello,",
+    "¡DESTELLO!",
+    "blanco"
+   ],
+   [
+    "ritmo,",
+    "CÓDIGO",
+    "verde"
+   ],
+   [
+    "doscientos",
+    "200 AÑOS",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "rompehielos",
+  "titulo": "¿Cómo un barco rompe el hielo del Polo? 🧊",
+  "kit": "KIT DEL ROMPEHIELOS",
+  "items": [
+   "PROA INCLINADA",
+   "CASCO REFORZADO",
+   "PESO",
+   "MOTORES",
+   "BURBUJAS"
+  ],
+  "radar": "HIELO",
+  "texto": "Un rompehielos parte hielo más grueso que una persona, y sigue avanzando. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la proa. El frente está inclinado como cuchara, así que el barco se sube encima del hielo. Segundo: el casco. Tiene acero muchísimo más grueso de lo normal, para aguantar los golpes del hielo. Tercero: el peso. Ya arriba del hielo, el peso del barco lo aplasta y lo rompe hacia abajo. Cuarto: los motores. Son tan potentes que algunos rompehielos usan reactores nucleares. Quinto: las burbujas. Sueltan aire por los lados del casco para que el hielo no se le pegue. Y lo más loco… cuando el hielo es demasiado grueso, el barco se echa para atrás y lo embiste una y otra vez. ¿Tú irías al Polo? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "grueso",
+    "HIELO GRUESO",
+    "blanco"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "cuchara,",
+    "SE SUBE ENCIMA",
+    "verde"
+   ],
+   [
+    "acero",
+    "ACERO REFORZADO",
+    "blanco"
+   ],
+   [
+    "aplasta",
+    "¡LO APLASTA!",
+    "rojo"
+   ],
+   [
+    "nucleares.",
+    "REACTOR NUCLEAR",
+    "rojo"
+   ],
+   [
+    "embiste",
+    "¡LO EMBISTE!",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "tanque",
+  "titulo": "¿Cómo funciona un tanque de guerra de 60 toneladas? 🪖",
+  "kit": "KIT DEL TANQUE",
+  "items": [
+   "BLINDAJE",
+   "ORUGAS",
+   "CAÑÓN",
+   "ESTABILIZADOR",
+   "TRIPULACIÓN"
+  ],
+  "radar": "BLANCO",
+  "texto": "Un tanque de guerra pesa más de sesenta toneladas, y aun así puede ir por lodo, arena y nieve. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el blindaje. Tiene capas de acero y materiales especiales, más gruesas al frente, que es por donde más le disparan. Segundo: las orugas. Reparten todo el peso en una banda larga, por eso un tanque pisa más suave que un carro en algunas partes. Tercero: el cañón. Lanza proyectiles a más de seis mil kilómetros por hora. Cuarto: el estabilizador. Aunque el tanque brinque por el terreno, el cañón se queda apuntando al mismo lugar. Quinto: la tripulación. Cuatro personas: el que maneja, el que carga, el que dispara y el comandante. Y lo más loco… su motor es una turbina como la de un avión, y gasta litros de combustible por cada kilómetro. ¿Tú lo manejarías? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "sesenta",
+    "60 TONELADAS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "gruesas",
+    "BLINDAJE",
+    "blanco"
+   ],
+   [
+    "suave",
+    "PISA SUAVE",
+    "verde"
+   ],
+   [
+    "seis",
+    "6,000 KM/H",
+    "rojo"
+   ],
+   [
+    "apuntando",
+    "SIEMPRE APUNTANDO",
+    "amarillo"
+   ],
+   [
+    "litros",
+    "LITROS POR KM",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "webb",
+  "titulo": "¿Cómo ve el telescopio James Webb el pasado? 🔭",
+  "kit": "KIT DEL TELESCOPIO",
+  "items": [
+   "ESPEJO DE ORO",
+   "SOMBRILLA",
+   "INFRARROJO",
+   "FRÍO EXTREMO",
+   "LEJOS DE LA TIERRA"
+  ],
+  "radar": "SEÑAL",
+  "texto": "El telescopio James Webb puede ver luz que salió hace más de trece mil millones de años. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el espejo. Mide más de seis metros, está hecho de dieciocho piezas y cubierto de una capa finita de oro. Segundo: la sombrilla. Tiene un parasol del tamaño de una cancha de tenis que lo tapa del Sol. Tercero: el infrarrojo. No ve la luz normal, ve el calor, y así atraviesa nubes de polvo del espacio. Cuarto: el frío. Tiene que estar a más de doscientos grados bajo cero, si no su propio calor le estorbaría. Quinto: la distancia. Está a un millón y medio de kilómetros de la Tierra, cuatro veces más lejos que la Luna. Y lo más loco… viajó doblado como origami dentro de un cohete, y se desdobló solito en el espacio. ¿Tú sabías esto? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "trece",
+    "13,000 MILLONES DE AÑOS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "oro.",
+    "ESPEJO DE ORO",
+    "amarillo"
+   ],
+   [
+    "tenis",
+    "PARASOL GIGANTE",
+    "blanco"
+   ],
+   [
+    "calor,",
+    "VE EL CALOR",
+    "rojo"
+   ],
+   [
+    "cero,",
+    "-200 °C",
+    "verde"
+   ],
+   [
+    "origami",
+    "¡ORIGAMI!",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "plataforma",
+  "titulo": "¿Cómo saca petróleo una plataforma en medio del mar? 🛢️",
+  "kit": "KIT DE LA PLATAFORMA",
+  "items": [
+   "PATAS",
+   "TORRE DE PERFORACIÓN",
+   "TUBERÍAS",
+   "SEPARADORES",
+   "HELIPUERTO"
+  ],
+  "radar": "PROFUNDIDAD",
+  "texto": "Hay plataformas petroleras en medio del mar más altas que la Torre Eiffel, contando lo que está bajo el agua. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: las patas. Algunas se apoyan en el fondo del mar, y otras flotan amarradas con cables gigantes. Segundo: la torre. Hace girar un tubo con una broca en la punta, que escarba kilómetros debajo del fondo del mar. Tercero: las tuberías. Por ahí sube la mezcla de petróleo, gas y agua desde muy abajo. Cuarto: los separadores. Arriba separan el petróleo, el gas y el agua, y lo mandan a tierra por tubos o en barcos. Quinto: el helipuerto. La gente llega en helicóptero y vive ahí semanas enteras, con cocina, cuartos y hasta gimnasio. Y lo más loco… algunas aguantan olas de más de veinte metros en plena tormenta. ¿Tú trabajarías ahí? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "Eiffel,",
+    "+ ALTA QUE LA TORRE EIFFEL",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "flotan",
+    "FLOTAN AMARRADAS",
+    "verde"
+   ],
+   [
+    "broca",
+    "BROCA",
+    "rojo"
+   ],
+   [
+    "gas",
+    "PETRÓLEO + GAS",
+    "amarillo"
+   ],
+   [
+    "helicóptero",
+    "HELICÓPTERO",
+    "verde"
+   ],
+   [
+    "veinte",
+    "OLAS DE 20 M",
+    "rojo"
+   ]
+  ]
+ },
+ {
+  "id": "dron",
+  "titulo": "¿Cómo se queda quieto un dron en el aire? 🛸",
+  "kit": "KIT DEL DRON",
+  "items": [
+   "4 HÉLICES",
+   "GIROS AL REVÉS",
+   "SENSORES",
+   "GPS",
+   "BATERÍA"
+  ],
+  "radar": "ALTITUD",
+  "texto": "Un dron puede quedarse congelado en el aire, aunque sople el viento. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: las cuatro hélices. Cada una tiene su propio motor y empuja aire hacia abajo. Segundo: el giro. Dos hélices giran hacia un lado y dos hacia el otro. Si todas giraran igual, el dron daría vueltas como trompo. Tercero: los sensores. Tiene sensores que sienten cualquier inclinación cientos de veces por segundo, y corrigen la velocidad de cada motor. Cuarto: el GPS. Sabe en qué punto exacto está, y si el viento lo mueve, regresa solo a su lugar. Quinto: la batería. Es pesada y dura poco, por eso los drones vuelan unos veinte o treinta minutos. Y lo más loco… para avanzar, el dron solo baja un poquito la velocidad de las hélices de enfrente, y se inclina. ¿Tú ya volaste uno? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "congelado",
+    "¡CONGELADO!",
+    "amarillo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "motor",
+    "4 MOTORES",
+    "verde"
+   ],
+   [
+    "trompo.",
+    "SI NO… TROMPO",
+    "rojo"
+   ],
+   [
+    "cientos",
+    "CIENTOS DE VECES",
+    "rojo"
+   ],
+   [
+    "solo",
+    "REGRESA SOLO",
+    "verde"
+   ],
+   [
+    "inclina.",
+    "SE INCLINA",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "globo",
+  "titulo": "¿Cómo sube un globo aerostático sin motor? 🎈",
+  "kit": "KIT DEL GLOBO",
+  "items": [
+   "AIRE CALIENTE",
+   "QUEMADOR",
+   "TELA",
+   "VÁLVULA",
+   "CANASTA"
+  ],
+  "radar": "ALTITUD",
+  "texto": "Un globo aerostático sube a miles de metros sin motor y sin hélices. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: el aire caliente. El aire caliente pesa menos que el frío, por eso sube, como el vapor de una olla. Segundo: el quemador. Un fogón de gas suelta llamaradas hacia adentro del globo para calentar el aire. Tercero: la tela. Es una tela de nylon muy ligera, y abajo lleva una parte que aguanta el fuego. Cuarto: la válvula. Arriba tiene una tapa que el piloto abre para soltar aire caliente y bajar. Quinto: la canasta. Es de mimbre, porque es ligera, aguanta golpes y no se rompe al aterrizar. Y lo más loco… el piloto no puede elegir hacia dónde va, solo sube o baja buscando vientos que vayan hacia donde quiere. ¿Tú te subirías? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "metros",
+    "MILES DE METROS",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "olla.",
+    "EL AIRE CALIENTE SUBE",
+    "rojo"
+   ],
+   [
+    "llamaradas",
+    "¡LLAMARADAS!",
+    "rojo"
+   ],
+   [
+    "nylon",
+    "NYLON",
+    "blanco"
+   ],
+   [
+    "bajar.",
+    "PARA BAJAR",
+    "verde"
+   ],
+   [
+    "vientos",
+    "CAZA EL VIENTO",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "solar",
+  "titulo": "¿Cómo miles de espejos hacen electricidad con el Sol? ☀️",
+  "kit": "KIT DE LA PLANTA SOLAR",
+  "items": [
+   "ESPEJOS",
+   "TORRE",
+   "SAL DERRETIDA",
+   "VAPOR",
+   "DE NOCHE TAMBIÉN"
+  ],
+  "radar": "SOL",
+  "texto": "Hay plantas con miles de espejos que apuntan al mismo punto y hacen electricidad con el Sol. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: los espejos. Cada uno se mueve solo durante el día, siguiendo al Sol para mandar el reflejo a la torre. Segundo: la torre. Arriba recibe toda esa luz junta y se pone a cientos de grados, brillando como un segundo Sol. Tercero: la sal. Por la torre pasa sal derretida que guarda el calor como si fuera una pila. Cuarto: el vapor. Esa sal calienta agua, el vapor mueve una turbina y la turbina hace la electricidad. Quinto: la noche. Como la sal guarda el calor horas y horas, la planta sigue dando luz aunque ya no haya Sol. Y lo más loco… si te asomaras desde un avión, la torre brilla tanto que parece una estrella en el desierto. ¿Tú sabías esto? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "miles",
+    "MILES DE ESPEJOS",
+    "amarillo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "solo",
+    "SIGUEN AL SOL",
+    "verde"
+   ],
+   [
+    "Sol.",
+    "¡UN SEGUNDO SOL!",
+    "rojo"
+   ],
+   [
+    "pila.",
+    "SAL = PILA",
+    "blanco"
+   ],
+   [
+    "turbina",
+    "TURBINA",
+    "verde"
+   ],
+   [
+    "estrella",
+    "UNA ESTRELLA",
+    "amarillo"
+   ]
+  ]
+ },
+ {
+  "id": "portaaviones",
+  "titulo": "¿Cómo despega un avión en solo 100 metros? 🛳️✈️",
+  "kit": "KIT DEL PORTAAVIONES",
+  "items": [
+   "CATAPULTA",
+   "CABLES DE FRENADO",
+   "CUBIERTA",
+   "ISLA DE CONTROL",
+   "REACTOR"
+  ],
+  "radar": "PISTA",
+  "texto": "En un portaaviones, un avión de combate pasa de cero a casi trescientos kilómetros por hora en unos dos segundos. ¿Cómo lo hace? Vamos a armar el kit. Son cinco piezas, y si falla una sola, todo se viene abajo. Primero: la catapulta. Una barra empuja al avión por la cubierta con vapor o con imanes, como una resortera gigante. Segundo: los cables. Para aterrizar, el avión baja un gancho y atrapa un cable que lo frena de golpe. Tercero: la cubierta. Es una pista de unos trescientos metros, pero en medio del mar y moviéndose. Cuarto: la isla. Esa torre a un lado es el control, desde ahí dirigen cada despegue y cada aterrizaje. Quinto: el reactor. Muchos portaaviones tienen reactores nucleares y pueden navegar años sin cargar combustible. Y lo más loco… en el barco viven más de cinco mil personas, como una ciudad flotante. ¿Tú aterrizarías ahí? Déjame en los comentarios qué otra cosa quieres que te explique, y sígueme para más videos así.",
+  "keywords": [
+   [
+    "trescientos",
+    "0 A 300 KM/H",
+    "rojo"
+   ],
+   [
+    "kit.",
+    "¿CÓMO LO HACE?",
+    "amarillo"
+   ],
+   [
+    "resortera",
+    "CATAPULTA",
+    "rojo"
+   ],
+   [
+    "gancho",
+    "GANCHO",
+    "verde"
+   ],
+   [
+    "moviéndose.",
+    "¡SE MUEVE!",
+    "amarillo"
+   ],
+   [
+    "nucleares",
+    "NUCLEAR",
+    "verde"
+   ],
+   [
+    "cinco",
+    "5,000 PERSONAS",
+    "rojo"
+   ]
+  ]
+ }
+]

@@ -56,7 +56,8 @@ sharp_k = np.array([[0, -0.5, 0], [-0.5, 3, -0.5], [0, -0.5, 0]], np.float32)
 def clip_frame(t):
     i = max(0, bisect.bisect_right(ST, t) - 1); fr = load(i)
     u = min(1, (t - ST[i]) / (EN[i] - ST[i]))  # estira el clip para llenar su segmento
-    im = up(fr[min(len(fr) - 1, int(u * (len(fr) - 1)))])
+    fx = u * (len(fr) - 1); k0 = min(len(fr) - 1, int(fx)); k1 = min(len(fr) - 1, k0 + 1); a_ = fx - k0
+    im = up(fr[k0] if k1 == k0 or a_ < 0.02 else cv2.addWeighted(fr[k0], 1 - a_, fr[k1], a_, 0))
     m = cv2.resize(im, (54, 96)).mean()
     if m < 70: im = cv2.convertScaleAbs(im, alpha=min(1.9, 70 / max(m, 1)), beta=4)
     z = 1.0 + 0.06 * u
