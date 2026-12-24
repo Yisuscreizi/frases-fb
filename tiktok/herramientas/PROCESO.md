@@ -1,3 +1,5 @@
+> **FORMATO RETIRADO (24-dic-2026).** Eduardo ya no quiere estos videos. Sigue `tiktok/motor2d/PROCESO_2D.md`.
+
 # Proceso diario: 3 videos virales para TikTok (lalotvoficial)
 
 Todo en español (México). Videos verticales 1080x1920, de 63 a 75 s (TikTok solo paga videos de 1 minuto o más).

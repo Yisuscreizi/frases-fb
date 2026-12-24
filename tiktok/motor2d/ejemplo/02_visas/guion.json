@@ -1,0 +1,62 @@
+{
+ "slug": "02_visas",
+ "titulo": "¿Visa de turista, de trabajo o de estudiante?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Visa de turista, de trabajo o de estudiante?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Las tres te llevan a Estados Unidos. Pero si pides la *equivocada,* pierdes tu tiempo y tu dinero."
+  },
+  {
+   "id": "comun",
+   "texto": "Las tres tienen algo en común: llenas una *solicitud,* pagas y normalmente vas a una entrevista."
+  },
+  {
+   "id": "pago",
+   "texto": "Y ojo: si te dicen que no, ese pago no te lo *devuelven.*"
+  },
+  {
+   "id": "turista",
+   "texto": "Empecemos por la de turista. Sirve para pasear, visitar a tu familia o ir a tratamiento *médico.*"
+  },
+  {
+   "id": "turista2",
+   "texto": "Pero con ella no puedes *trabajar.* Ni un solo día."
+  },
+  {
+   "id": "arraigo",
+   "texto": "El truco está en demostrar que tienes razones para *regresar* a tu país: trabajo, familia, estudios."
+  },
+  {
+   "id": "trabajo",
+   "texto": "La de trabajo es diferente: no la empiezas tú. Primero un *patrón* de allá tiene que pedirte."
+  },
+  {
+   "id": "trabajo2",
+   "texto": "Hay una para el *campo,* y otra para hoteles, jardines o construcción."
+  },
+  {
+   "id": "fraude",
+   "texto": "Por eso, si alguien te vende un contrato por mensaje, desconfía. Puede ser *fraude.*"
+  },
+  {
+   "id": "estudiante",
+   "texto": "Y la de estudiante: primero te tiene que aceptar una *escuela* autorizada."
+  },
+  {
+   "id": "estudiante2",
+   "texto": "La escuela te da un documento, y con ese ya pides tu *visa.*"
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: si vas a pasear, *turista.* Si ya tienes patrón, *trabajo.* Y si ya tienes escuela, *estudiante.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a ese amigo que ya quiere sacar su visa, y no sabe *cuál.*"
+  }
+ ]
+}

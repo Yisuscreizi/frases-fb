@@ -1,0 +1,67 @@
+{
+ "slug": "03_frenos",
+ "titulo": "Te quedas sin frenos: ¿qué haces?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Vas manejando, pisas el freno, ¡y no *frena!*"
+  },
+  {
+   "id": "promesa",
+   "texto": "Tienes unos segundos. Y lo que hagas primero puede *salvarte.*"
+  },
+  {
+   "id": "error",
+   "texto": "Lo primero: no apagues el *carro.* Si lo apagas, el volante se pone durísimo."
+  },
+  {
+   "id": "bombea",
+   "texto": "Paso uno: suelta el acelerador, y pisa el freno varias veces, *rápido* y fuerte."
+  },
+  {
+   "id": "bombea2",
+   "texto": "Eso puede levantar la *presión,* y a veces los frenos regresan."
+  },
+  {
+   "id": "cambios",
+   "texto": "Paso dos: baja la velocidad con el *motor.* Mete un cambio más bajo, y luego otro."
+  },
+  {
+   "id": "cambios2",
+   "texto": "En un automático también se puede: busca la L, o los números *bajitos.*",
+   "decir": "En un automático también se puede: busca la ele, o los números bajitos."
+  },
+  {
+   "id": "mano",
+   "texto": "Paso tres: usa el freno de mano, pero *poquito* a poquito."
+  },
+  {
+   "id": "mano2",
+   "texto": "Si lo jalas de golpe, las llantas se amarran, y el carro *derrapa.*"
+  },
+  {
+   "id": "avisa",
+   "texto": "Mientras tanto, prende las *intermitentes* y toca el claxon para que se quiten."
+  },
+  {
+   "id": "rampa",
+   "texto": "¿Vas de bajada en la sierra? Busca la rampa de *emergencia.* Es ese camino lleno de grava."
+  },
+  {
+   "id": "grava",
+   "texto": "La grava se traga las llantas, y *detiene* hasta un tráiler."
+  },
+  {
+   "id": "resumen",
+   "texto": "Repasemos: *bombea* el freno, baja los *cambios,* y freno de mano *despacito.*"
+  },
+  {
+   "id": "grua",
+   "texto": "Y cuando pares, ya no lo muevas. Llama a la *grúa.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a alguien que maneja *diario.* Ojalá nunca lo necesite."
+  }
+ ]
+}

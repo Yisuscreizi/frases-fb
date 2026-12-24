@@ -1,0 +1,61 @@
+{
+ "slug": "05_dinero",
+ "titulo": "¿Efectivo, débito o crédito?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Efectivo, débito o crédito?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Parece que da igual con cuál pagues. Pero el día que te *roben,* la diferencia es enorme."
+  },
+  {
+   "id": "efectivo",
+   "texto": "Empecemos por el efectivo. Lo bueno: gastas solo lo que *traes,* y no hay deudas."
+  },
+  {
+   "id": "efectivo2",
+   "texto": "Lo malo: si lo pierdes, ya se *fue.* Nadie te lo regresa."
+  },
+  {
+   "id": "debito",
+   "texto": "Luego el débito. Es práctico, pero ojo: ese dinero sale directo de tu *cuenta.*"
+  },
+  {
+   "id": "debito2",
+   "texto": "En Estados Unidos, si te roban la tarjeta y avisas en 2 días, pierdes máximo *50* dólares.",
+   "decir": "En Estados Unidos, si te roban la tarjeta y avisas en dos días, pierdes máximo cincuenta dólares."
+  },
+  {
+   "id": "debito3",
+   "texto": "Si te tardas más, pueden ser *500.* Y si dejas pasar meses, podrías perderlo todo.",
+   "decir": "Si te tardas más, pueden ser quinientos. Y si dejas pasar meses, podrías perderlo todo."
+  },
+  {
+   "id": "credito",
+   "texto": "¿Y el crédito? Ahí el dinero que se roban es del *banco,* no el tuyo."
+  },
+  {
+   "id": "credito2",
+   "texto": "Por ley, allá lo máximo que te pueden cobrar son *50* dólares.",
+   "decir": "Por ley, allá lo máximo que te pueden cobrar son cincuenta dólares."
+  },
+  {
+   "id": "trampa",
+   "texto": "Pero tiene una trampa: si solo pagas el *mínimo,* los intereses te comen vivo."
+  },
+  {
+   "id": "truco",
+   "texto": "El truco es usarla como si fuera débito, y pagarla *completa* cada mes."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: para no pasarte, *efectivo.* Para sacar del cajero, *débito.* Y para comprar por internet, *crédito.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a ese amigo que paga todo con *tarjeta,* y nunca revisa su cuenta."
+  }
+ ]
+}

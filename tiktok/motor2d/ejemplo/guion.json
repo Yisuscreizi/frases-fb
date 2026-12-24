@@ -1,0 +1,11 @@
+{"titulo":"Magna, Premium o Diésel","frases":[
+{"id":"gancho","texto":"¿Magna, Premium o Diésel?"},
+{"id":"promesa","texto":"Huelen casi *igual,* pero no son lo mismo. Y si te equivocas, te puede salir muy *caro.*"},
+{"id":"octanos","texto":"Primero, el truco: la verde y la roja se distinguen por el *octanaje.*"},
+{"id":"numeros","texto":"La verde tiene 87 octanos y la roja, 91 o más.","decir":"La verde tiene ochenta y siete octanos y la roja, noventa y uno o más."},
+{"id":"mito","texto":"Pero ojo: más octanos no es más *potencia.* Solo aguanta más presión sin explotar antes de tiempo."},
+{"id":"manual","texto":"Si tu manual pide Magna, echarle Premium casi siempre es tirar *dinero.*"},
+{"id":"diesel","texto":"¿Y el Diésel? Ese ni siquiera usa *bujías:* se enciende con pura presión."},
+{"id":"error","texto":"Si le echas Diésel a un carro de gasolina, no lo *prendas.* Llama a la grúa."},
+{"id":"resumen","texto":"Así que: carro normal, *Magna.* Si el manual lo exige, *Premium.* Y motor Diésel, solo *Diésel.*"},
+{"id":"cierre","texto":"Mándaselo a ese amigo que siempre le echa de la *roja.*"}]}

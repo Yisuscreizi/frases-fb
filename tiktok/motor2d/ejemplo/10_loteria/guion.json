@@ -1,0 +1,68 @@
+{
+ "slug": "10_loteria",
+ "titulo": "Te ganas la lotería: ¿todo junto o en pagos?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Te ganas la lotería. ¿Pides todo junto, o en *pagos?*"
+  },
+  {
+   "id": "promesa",
+   "texto": "Si eliges sin pensar, puedes perder *millones.* Literal."
+  },
+  {
+   "id": "anuncio",
+   "texto": "Pon que el premio del Powerball es de *100* millones. Pues no te dan 100 millones.",
+   "decir": "Pon que el premio del Páuerbol es de cien millones. Pues no te dan cien millones."
+  },
+  {
+   "id": "pagos",
+   "texto": "Esa cantidad es si aceptas *30* pagos: uno cada año, y cada vez más grandes.",
+   "decir": "Esa cantidad es si aceptas treinta pagos: uno cada año, y cada vez más grandes."
+  },
+  {
+   "id": "junto",
+   "texto": "Si lo quieres todo junto, te dan más o menos la *mitad.* Unos 50 millones.",
+   "decir": "Si lo quieres todo junto, te dan más o menos la mitad. Unos cincuenta millones."
+  },
+  {
+   "id": "impuesto",
+   "texto": "Y todavía falta el gobierno. De entrada, te quitan el *24* por ciento.",
+   "decir": "Y todavía falta el gobierno. De entrada, te quitan el veinticuatro por ciento."
+  },
+  {
+   "id": "impuesto2",
+   "texto": "Y en tu declaración puede subir hasta el *37.* Más lo que cobre tu estado.",
+   "decir": "Y en tu declaración puede subir hasta el treinta y siete. Más lo que cobre tu estado."
+  },
+  {
+   "id": "junto2",
+   "texto": "Lo bueno de todo junto: lo tienes *hoy,* y lo puedes invertir."
+  },
+  {
+   "id": "junto3",
+   "texto": "Lo malo: también te lo puedes *acabar* hoy."
+  },
+  {
+   "id": "pagos2",
+   "texto": "Con los pagos, aunque metas la pata un año, al siguiente te vuelve a caer *dinero.*"
+  },
+  {
+   "id": "familia",
+   "texto": "Y si te mueres antes, lo que falta se lo pagan a tu *familia.*"
+  },
+  {
+   "id": "prob",
+   "texto": "¿Y qué tan fácil es ganar? Una en *292* millones. Es más fácil que te caiga un rayo.",
+   "decir": "¿Y qué tan fácil es ganar? Una en doscientos noventa y dos millones. Es más fácil que te caiga un rayo."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: si sabes *invertir,* todo junto. Si eres *gastalón,* en pagos."
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Tú cuál escogerías? Mándaselo al que siempre dice: cuando me saque la *lotería.*"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "07_dormir",
+ "titulo": "¿Qué te pasa si no duermes 3 días?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Qué te pasa si no duermes en *3* días?",
+   "decir": "¿Qué te pasa si no duermes en tres días?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Tu cuerpo empieza a fallar mucho antes de lo que *crees.*"
+  },
+  {
+   "id": "h17",
+   "texto": "A las 17 horas despierto, reaccionas como si te hubieras tomado unas *cervezas.*",
+   "decir": "A las diecisiete horas despierto, reaccionas como si te hubieras tomado unas cervezas."
+  },
+  {
+   "id": "h24",
+   "texto": "A las 24 horas, manejas como si ya estuvieras *borracho.* Y no es broma: lo dicen los estudios.",
+   "decir": "A las veinticuatro horas, manejas como si ya estuvieras borracho. Y no es broma: lo dicen los estudios."
+  },
+  {
+   "id": "humor",
+   "texto": "Además, andas de malas, se te olvidan las cosas, y todo te da *hambre.*"
+  },
+  {
+   "id": "h48",
+   "texto": "Al segundo día, tu cerebro se empieza a apagar *solito.*"
+  },
+  {
+   "id": "micro",
+   "texto": "Se llaman *microsueños.* Te duermes unos segundos, y a veces ni cuenta te das."
+  },
+  {
+   "id": "carretera",
+   "texto": "Ahora imagina que eso te pasa en la *carretera.*"
+  },
+  {
+   "id": "h72",
+   "texto": "Y al tercer día, puedes empezar a ver cosas que no *existen.*"
+  },
+  {
+   "id": "record",
+   "texto": "En 1964, un muchacho aguantó *11* días sin dormir, para un proyecto de la escuela.",
+   "decir": "En mil novecientos sesenta y cuatro, un muchacho aguantó once días sin dormir, para un proyecto de la escuela."
+  },
+  {
+   "id": "guinness",
+   "texto": "Hoy el libro de los récords ya ni acepta esa prueba, porque es demasiado *peligrosa.*"
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: el primer día, como *borracho.* El segundo, te *apagas.* Y el tercero, ves *cosas.*"
+  },
+  {
+   "id": "consejo",
+   "texto": "Un adulto necesita por lo menos *7* horas. No es flojera, es salud.",
+   "decir": "Un adulto necesita por lo menos siete horas. No es flojera, es salud."
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a ese amigo que se duerme a las *3* de la mañana.",
+   "decir": "Mándaselo a ese amigo que se duerme a las tres de la mañana."
+  }
+ ]
+}

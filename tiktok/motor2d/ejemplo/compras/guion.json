@@ -1,0 +1,65 @@
+{
+ "slug": "01_compras",
+ "titulo": "¿Walmart, Costco o Sam's?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Walmart, Costco o Sam's?",
+   "decir": "¿Uólmart, Cósco o Sams?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Todos venden casi lo *mismo.* Pero si eliges mal, acabas pagando de más todo el *año.*"
+  },
+  {
+   "id": "walmart",
+   "texto": "Empecemos por Walmart. No te cobra por *entrar,* y puedes comprar una sola pieza si quieres.",
+   "decir": "Empecemos por Uólmart. No te cobra por entrar, y puedes comprar una sola pieza si quieres."
+  },
+  {
+   "id": "walmart2",
+   "texto": "Es ideal si vives solo, o si cada semana compras *poquito.*"
+  },
+  {
+   "id": "costco",
+   "texto": "Luego está Costco. Aquí sí pagas *membresía:* en Estados Unidos cuesta 65 dólares al año.",
+   "decir": "Luego está Cósco. Aquí sí pagas membresía: en Estados Unidos cuesta sesenta y cinco dólares al año."
+  },
+  {
+   "id": "costco2",
+   "texto": "A cambio, todo viene en tamaño *gigante,* y por pieza casi siempre te sale más barato."
+  },
+  {
+   "id": "tarjeta",
+   "texto": "Pero cuidado: en sus tiendas de Estados Unidos, la única tarjeta de crédito que aceptan es *Visa.*"
+  },
+  {
+   "id": "hotdog",
+   "texto": "Y un dato curioso: su jocho con refresco cuesta *$1.50* desde los años ochenta.",
+   "decir": "Y un dato curioso: su jocho con refresco cuesta un dólar con cincuenta, desde los años ochenta."
+  },
+  {
+   "id": "sams",
+   "texto": "¿Y Sam's Club? Pues es el hermano de *Walmart.* Son de la misma familia.",
+   "decir": "¿Y Sams Clob? Pues es el hermano de Uólmart. Son de la misma familia."
+  },
+  {
+   "id": "sams2",
+   "texto": "Su membresía es un poquito más barata: *60* dólares al año.",
+   "decir": "Su membresía es un poquito más barata: sesenta dólares al año."
+  },
+  {
+   "id": "error",
+   "texto": "El error más común es comprar tamaño gigante, y terminar tirando la comida a la *basura.*"
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: si compras poquito, *Walmart.* Si tienes familia grande, *Costco.* Y si quieres la membresía más barata, *Sam's.*",
+   "decir": "Así que: si compras poquito, Uólmart. Si tienes familia grande, Cósco. Y si quieres la membresía más barata, Sams."
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a quien siempre va por una sola cosa, y sale con el carrito *lleno.*"
+  }
+ ]
+}

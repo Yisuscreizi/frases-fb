@@ -1,0 +1,64 @@
+{
+ "slug": "08_secretos",
+ "titulo": "5 secretos escondidos de tu carro",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Tu carro tiene *5* secretos, y casi nadie los conoce.",
+   "decir": "Tu carro tiene cinco secretos, y casi nadie los conoce."
+  },
+  {
+   "id": "promesa",
+   "texto": "El último te puede salvar la *vida.*"
+  },
+  {
+   "id": "s1",
+   "texto": "Número uno: junto a la bombita de gasolina hay una *flechita.*"
+  },
+  {
+   "id": "s1b",
+   "texto": "Te dice de qué *lado* está el tanque. Ya no te vuelves a parar del lado equivocado."
+  },
+  {
+   "id": "s2",
+   "texto": "Número dos: abre la tapita de la gasolina. Muchos carros traen un *ganchito* para colgar el tapón."
+  },
+  {
+   "id": "s3",
+   "texto": "Número tres: ¿se le acabó la pila a tu llave? Adentro trae escondida una llave de *metal.*"
+  },
+  {
+   "id": "s3b",
+   "texto": "Y el agujero para meterla está en la *puerta,* a veces debajo de una tapita."
+  },
+  {
+   "id": "s4",
+   "texto": "Número cuatro: tus llantas traen unas rayitas de hule *escondidas* entre los canales."
+  },
+  {
+   "id": "s4b",
+   "texto": "Si la llanta ya se gastó y quedó al parejo de esas rayitas, *cámbiala.* Ya no agarra bien."
+  },
+  {
+   "id": "s5",
+   "texto": "Y el número cinco: dentro de la cajuela hay una palanca que *brilla* en la oscuridad."
+  },
+  {
+   "id": "s5b",
+   "texto": "En Estados Unidos es obligatoria en los carros desde *2002.* La jalas, y la cajuela se abre desde adentro.",
+   "decir": "En Estados Unidos es obligatoria en los carros desde el dos mil dos. La jalas, y la cajuela se abre desde adentro."
+  },
+  {
+   "id": "ninos",
+   "texto": "Enséñasela a tus *hijos.* Puede salvarles la vida si se quedan encerrados jugando."
+  },
+  {
+   "id": "resumen",
+   "texto": "Repasemos: *flecha,* *ganchito,* *llave,* *rayitas* y *palanca.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "¿Cuántos ya conocías? Mándaselo a ese amigo que dice que sabe todo de *carros.*"
+  }
+ ]
+}

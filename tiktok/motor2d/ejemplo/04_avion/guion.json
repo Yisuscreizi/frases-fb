@@ -1,0 +1,62 @@
+{
+ "slug": "04_avion",
+ "titulo": "¿Por qué las ventanas del avión tienen un hoyito?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Por qué la ventana del avión tiene un *hoyito?*"
+  },
+  {
+   "id": "promesa",
+   "texto": "No está rota. Y ese hoyito ayuda a mantenerte *seguro.*"
+  },
+  {
+   "id": "capas",
+   "texto": "La ventana no es un vidrio. Son *tres* capas de plástico muy resistente."
+  },
+  {
+   "id": "presion",
+   "texto": "Allá arriba, el aire de adentro *empuja* con muchísima fuerza hacia afuera."
+  },
+  {
+   "id": "hoyito",
+   "texto": "El hoyito deja pasar el aire, para que toda la fuerza la cargue la capa de *afuera.*"
+  },
+  {
+   "id": "repuesto",
+   "texto": "Así, la de en medio queda *descansada,* como llanta de refacción por si la otra falla."
+  },
+  {
+   "id": "empana",
+   "texto": "Y de paso, saca la humedad, para que la ventana no se *empañe.*"
+  },
+  {
+   "id": "redonda",
+   "texto": "Otra cosa: ¿ya viste que las ventanas son *redondas?* Antes había aviones con ventanas cuadradas."
+  },
+  {
+   "id": "esquina",
+   "texto": "En las esquinas se juntaba la fuerza, y el metal se *agrietaba.* Con curvas, la fuerza se reparte."
+  },
+  {
+   "id": "luces",
+   "texto": "¿Y por qué apagan las luces al *aterrizar?* Para que tus ojos se acostumbren a lo oscuro."
+  },
+  {
+   "id": "luces2",
+   "texto": "Si hay una emergencia, vas a poder ver la *salida* más rápido."
+  },
+  {
+   "id": "mascara",
+   "texto": "Y las mascarillas solo dan oxígeno unos *minutos.* Pero alcanza: el piloto baja rápido a donde ya puedes respirar."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: el hoyito, la *presión.* La curva, para que no se *agriete.* Y las luces, por tus *ojos.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a ese amigo que siempre pide *ventanilla.*"
+  }
+ ]
+}

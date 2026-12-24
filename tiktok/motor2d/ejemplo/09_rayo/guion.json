@@ -1,0 +1,59 @@
+{
+ "slug": "09_rayo",
+ "titulo": "¿Dónde te escondes de un rayo?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Cae una tormenta. ¿Te escondes en la casa, en el carro o bajo un *árbol?*"
+  },
+  {
+   "id": "promesa",
+   "texto": "Uno de estos tres te puede *matar.* Y mucha gente lo escoge."
+  },
+  {
+   "id": "arbol",
+   "texto": "Empecemos por el árbol. Parece buena idea, porque *tapa* la lluvia."
+  },
+  {
+   "id": "arbol2",
+   "texto": "Pero los rayos buscan lo más *alto.* Y del tronco, la electricidad brinca hacia ti."
+  },
+  {
+   "id": "carro",
+   "texto": "¿Y el carro? Ese sí te *protege.* Pero no por las llantas de hule: eso es un mito."
+  },
+  {
+   "id": "carro2",
+   "texto": "Lo que te salva es el *metal.* La corriente corre por afuera, y baja hasta el suelo."
+  },
+  {
+   "id": "carro3",
+   "texto": "Eso sí: ventanas *cerradas,* y no toques nada de metal. Y un convertible no sirve."
+  },
+  {
+   "id": "casa",
+   "texto": "La casa es la mejor *opción.* Los cables y las tuberías se llevan la corriente a la tierra."
+  },
+  {
+   "id": "casa2",
+   "texto": "Pero ojo: no te *bañes* durante la tormenta. La electricidad puede viajar por el agua."
+  },
+  {
+   "id": "trueno",
+   "texto": "¿Y cómo sabes si estás en peligro? Fácil: si escuchas el *trueno,* ya te puede caer."
+  },
+  {
+   "id": "espera",
+   "texto": "Y no salgas luego luego. Espera *30* minutos después del último trueno.",
+   "decir": "Y no salgas luego luego. Espera treinta minutos después del último trueno."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: el árbol, *nunca.* El carro, si es *cerrado.* Y la casa, *siempre.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a ese amigo que sale a grabar las *tormentas.*"
+  }
+ ]
+}

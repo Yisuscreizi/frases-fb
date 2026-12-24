@@ -1,0 +1,61 @@
+{
+ "slug": "06_carros",
+ "titulo": "¿Gasolina, híbrido o eléctrico?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Gasolina, híbrido o eléctrico?",
+   "decir": "¿Gasolina, híbrido, o eléctrico?"
+  },
+  {
+   "id": "promesa",
+   "texto": "Los tres te llevan al trabajo. Pero uno de ellos *desperdicia* casi toda la energía."
+  },
+  {
+   "id": "gasolina",
+   "texto": "Empecemos por el de gasolina. De cada 10 pesos que le echas, unos 7 se van en puro *calor.*",
+   "decir": "Empecemos por el de gasolina. De cada diez pesos que le echas, unos siete se van en puro calor."
+  },
+  {
+   "id": "gasolina2",
+   "texto": "Pero tiene una gran ventaja: llenas el tanque en *5* minutos, y en cualquier lado.",
+   "decir": "Pero tiene una gran ventaja: llenas el tanque en cinco minutos, y en cualquier lado."
+  },
+  {
+   "id": "hibrido",
+   "texto": "Luego el híbrido. Trae *dos* motores: uno de gasolina, y uno eléctrico."
+  },
+  {
+   "id": "hibrido2",
+   "texto": "Y aquí está el truco: cada vez que frenas, *recarga* su batería."
+  },
+  {
+   "id": "hibrido3",
+   "texto": "Por eso brilla en el tráfico. Mientras más frenas, más *ahorras.*"
+  },
+  {
+   "id": "electrico",
+   "texto": "¿Y el eléctrico? No usa ni una gota de gasolina, ni necesita cambio de *aceite.*"
+  },
+  {
+   "id": "electrico2",
+   "texto": "Y casi toda su energía sí llega a las *llantas.*"
+  },
+  {
+   "id": "frio",
+   "texto": "¿Lo malo? Cargarlo tarda más, y cuando hace mucho *frío,* le rinde menos la batería."
+  },
+  {
+   "id": "casa",
+   "texto": "Además, conviene de verdad si lo puedes cargar en tu *casa,* mientras duermes."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: si viajas muy lejos, *gasolina.* Si vives en el tráfico, *híbrido.* Y si cargas en casa, *eléctrico.*"
+  },
+  {
+   "id": "cierre",
+   "texto": "Mándaselo a ese amigo que ya anda viendo *carro* nuevo."
+  }
+ ]
+}

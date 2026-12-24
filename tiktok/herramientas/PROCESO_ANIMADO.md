@@ -1,3 +1,5 @@
+> **FORMATO RETIRADO (24-dic-2026).** Eduardo ya no quiere estos videos. Sigue `tiktok/motor2d/PROCESO_2D.md`.
+
 # Proceso diario: 3 videos ANIMADOS (caricatura 2D) con la voz de Eduardo
 
 Formato que SÍ funciona (el del semáforo hizo 895 vistas en 5 h). NO usar HelloGen, ni Higgsfield, ni ElevenLabs.
