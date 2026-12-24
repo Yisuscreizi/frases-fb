@@ -5,7 +5,7 @@ module.exports = (K, T) => { const { C, t, P, latido, logo, bandera, evid, cta, 
   const una = (id, ciudad, e, fondo, w, rot, ap) => ({ desde: e, fondo, dibuja(q, t0) { evid(id, 540, 1110, t0, { w, rot }); K.pop(540, 625, t0 + .2, () => K.pildora(ciudad, C.pAmarillo, 66)); K.sello(540, 1650, ap, () => K.pildora('APROBADA', C.pVerde, 84)); K.bien(890, 760, ap, 80); } });
   return conMarca([
     { desde: 'gancho', banda: true, dibuja() { K.exterior(); A.forEach(([s, c], i) => { const a = i ? t('gancho', s.toLowerCase()) : -.3; K.cae(195 + i * 345, 1080, a, () => pin(c), { s: 1.25, d: .42 }); K.pop(195 + i * 345, 1150, a + .2, () => K.pildora(s, C.pBlanco, 40)); }); const d = t('gancho', 'dónde'); per(540, { ropa: C.morado, gesto: ya(d) ? 'piensa' : 'feliz' }, 1, 1810); K.pop(740, 1330, d, () => K.globo('?')); } },
-    una('8741a1c5', 'HERMOSILLO', 'foto1', 'naranja', 760, -.02, t('foto1', 'aprobada')),
+    una('8741a1c5', 'HERMOSILLO', 'foto1', 'naranja', 760, -.02, t('foto1', 'aprobada') - .3),
     una('d83dc533', 'TIJUANA', 'foto2', 'marino', 800, .02, t('foto2', 'aprobada')),
     una('a7d494b1', 'MONTERREY', 'foto3', 'verde', 720, -.02, t('foto3', 'monterrey') + .1),
     { desde: 'foto4', fondo: 'morado', dibuja(q, t0) { const l = t('foto4', 'laredo') - .3, j = t('foto4', 'juárez') - .5, m = t('foto4', 'méxico') - .8; evid('72c44acd', 290, 960, l, { w: 430, h: 560, rot: -.05 }); evid('59eabea9', 800, 960, j, { w: 430, h: 560, rot: .05 }); evid('9476857e', 540, 1400, m, { w: 430, h: 480, rot: -.01 }); K.pop(280, 625, l + .2, () => K.pildora('NUEVO LAREDO', C.pAmarillo, 44)); K.pop(800, 625, j + .2, () => K.pildora('CD. JUÁREZ', C.pAmarillo, 44)); K.pop(540, 1700, m + .2, () => K.pildora('CIUDAD DE MÉXICO', C.pAmarillo, 48)); } },

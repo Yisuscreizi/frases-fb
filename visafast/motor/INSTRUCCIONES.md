@@ -1,3 +1,5 @@
+> **FORMATO RETIRADO (24-dic-2026).** Eduardo pidió los videos en 2D animado. Sigue `visafast/motor/PROCESO_2D_VISAFAST.md`.
+
 # Visa Fast — 3 videos diarios (10:00, 15:00, 19:00, hora de Hermosillo)
 
 Motor para hacer cada día 3 videos verticales (1080x1920) con la voz de Eduardo y publicarlos con Metricool

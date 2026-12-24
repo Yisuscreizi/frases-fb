@@ -110,42 +110,63 @@
   {
    "fecha": "2026-12-24",
    "video": "pm",
-   "tema": "exvicecónsul: qué no decir (La FM ene 2024)"
+   "tema": "exvicecónsul: qué no decir (La FM ene 2024)",
+   "formato": "2D"
   },
   {
    "fecha": "2026-12-24",
    "video": "noche",
-   "tema": "viajar en vacaciones, empieza ya"
+   "tema": "viajar en vacaciones, empieza ya",
+   "formato": "2D"
   },
   {
    "fecha": "2026-12-25",
    "video": "am",
-   "tema": "Feliz Navidad, familias aprobadas"
+   "tema": "Feliz Navidad, familias aprobadas",
+   "formato": "2D",
+   "evidencias": [
+    "861c2ffd",
+    "b40e12d8",
+    "34e455d8"
+   ]
   },
   {
    "fecha": "2026-12-25",
    "video": "pm",
-   "tema": "mito del asterisco en la visa (La FM ene 2024)"
+   "tema": "mito del asterisco en la visa (Brent Hanson, adn40 feb 2025)",
+   "formato": "2D"
   },
   {
    "fecha": "2026-12-25",
    "video": "noche",
-   "tema": "¿te negaron la visa? puedes volver a aplicar"
+   "tema": "¿te negaron la visa? puedes volver a aplicar",
+   "formato": "2D"
   },
   {
    "fecha": "2026-12-26",
    "video": "am",
-   "tema": "aprobadas de todo México"
+   "tema": "aprobadas de todo México",
+   "formato": "2D",
+   "evidencias": [
+    "8741a1c5",
+    "d83dc533",
+    "a7d494b1",
+    "72c44acd",
+    "59eabea9",
+    "9476857e"
+   ]
   },
   {
    "fecha": "2026-12-26",
    "video": "pm",
-   "tema": "221(g) y 214(b) explicadas (Uno TV 2026)"
+   "tema": "221(g) y 214(b) explicadas (Uno TV 2026)",
+   "formato": "2D"
   },
   {
    "fecha": "2026-12-26",
    "video": "noche",
-   "tema": "qué llevar a tu cita"
+   "tema": "qué llevar a tu cita",
+   "formato": "2D"
   }
  ],
  "programado_hasta": "2026-12-26 19:00 (ya hay 3 videos diarios programados del 20 al 26 de diciembre)"

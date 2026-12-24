@@ -32,6 +32,8 @@ python3 -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile f
 /tmp/cb/bin/python scripts/voz.py guion.json out --motor chatterbox --muestra /ruta/voz_eduardo.wav --pausa 0.28
 ```
 Tarda ~1 min por frase; córrelo en segundo plano (nohup) y escribe las escenas mientras. Si se corta, el mismo comando sigue donde se quedó.
+**No termines la corrida mientras la voz se esté haciendo.** Si das tu respuesta final con el proceso en segundo plano, la sesión se apaga y se pierde todo. Espera en primer plano y repite hasta que aparezca `out/voz.wav`:
+`timeout 580 bash -c 'until [ -f out/voz.wav ]; do sleep 10; done'; tail -3 voz.log` (con timeout de 600000 ms). Haz un video completo (voz, render, push y programado) antes de empezar el siguiente, para que lo hecho ya cuente si algo se corta.
 Lee las líneas REVISAR: "65" por "sesenta y cinco" está bien; palabras repetidas, cortadas o inventadas no: borra ese wav y su .txt en `out/frases/` y repite.
 
 ## 4. Escenas

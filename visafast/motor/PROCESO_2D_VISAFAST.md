@@ -39,6 +39,8 @@ node $M/scripts/render.js X/escenas.js X/out/tiempos.json --fotos <visafast_evid
 node $M/scripts/render.js X/escenas.js X/out/tiempos.json X/out/voz.wav VF_AAAAMMDD_tipo.mp4 --sfx 0.4 --fotos <visafast_evidencias>
 node $M/scripts/render.js X/escenas.js X/out/tiempos.json --fotos <visafast_evidencias> --cuadro SEG VF_AAAAMMDD_tipo.jpg   # portada: el cuadro más llamativo
 ```
+**No termines la corrida mientras la voz se esté haciendo.** Si das tu respuesta final con el proceso en segundo plano, la sesión se apaga y se pierde todo. Espera en primer plano y repite hasta que aparezca `X/out/voz.wav`:
+`timeout 580 bash -c 'until [ -f X/out/voz.wav ]; do sleep 10; done'; tail -3 voz.log` (con timeout de 600000 ms). Haz un video completo (voz, render, push y programado) antes de empezar el siguiente, para que lo hecho ya cuente si algo se corta.
 Lee las líneas REVISAR de voz.py: palabra repetida, cortada o inventada → borra ese wav y su .txt en `out/frases/` y repite. Revisa siempre el número de WhatsApp.
 Sin música. Las escenas se copian de los ejemplos: mismo encabezado, `conMarca([...])`, `cta({linea:'...'})`; una escena por frase y algo nuevo cada 1-1.5 s.
 
