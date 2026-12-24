@@ -23,7 +23,7 @@ efectivo/débito/crédito; gasolina/híbrido/eléctrico; no dormir 3 días; 5 se
 Estructura: pregunta con opciones → "parecen iguales, pero..." → un bloque por opción con su truco → "Así que: ..." → "Mándaselo a ese amigo que...".
 
 ## 3. Voz (la de Eduardo, en la nube)
-La muestra `voz_eduardo.wav` está SOLO en su PC, en `C:\Users\Eduardo Aguilera\Downloads\ChatterboxVoz`. Tráela con device_stage_files.
+La muestra `voz_eduardo.wav` está SOLO en su PC, en `C:\Users\Eduardo Aguilera\Downloads\Videos\TikTok_Virales` (original en `Downloads\ChatterboxVoz`). Tráela con device_stage_files.
 Nunca la subas al repositorio ni a ningún lado público. Si la PC no responde, no publiques con otra voz: avisa y termina.
 ```
 python3 -m venv /tmp/cb && /tmp/cb/bin/pip install -q chatterbox-tts soundfile faster-whisper "setuptools<81"
