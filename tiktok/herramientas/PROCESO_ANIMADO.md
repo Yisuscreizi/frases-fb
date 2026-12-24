@@ -11,7 +11,7 @@ Temas ya hechos (no repetir): primer semáforo explotó; primera multa a 13 km/h
 limpiaparabrisas inventado por una mujer; bolsa de aire (Hetrick); primera atropellada (Bridget Driscoll); Bertha Benz se robó el primer carro; control de crucero inventado por un ciego (Ralph Teetor); el primer parquímetro (Oklahoma 1935).
 Ejemplo de script de 2 videos de más de 1 minuto: hoy19.py; de 1 video: bertha.py.
 Ve agregando aquí cada tema nuevo que hagas.
-PENDIENTES (20, 21 y 23 dic, sin acceso a las carpetas de la PC; el 23: "la ventana de Claude desktop no está disponible", el permiso de Explorador tardó 15 h en aprobarse):
+PENDIENTES (20, 21, 23 y 24 dic, sin acceso a las carpetas de la PC; el 23 y el 24: "la ventana de Claude desktop no está disponible" al pedir permiso de carpetas, el permiso de Explorador tardó 15 h en aprobarse):
 guiones LISTOS en `tiktok/pendientes/guiones_voz_2026-12-20.json` y animación LISTA y probada (con voz de prueba) en `hoy20.py`
 (0 = Eno, el del alto que nunca manejó; 1 = Ley de la Bandera Roja PARTE 1; 2 = Florence Lawrence, la actriz que inventó la direccional y nunca la patentó).
 Solo falta: voz con Chatterbox → `python3 hoy20.py <json> <idx> voz_<idx>.wav <salida>.mp4 <mini>.jpg` (revisa cuadros con ONLY) → subir y programar.
