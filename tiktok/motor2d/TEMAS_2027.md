@@ -1,0 +1,400 @@
+# Banco de temas 2027 (formato explicativo 2D)
+
+Cada día usa el tema del mes que siga sin palomita, más 2 temas libres del mismo estilo (de preferencia comparaciones).
+Al usar uno, cambia `- [ ]` por `- [x]` y agrega el slug. Si al investigar un tema no se confirma o quedó viejo, sáltalo.
+Son solo títulos: TODO dato se investiga antes de escribir el guion.
+
+## Diciembre 2026 (29 al 31)
+- [ ] ¿Uvas, lentejas o maletas? De dónde salen los rituales de Año Nuevo
+- [ ] ¿Cohetes, luces o nada? Qué les pasa a los perros con el ruido
+- [ ] ¿Por qué el año empieza el 1 de enero?
+
+## Enero
+- [ ] ¿Gimnasio, casa o caminar?
+- [ ] ¿Ahorrar, pagar deudas o invertir primero?
+- [ ] ¿Agua fría o caliente para bañarte?
+- [ ] ¿Por qué se rompen los propósitos en febrero?
+- [ ] Rosca de Reyes: ¿por qué lleva un muñequito?
+- [ ] ¿Llantas de invierno, todo clima o normales?
+- [ ] ¿Calentar el carro o arrancar luego luego?
+- [ ] ¿Calentador de gas, eléctrico o leña?
+- [ ] ¿Por qué truena la casa de noche?
+- [ ] ¿Gripa, resfriado o alergia?
+- [ ] ¿Antibiótico para la gripa? Por qué no
+- [ ] ¿Miel, limón o jarabe?
+- [ ] ¿Cobija eléctrica o calentador?
+- [ ] ¿Por qué sale humo de tu boca con el frío?
+- [ ] ¿Aldi, Walmart o Target?
+- [ ] ¿Marca libre o de marca?
+- [ ] ¿Comprar por mayoreo sí conviene?
+- [ ] ¿Renta o comprar casa?
+- [ ] ¿Cuenta de cheques o de ahorro?
+- [ ] ¿Por qué suben el precio antes de la oferta?
+- [ ] ¿Qué pasa si pones diésel en gasolina?
+- [ ] ¿Batería de carro: cuándo te va a dejar tirado?
+- [ ] ¿Pasarle corriente al carro: qué cable va primero?
+- [ ] ¿Hielo negro: qué haces si patinas?
+- [ ] ¿Por qué se empaña el parabrisas?
+- [ ] ¿Zurdo o diestro: qué cambia?
+- [ ] ¿Por qué bostezas cuando otro bosteza?
+- [ ] ¿Monóxido de carbono: por qué no huele?
+- [ ] ¿Detector de humo o de gas?
+- [ ] ¿Qué significan las luces del tablero?
+- [ ] ¿Cuánto dura de verdad la comida congelada?
+
+## Febrero
+- [ ] ¿Taxes: solo, con contador o con programa?
+- [ ] ¿W-2, 1099 o ITIN?
+- [ ] ¿Reembolso rápido o esperar?
+- [ ] ¿Rosas, chocolates o cena?
+- [ ] ¿Por qué el chocolate mata a los perros?
+- [ ] ¿Oro, plata o acero?
+- [ ] ¿Diamante natural o de laboratorio?
+- [ ] ¿Super Bowl: por qué cuesta tanto un anuncio?
+- [ ] ¿Año bisiesto: qué pasaría sin él?
+- [ ] ¿Por qué febrero tiene 28 días?
+- [ ] ¿iPhone o Android?
+- [ ] ¿Celular nuevo, usado o reparado?
+- [ ] ¿Cargar el celular toda la noche lo daña?
+- [ ] ¿Cable barato o original?
+- [ ] ¿Wifi, datos o cable?
+- [ ] ¿Modo avión: para qué sirve de verdad?
+- [ ] ¿Contraseña, huella o cara?
+- [ ] ¿Te clonaron la tarjeta: qué haces primero?
+- [ ] ¿Mensaje falso del banco: cómo lo reconoces?
+- [ ] ¿Zelle, Cash App o PayPal?
+- [ ] ¿Remesas: banco, app o tienda?
+- [ ] ¿Por qué el dólar sube y baja?
+- [ ] ¿Café, té o bebida energética?
+- [ ] ¿Cuánta agua necesitas de verdad?
+- [ ] ¿Pan blanco o integral?
+- [ ] ¿Mantequilla o margarina?
+- [ ] ¿Aceite de oliva, vegetal o manteca?
+- [ ] ¿Huevo blanco o café?
+
+## Marzo
+- [ ] ¿Cambio de horario: quién lo inventó?
+- [ ] ¿Por qué Arizona no cambia el reloj?
+- [ ] ¿Alergia o catarro en primavera?
+- [ ] ¿Por qué estornudas con el sol?
+- [ ] ¿Abeja, avispa o avispón?
+- [ ] ¿Llanta ponchada: parche, líquido o cambiarla?
+- [ ] ¿Rotar llantas: para qué?
+- [ ] ¿Aceite sintético o normal?
+- [ ] ¿Cada cuánto se cambia el aceite?
+- [ ] ¿Frenos que rechinan: qué te avisan?
+- [ ] ¿Automático o estándar?
+- [ ] ¿Seguro mínimo o cobertura amplia?
+- [ ] ¿Choque: qué haces en los primeros 5 minutos?
+- [ ] ¿Te para la policía de tránsito: qué haces?
+- [ ] ¿Licencia, ID o Real ID?
+- [ ] ¿Camión, avión o carro para viajar?
+- [ ] ¿Asiento más seguro del avión?
+- [ ] ¿Turbulencia: puede tirar un avión?
+- [ ] ¿Qué pasa si se apaga un motor en el aire?
+- [ ] ¿Por qué no hay fila 13?
+- [ ] ¿Maleta documentada o de mano?
+- [ ] ¿Te cancelaron el vuelo: qué te deben?
+- [ ] ¿Hotel, motel o Airbnb?
+- [ ] ¿Lavadora de carga frontal o superior?
+- [ ] ¿Agua fría o caliente para lavar ropa?
+- [ ] ¿Suavizante: a qué ropa no?
+- [ ] ¿Secadora o tendedero?
+- [ ] ¿Refri: dónde va cada cosa?
+- [ ] ¿Fecha de caducidad o consumo preferente?
+- [ ] ¿Descongelar en agua, micro o refri?
+- [ ] ¿Lavar el pollo: sí o no?
+
+## Abril
+- [ ] ¿Taxes tarde: extensión o multa?
+- [ ] ¿Conejo de Pascua: por qué lleva huevos?
+- [ ] ¿Tornado: baño, sótano o carro?
+- [ ] ¿Granizo: qué haces manejando?
+- [ ] ¿Terremoto: puerta, mesa o correr?
+- [ ] ¿Inundación: cuánta agua mueve un carro?
+- [ ] ¿Carro en el agua: ventana o puerta?
+- [ ] ¿Incendio en la cocina: agua, tapa o harina?
+- [ ] ¿Extintor: cuál va para qué?
+- [ ] ¿Fuga de gas: qué NO debes tocar?
+- [ ] ¿Enchufe de 2 o de 3 patas?
+- [ ] ¿Por qué te da toques el carro?
+- [ ] ¿Regulador, multicontacto o extensión?
+- [ ] ¿Foco LED, ahorrador o normal?
+- [ ] ¿Qué aparato gasta más luz?
+- [ ] ¿Vampiros eléctricos: cuánto gastan apagados?
+- [ ] ¿Pintura mate, satinada o brillante?
+- [ ] ¿Clavo, tornillo o taquete?
+- [ ] ¿Martillo, taladro o adhesivo?
+- [ ] ¿Plomero: qué puedes arreglar tú?
+- [ ] ¿Destapar el caño: sosa, bomba o alambre?
+- [ ] ¿Cloro con qué NO se mezcla?
+- [ ] ¿Vinagre o bicarbonato?
+- [ ] ¿Jabón o gel antibacterial?
+- [ ] ¿Esponja: cada cuánto se tira?
+- [ ] ¿Perro o gato?
+- [ ] ¿Croquetas o comida de casa?
+- [ ] ¿Años de perro: es cierto que son 7?
+- [ ] ¿Garrapata: cómo se quita?
+- [ ] ¿Por qué los gatos caen parados?
+
+## Mayo
+- [ ] ¿5 de mayo o 16 de septiembre?
+- [ ] ¿Día de las madres: por qué es diferente en México?
+- [ ] ¿Carbón, leña o gas para la carne asada?
+- [ ] ¿Arrachera, ribeye o sirloin?
+- [ ] ¿Término medio o bien cocida?
+- [ ] ¿Cómo sabes si la carne ya se pasó?
+- [ ] ¿Tortilla de maíz o de harina?
+- [ ] ¿Salsa verde, roja o macha?
+- [ ] ¿Por qué pica el chile?
+- [ ] ¿Agua o leche para lo enchilado?
+- [ ] ¿Aguacate: cómo saber si ya está?
+- [ ] ¿Por qué lloras con la cebolla?
+- [ ] ¿Sandía, mango o piña?
+- [ ] ¿Sol de 10 a 4: qué tanto quema?
+- [ ] ¿Protector 30, 50 o 100?
+- [ ] ¿Lentes de sol: baratos o caros?
+- [ ] ¿Golpe de calor o agotamiento?
+- [ ] ¿Suero, agua o Gatorade?
+- [ ] ¿Mosquitos: por qué te pican más a ti?
+- [ ] ¿Repelente, vela o ventilador?
+- [ ] ¿Aire acondicionado, cooler o ventilador?
+- [ ] ¿A qué temperatura poner el aire?
+- [ ] ¿Ventanas o aire en el carro: qué gasta más?
+- [ ] ¿Niño dentro del carro: qué tan rápido sube el calor?
+- [ ] ¿Carro negro o blanco en verano?
+- [ ] ¿Por qué explotan las llantas en verano?
+- [ ] ¿Refresco normal, light o cero?
+- [ ] ¿Jugo o fruta?
+- [ ] ¿Memorial Day o Veterans Day?
+- [ ] ¿Lavar el carro en casa o en el autolavado?
+- [ ] ¿Cera, sellador o cerámico?
+
+## Junio
+- [ ] ¿Alberca, río o mar: cuál es más peligroso?
+- [ ] ¿Corriente de resaca: cómo sales?
+- [ ] ¿Medusa, raya o erizo?
+- [ ] ¿Tiburón: qué tan probable es?
+- [ ] ¿Por qué el mar es salado?
+- [ ] ¿Huracán: categoría 1 o 5?
+- [ ] ¿Mochila de emergencia: qué lleva?
+- [ ] ¿Marea alta o baja?
+- [ ] ¿Chaleco, llanta o flotis?
+- [ ] ¿Lancha, moto acuática o kayak?
+- [ ] ¿Víbora de cascabel: qué haces y qué no?
+- [ ] ¿Alacrán: cuáles sí son graves?
+- [ ] ¿Araña viuda o violinista?
+- [ ] ¿Perdido en el desierto: caminas o esperas?
+- [ ] ¿Cuánto duras sin agua?
+- [ ] ¿Cactus: puedes tomar su agua?
+- [ ] ¿Fogata: cómo se apaga bien?
+- [ ] ¿Tienda, hamaca o carro para acampar?
+- [ ] ¿Oso: corres, gritas o te haces el muerto?
+- [ ] ¿Día del padre: por qué es en junio?
+- [ ] ¿Bicicleta, patineta o scooter?
+- [ ] ¿Casco: cuándo se cambia?
+- [ ] ¿Moto o carro: cuál sale más barato?
+- [ ] ¿Tacos, burritos o quesadillas: de dónde salieron?
+- [ ] ¿Helado, nieve o paleta?
+- [ ] ¿Por qué se te congela el cerebro?
+- [ ] ¿Hielo en bolsa o hecho en casa?
+- [ ] ¿Hielera barata o Yeti?
+- [ ] ¿Pilas alcalinas, recargables o de litio?
+- [ ] ¿Gasolina: llenar el tanque o de a poquito?
+
+## Julio
+- [ ] ¿4 de julio: por qué hay cohetes?
+- [ ] ¿Cohetes: qué da cada color?
+- [ ] ¿Quemadura: agua, pasta o hielo?
+- [ ] ¿Lancha o crucero: qué pesa más y flota?
+- [ ] ¿Por qué flota un barco de acero?
+- [ ] ¿Rascacielos: por qué se mueven?
+- [ ] ¿Elevador que se cae: brincas o te acuestas?
+- [ ] ¿Escaleras eléctricas: para qué son los cepillos?
+- [ ] ¿Puente: por qué tiene ranuras?
+- [ ] ¿Semáforo: por qué rojo, amarillo y verde?
+- [ ] ¿Líneas blancas o amarillas?
+- [ ] ¿Letreros verdes, azules o cafés?
+- [ ] ¿Rotonda o semáforo?
+- [ ] ¿Tráfico fantasma: por qué se hace?
+- [ ] ¿Carril izquierdo: para qué es?
+- [ ] ¿Dormir manejando: qué sí funciona?
+- [ ] ¿Pasajero de adelante o de atrás: quién va más seguro?
+- [ ] ¿Silla de niño: hasta qué edad?
+- [ ] ¿Bolsa de aire: por qué no pegarte al volante?
+- [ ] ¿Cinturón: por qué se traba?
+- [ ] ¿Tesla, Toyota o Ford?
+- [ ] ¿Carro nuevo o usado?
+- [ ] ¿Agencia o particular?
+- [ ] ¿Leasing o financiar?
+- [ ] ¿Kilometraje: cuánto es mucho?
+- [ ] ¿Título limpio o salvage?
+- [ ] ¿Revisar un carro usado: qué ves primero?
+- [ ] ¿Troca o SUV?
+- [ ] ¿4x4 o tracción normal?
+- [ ] ¿Remolque: qué pasa si pesa de más?
+- [ ] ¿Por qué los trailers tienen tantas llantas?
+
+## Agosto
+- [ ] ¿Regreso a clases: Walmart, Target o Dollar Tree?
+- [ ] ¿Mochila: cuánto debe pesar?
+- [ ] ¿Laptop, tablet o Chromebook?
+- [ ] ¿Lápiz o pluma: por qué los niños usan lápiz?
+- [ ] ¿Escuela pública, charter o privada?
+- [ ] ¿Colegio comunitario o universidad?
+- [ ] ¿Beca o préstamo?
+- [ ] ¿Oficio o carrera?
+- [ ] ¿Electricista, plomero o soldador?
+- [ ] ¿Inglés: app, clases o series?
+- [ ] ¿Dormir 6, 7 u 8 horas?
+- [ ] ¿Siesta de 20 o de 90 minutos?
+- [ ] ¿Lonche: qué se echa a perder?
+- [ ] ¿Atún, jamón o huevo?
+- [ ] ¿Desayunar o ayunar?
+- [ ] ¿Leche entera, light o de almendra?
+- [ ] ¿Piojos: shampoo, peine o mayonesa?
+- [ ] ¿Lentes, contacto o cirugía?
+- [ ] ¿Caries: hilo, enjuague o pasta?
+- [ ] ¿Cepillo manual o eléctrico?
+- [ ] ¿Muelas del juicio: por qué salen?
+- [ ] ¿Por qué se te duerme el pie?
+- [ ] ¿Hipo: qué lo quita?
+- [ ] ¿Zumbido en el oído: qué es?
+- [ ] ¿Ambulancia, urgencias o clínica?
+- [ ] ¿911: qué decir primero?
+- [ ] ¿RCP: con respiración o solo manos?
+- [ ] ¿Atragantado: palmadas o Heimlich?
+- [ ] ¿Infarto o ansiedad: señales?
+- [ ] ¿Sangrado: trapo, torniquete o alcohol?
+- [ ] ¿Alcohol, agua oxigenada o jabón para heridas?
+
+## Septiembre
+- [ ] ¿16 de septiembre: qué se celebra?
+- [ ] ¿Pozole rojo, verde o blanco?
+- [ ] ¿Mole, chile en nogada o pozole?
+- [ ] ¿Tequila, mezcal o sotol?
+- [ ] ¿Mariachi, banda o norteño: qué los distingue?
+- [ ] ¿Labor Day o 1 de mayo?
+- [ ] ¿Salario por hora o fijo?
+- [ ] ¿Overtime: cuándo te lo deben pagar?
+- [ ] ¿Contratista o empleado?
+- [ ] ¿Renunciar o que te corran?
+- [ ] ¿Seguro médico: copago o deducible?
+- [ ] ¿Medicina de patente o genérica?
+- [ ] ¿Seguro de vida: para quién sí?
+- [ ] ¿Crédito: qué sube y qué baja tu score?
+- [ ] ¿Pagar el mínimo: cuánto tardas?
+- [ ] ¿Préstamo personal, tarjeta o casa de empeño?
+- [ ] ¿Trabajo desde casa o estafa?
+- [ ] ¿Cómo saber si un billete es falso?
+- [ ] ¿Por qué el billete de 2 dólares es raro?
+- [ ] ¿Moneda: por qué tiene rayitas en la orilla?
+- [ ] ¿Código de barras: qué dice?
+- [ ] ¿Código QR: cómo funciona?
+- [ ] ¿GPS: cómo sabe dónde estás?
+- [ ] ¿Bluetooth o wifi?
+- [ ] ¿Microondas: es peligroso?
+- [ ] ¿Freidora de aire, horno o sartén?
+- [ ] ¿Teflón, acero o hierro?
+- [ ] ¿Gas, eléctrica o inducción?
+- [ ] ¿Olla exprés: por qué no explota?
+- [ ] ¿Lavavajillas o a mano: qué gasta más agua?
+
+## Octubre
+- [ ] ¿Halloween o Día de Muertos?
+- [ ] ¿Calabaza: por qué se le hace cara?
+- [ ] ¿Dulces: cuál compra más la gente?
+- [ ] ¿Vampiro, hombre lobo o zombi: de dónde salió?
+- [ ] ¿Casa embrujada o tubería vieja?
+- [ ] ¿Por qué te gusta que te asusten?
+- [ ] ¿Tabla ouija: por qué se mueve?
+- [ ] ¿Parálisis de sueño: qué es?
+- [ ] ¿Pesadilla o terror nocturno?
+- [ ] ¿Gato negro: por qué da mala suerte?
+- [ ] ¿Viernes 13: de dónde viene?
+- [ ] ¿Murciélagos: son ciegos?
+- [ ] ¿Luna llena: sí afecta?
+- [ ] ¿Eclipse: lentes, cartón o celular?
+- [ ] ¿Estrella fugaz o satélite?
+- [ ] ¿Marte o la Luna: dónde vivirías?
+- [ ] ¿Qué pasa si sales al espacio sin traje?
+- [ ] ¿Agujero negro: qué te haría?
+- [ ] ¿Submarino: por qué no se aplasta?
+- [ ] ¿Qué tan profundo es el mar?
+- [ ] ¿Dinosaurios: por qué desaparecieron?
+- [ ] ¿Volcán: lava, ceniza o gas?
+- [ ] ¿Diamante: de dónde sale?
+- [ ] ¿Petróleo: qué cosas de tu casa lo llevan?
+- [ ] ¿Plástico 1, 2 o 5: cuál se recicla?
+- [ ] ¿Vidrio, lata o plástico?
+- [ ] ¿Vacuna de la gripa: cada año?
+- [ ] ¿Limpiar o cambiar el filtro del aire?
+- [ ] ¿Calefacción: a cuánto ponerla?
+- [ ] ¿Humedad o moho: cómo saber?
+- [ ] ¿Cempasúchil: por qué guía a los muertos?
+
+## Noviembre
+- [ ] ¿Día de Muertos: qué lleva una ofrenda?
+- [ ] ¿Pan de muerto: qué significan los huesitos?
+- [ ] ¿Black Friday, Cyber Monday o Buen Fin?
+- [ ] ¿TV de 55, 65 o 75?
+- [ ] ¿LED, QLED u OLED?
+- [ ] ¿4K: sí se nota?
+- [ ] ¿Garantía extendida: sí o no?
+- [ ] ¿Oferta real o falsa: cómo saber?
+- [ ] ¿Pavo, pollo o jamón?
+- [ ] ¿Descongelar el pavo: cuántos días?
+- [ ] ¿Pavo frito: por qué se incendia?
+- [ ] ¿Thanksgiving: qué pasó de verdad?
+- [ ] ¿Sobras: cuántos días duran?
+- [ ] ¿Por qué da sueño después de cenar?
+- [ ] ¿Viajar en puente: qué día conviene?
+- [ ] ¿Venado en la carretera: frenas o esquivas?
+- [ ] ¿Luces altas o bajas en la niebla?
+- [ ] ¿Manejar con lluvia: cuánto tardas en frenar?
+- [ ] ¿Anticongelante o agua?
+- [ ] ¿Chamarra de pluma, lana o sintética?
+- [ ] ¿Capas o una chamarra gorda?
+- [ ] ¿Botas: impermeables o repelentes?
+- [ ] ¿Cobertor, colcha o edredón?
+- [ ] ¿Colchón: resorte, memory foam o látex?
+- [ ] ¿Almohada: boca arriba, de lado o boca abajo?
+- [ ] ¿Roncar: cuándo preocuparse?
+- [ ] ¿Vitamina C: sí quita la gripa?
+- [ ] ¿Té, caldo o sopa?
+- [ ] ¿Donar, vender o tirar?
+- [ ] ¿Propina: cuánto y a quién?
+
+## Diciembre 2027
+- [ ] ¿Árbol natural o artificial?
+- [ ] ¿Luces LED o de las de antes?
+- [ ] ¿Cuánto sube la luz con los foquitos?
+- [ ] ¿Extensión de Navidad: cuántas puedes conectar?
+- [ ] ¿Santa, Niño Dios o Reyes?
+- [ ] ¿Por qué Santa viste de rojo?
+- [ ] ¿Nochebuena: de dónde es la flor?
+- [ ] ¿Posada: por qué se pide?
+- [ ] ¿Piñata: qué significan los picos?
+- [ ] ¿Tamales de rojo, verde o dulce?
+- [ ] ¿Bacalao, romeritos o pavo?
+- [ ] ¿Ponche, champurrado o chocolate?
+- [ ] ¿Regalo, tarjeta o efectivo?
+- [ ] ¿Amazon, tienda o segunda mano?
+- [ ] ¿Paquete robado: qué haces?
+- [ ] ¿Recibo de regalo: para qué?
+- [ ] ¿Envío a México: paquetería, autobús o avión?
+- [ ] ¿Cruzar la frontera: qué debes declarar?
+- [ ] ¿Viajar por tierra a México: qué papeles?
+- [ ] ¿Permiso de carro para México?
+- [ ] ¿Cambiar dólares: casa de cambio, banco o cajero?
+- [ ] ¿Aguinaldo: gastar, pagar o ahorrar?
+- [ ] ¿Tomar y manejar: cuánto es demasiado?
+- [ ] ¿Cruda: qué sí ayuda?
+- [ ] ¿Balas al aire: por qué matan?
+- [ ] ¿Pirotecnia: cómo no perder un dedo?
+- [ ] ¿Nieve: por qué no hay dos copos iguales?
+- [ ] ¿Polo Norte o Polo Sur?
+- [ ] ¿Vino, sidra o champaña?
+- [ ] Los errores de dinero de fin de año
+- [ ] ¿Propósitos: uno, tres o diez?
+

@@ -4,11 +4,13 @@
 Ya NO se usan: caricatura.py, escenas 3D "cómo funciona", Top 5, fotos fijas, HelloGen, Higgsfield ni ElevenLabs.
 
 ## 0. Cuántos videos tocan
-Con getScheduledPosts (brandId 5928916, America/Hermosillo) mira de hoy a 3 días adelante los horarios 09:00, 14:00 y 20:00.
-Cuenta solo publicaciones con `draft: false`. Llena los huecos más próximos, máximo 3 videos por corrida, siempre al menos 20 min en el futuro.
+Con getScheduledPosts (brandId 5928916, America/Hermosillo) mira de hoy a 5 días adelante los horarios 09:00, 14:00 y 20:00.
+Cuenta solo publicaciones con `draft: false`. Llena los huecos más próximos, máximo 4 videos por corrida (3 del día y 1 para ir juntando días de reserva), siempre al menos 20 min en el futuro.
 Si no hay huecos en esos días, termina en silencio.
 
 ## 1. Tema
+Eduardo pidió este formato para TODO 2027, sin fecha de fin. Toma el tema del mes en `TEMAS_2027.md` y completa con temas libres del mismo estilo.
+Los lunes mira en Metricool qué videos de la semana tuvieron más vistas y haz más temas parecidos.
 Comparaciones "¿A, B o C?", "¿por qué...?", "¿qué pasa si...?" y "N secretos de..." de la vida diaria que le sirvan a un latino en México o Estados Unidos:
 compras, dinero, carros, casa, viajes, salud cotidiana, tecnología. Mezcla: 2 de 3 deben ser comparaciones.
 Investiga con WebSearch cada cifra, precio, ley o consejo; lo que no se confirme, no va. En seguridad o salud, solo fuentes serias. Nada de noticias, política ni crimen.
