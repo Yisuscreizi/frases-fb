@@ -1,0 +1,48 @@
+{
+ "slug": "1224_pm",
+ "titulo": "¿Mentir, exagerar o decir la verdad?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "En tu entrevista de la visa: ¿mientes, exageras o dices la *verdad?*"
+  },
+  {
+   "id": "promesa",
+   "texto": "Parece obvio. Pero mucha gente se *equivoca* por los nervios."
+  },
+  {
+   "id": "mentir",
+   "texto": "Si mientes y te cachan, te pueden cerrar la puerta para *siempre.*"
+  },
+  {
+   "id": "exagerar",
+   "texto": "Si exageras, es muy fácil que te *contradigas.*"
+  },
+  {
+   "id": "verdad",
+   "texto": "Lo que funciona es simple: la verdad, clara y *corta.*"
+  },
+  {
+   "id": "ejemplo",
+   "texto": "¿A dónde vas? A Disney, 5 días, con mi familia. Y *listo.*",
+   "decir": "¿A dónde vas? A Disney, cinco días, con mi familia. Y listo."
+  },
+  {
+   "id": "lazos",
+   "texto": "Y demuestra que tienes razones para *regresar:* tu trabajo, tu casa, tu familia."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: mentir, *nunca.* Exagerar, *tampoco.* La verdad, *siempre.*"
+  },
+  {
+   "id": "oferta",
+   "texto": "En Visa Fast te preparamos para tu *entrevista.*"
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

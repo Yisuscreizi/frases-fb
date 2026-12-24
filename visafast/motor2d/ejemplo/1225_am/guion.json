@@ -1,0 +1,40 @@
+{
+ "slug": "1225_am",
+ "titulo": "¿Ropa, celular o tu visa?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¡Feliz Navidad! ¿Qué prefieres: ropa, celular, o tu *visa?*"
+  },
+  {
+   "id": "foto1",
+   "texto": "Mira: esta familia ya la tiene. *Aprobados* los cuatro."
+  },
+  {
+   "id": "foto2",
+   "texto": "Estos papás también. Aprobados los *dos.*"
+  },
+  {
+   "id": "foto3",
+   "texto": "Y hasta un *bebé* ya tiene la suya."
+  },
+  {
+   "id": "ref",
+   "texto": "Ya son más de 1,500 *referencias* de clientes.",
+   "decir": "Ya son más de mil quinientas referencias de clientes."
+  },
+  {
+   "id": "como",
+   "texto": "Te ayudamos desde *cero:* trámite, asesoría y adelanto de cita."
+  },
+  {
+   "id": "familia",
+   "texto": "Y en familia, tienes precio *especial.*"
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "1226_pm",
+ "titulo": "¿Aprobada, negada o pendiente?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Sales de tu entrevista de la visa: ¿aprobada, negada o *pendiente?*"
+  },
+  {
+   "id": "aprobada",
+   "texto": "Si te aprueban, se quedan con tu *pasaporte* para ponerle la visa."
+  },
+  {
+   "id": "negada",
+   "texto": "Si te la niegan, muchas veces es porque no los convenciste de que vas a *regresar.*"
+  },
+  {
+   "id": "pendiente",
+   "texto": "Y si te dan una hoja que dice 221 *G,* tu caso quedó detenido.",
+   "decir": "Y si te dan una hoja que dice dos veintiuno ge, tu caso quedó detenido."
+  },
+  {
+   "id": "falta",
+   "texto": "Puede ser que falte un *documento,* o que quieran revisar más."
+  },
+  {
+   "id": "plazo",
+   "texto": "Ojo: si te piden papeles, tienes un *año* para entregarlos."
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: aprobada, a *esperar.* Negada, a *corregir.* Pendiente, a *completar.*"
+  },
+  {
+   "id": "oferta",
+   "texto": "¿No entiendes tu hoja? Mándanosla, y te la *explicamos.*"
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "1224_noche",
+ "titulo": "¿Semana Santa, verano o Navidad?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Semana Santa, verano o Navidad? ¿Cuándo quieres conocer Estados *Unidos?*"
+  },
+  {
+   "id": "espera",
+   "texto": "Para cualquiera de las tres, el error es el mismo: dejar la visa para el *último.*"
+  },
+  {
+   "id": "pasos",
+   "texto": "Primero llenas tu solicitud. Luego pagas. Y después esperas tu *cita.*"
+  },
+  {
+   "id": "fila",
+   "texto": "Y ahí está el problema: las citas se *llenan,* y a veces hay que esperar meses."
+  },
+  {
+   "id": "boletos",
+   "texto": "Por eso, no compres tus boletos de avión *antes* de tener la visa."
+  },
+  {
+   "id": "adelanto",
+   "texto": "Nosotros te ayudamos a buscar un *adelanto* de cita."
+  },
+  {
+   "id": "familia",
+   "texto": "Y si van todos, hay precio especial para *familias.*"
+  },
+  {
+   "id": "navidad",
+   "texto": "Esta Navidad, regálate el primer *paso.* ¡Feliz Navidad!"
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

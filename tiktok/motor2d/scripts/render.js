@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /* node render.js escenas.js tiempos.json voz.wav salida.mp4 [--sfx 0.5] [--musica pista.mp3]
    node render.js escenas.js tiempos.json --hoja hoja.jpg [--cada 1]      hoja de contacto (revisar antes de renderizar)
-   node render.js escenas.js tiempos.json --cuadro 12.5 foto.jpg          un cuadro (tambien sirve para la portada) */
+   node render.js escenas.js tiempos.json --cuadro 12.5 foto.jpg          un cuadro (tambien sirve para la portada)
+   --fotos carpeta   carga las fotos de una carpeta local para K.foto('nombre') */
 const fs = require('fs'), path = require('path'), { spawn, spawnSync } = require('child_process');
-const { createCanvas, GlobalFonts } = require('@napi-rs/canvas');
+const { createCanvas, GlobalFonts, loadImage } = require('@napi-rs/canvas');
 for (const f of ['FigB', 'FigX']) GlobalFonts.registerFromPath(path.join(__dirname, '..', 'assets', f + '.ttf'), f);
 const A = process.argv.slice(2), op = (n, d) => { const i = A.indexOf(n); return i < 0 ? d : A[i + 1]; };
 const W = 1080, H = 1920, FPS = 30, cv = createCanvas(W, H), x = cv.getContext('2d'), K = require('./kit.js')(x);
@@ -22,6 +23,7 @@ const SR = 48000;
 const FX = { pop: [.09, (t, r) => Math.sin(6.283 * (420 + 5200 * t) * t) * Math.exp(-t * 38)], zum: [.28, (t, r) => r * Math.sin(Math.PI * t / .28) ** 2 * .55, .12], golpe: [.22, (t, r) => Math.sin(6.283 * 95 * t * (1 - t)) * Math.exp(-t * 18) + r * .5 * Math.exp(-t * 70)], moneda: [.4, t => (Math.sin(6.283 * (t < .07 ? 1319 : 1760) * t)) * .5 * Math.exp(-t * 9)], error: [.3, t => Math.sign(Math.sin(6.283 * 150 * t)) * .3 * Math.exp(-t * 7)], bien: [.45, t => (Math.sin(6.283 * 784 * t) + (t > .1 ? Math.sin(6.283 * 1175 * t) : 0)) * .32 * Math.exp(-t * 7)], tic: [.03, (t, r) => r * Math.exp(-t * 180)] };
 function sonidos(vol, out) { const b = new Float32Array(Math.ceil((Ti.duracion + 1) * SR)); const pon = (n, t0) => { const f = FX[n]; if (!f) throw Error(`Sonido "${n}" no existe: ${Object.keys(FX)}`); let s = 7, lp = 0; for (let i = 0; i < f[0] * SR; i++) { s = (s * 16807) % 2147483647; let r = s / 1073741823.5 - 1; if (f[2]) { lp += (r - lp) * f[2]; r = lp * 2.2; } const k = Math.round(t0 * SR) + i; if (k >= 0 && k < b.length) b[k] += f[1](i / SR, r) * vol * .5; } }; E.forEach((e, i) => { if (i) pon('zum', e.t0 - .1); sons(e).forEach(([n, t]) => pon(n, t)); }); const h = Buffer.alloc(44); h.write('RIFF', 0); h.writeUInt32LE(36 + b.length * 4, 4); h.write('WAVEfmt ', 8); h.writeUInt32LE(16, 16); h.writeUInt16LE(3, 20); h.writeUInt16LE(1, 22); h.writeUInt32LE(SR, 24); h.writeUInt32LE(SR * 4, 28); h.writeUInt16LE(4, 32); h.writeUInt16LE(32, 34); h.write('data', 36); h.writeUInt32LE(b.length * 4, 40); fs.writeFileSync(out, Buffer.concat([h, Buffer.from(b.buffer)])); }
 (async () => {
+  if (op('--fotos')) { const d = op('--fotos'); for (const f of fs.readdirSync(d)) if (/\.(jpe?g|png|webp)$/i.test(f)) K.fotos[path.parse(f).name] = await loadImage(path.join(d, f)); }
   if (A.includes('--cuadro')) { const i = A.indexOf('--cuadro'); cuadro(+A[i + 1]); fs.writeFileSync(A[i + 2], cv.toBuffer('image/jpeg', 92)); return; }
   if (A.includes('--hoja')) { const paso = +op('--cada', 1), ts = []; for (let t = +op('--de', 0) + .01; t < Math.min(Ti.duracion, +op('--a', 1e9)); t += paso) ts.push(t); const n = Math.min(8, ts.length), w = 240, h = 427, S = createCanvas(n * w, Math.ceil(ts.length / n) * h), s = S.getContext('2d'); ts.forEach((t, i) => { cuadro(t); s.drawImage(cv, i % n * w, Math.floor(i / n) * h, w, h); s.fillStyle = '#000'; s.fillRect(i % n * w, Math.floor(i / n) * h, 52, 22); s.fillStyle = '#ff0'; s.font = '17px FigB'; s.fillText(t.toFixed(1), i % n * w + 4, Math.floor(i / n) * h + 16); }); fs.writeFileSync(op('--hoja'), S.toBuffer('image/jpeg', 85)); console.log(`${E.length} escenas, ${ts.length} cuadros`); return; }
   const [voz, sal] = [A[2], A[3]], vol = +op('--sfx', .5), mus = op('--musica'), tmp = sal + '.sfx.wav'; sonidos(vol, tmp);

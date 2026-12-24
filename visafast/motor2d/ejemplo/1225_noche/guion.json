@@ -1,0 +1,43 @@
+{
+ "slug": "1225_noche",
+ "titulo": "Te negaron la visa: ¿te rindes, esperas o vuelves a intentar?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Te negaron la visa. ¿Te rindes, esperas, o vuelves a *intentar?*"
+  },
+  {
+   "id": "calma",
+   "texto": "Respira. Que te digan que no, casi nunca es para *siempre.*"
+  },
+  {
+   "id": "razon",
+   "texto": "La razón más común: no demostraste que vas a *regresar* a tu país."
+  },
+  {
+   "id": "pago",
+   "texto": "Para volver a intentar, llenas otra solicitud, y *pagas* otra vez."
+  },
+  {
+   "id": "error",
+   "texto": "Por eso, el error es volver a ir *igualito* que la primera vez."
+  },
+  {
+   "id": "cambia",
+   "texto": "Primero revisa qué falló: una contradicción, un dato mal puesto, o pocas *pruebas.*"
+  },
+  {
+   "id": "resumen",
+   "texto": "Así que: no te *rindas.* Corrige. Y vuelve mejor *preparado.*"
+  },
+  {
+   "id": "oferta",
+   "texto": "En Visa Fast revisamos tu caso *contigo,* paso a paso."
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

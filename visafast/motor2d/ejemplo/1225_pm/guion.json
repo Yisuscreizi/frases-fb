@@ -1,0 +1,44 @@
+{
+ "slug": "1225_pm",
+ "titulo": "¿Una, dos o tres estrellitas en tu visa?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Tu visa tiene una, dos o tres *estrellitas* abajo de tu foto?"
+  },
+  {
+   "id": "rumor",
+   "texto": "Dicen que mientras más tengas, más te *vigilan.* ¿Será cierto?"
+  },
+  {
+   "id": "mito",
+   "texto": "Pues un excónsul de Estados Unidos dijo que no: que es un *mito.*",
+   "decir": "Pues un ex cónsul de Estados Unidos dijo que no: que es un mito."
+  },
+  {
+   "id": "logica",
+   "texto": "Piénsalo: si fueras un riesgo, no te habrían dado la *visa.*"
+  },
+  {
+   "id": "sistema",
+   "texto": "Según él, el sistema las pone *solito.*"
+  },
+  {
+   "id": "oficial",
+   "texto": "Eso sí: no hay una explicación *oficial* del gobierno."
+  },
+  {
+   "id": "importa",
+   "texto": "Lo que sí debes revisar es la fecha de *vencimiento,* y que tu nombre esté bien escrito."
+  },
+  {
+   "id": "renovar",
+   "texto": "Y si ya se te va a vencer, te ayudamos a *renovarla.*"
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

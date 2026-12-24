@@ -1,0 +1,15 @@
+module.exports = (K, T) => { const { C, t, P, latido, logo, bandera, evid, cta, conMarca, tabla, consulado, ventana, NAVY, ROJO } = require('../comun.js')(K, T), { x } = K, ya = q => K.ya(q);
+  const per = (X, o, s = 1.25, y = 1700) => K.en(X, y, () => K.persona(o), { s });
+  const A = [['HERMOSILLO', C.naranja], ['TIJUANA', C.azul], ['MONTERREY', C.verde]];
+  const pin = (c) => { K.camino('M0 0 C-70 -90 -95 -120 -95 -170 A95 95 0 0 1 95 -170 C95 -120 70 -90 0 0 Z', c); K.circ(0, -170, 40, '#fff'); };
+  const una = (id, ciudad, e, fondo, w, rot, ap) => ({ desde: e, fondo, dibuja(q, t0) { evid(id, 540, 1110, t0, { w, rot }); K.pop(540, 625, t0 + .2, () => K.pildora(ciudad, C.pAmarillo, 66)); K.sello(540, 1650, ap, () => K.pildora('APROBADA', C.pVerde, 84)); K.bien(890, 760, ap, 80); } });
+  return conMarca([
+    { desde: 'gancho', banda: true, dibuja() { K.exterior(); A.forEach(([s, c], i) => { const a = i ? t('gancho', s.toLowerCase()) : -.3; K.cae(195 + i * 345, 1080, a, () => pin(c), { s: 1.25, d: .42 }); K.pop(195 + i * 345, 1150, a + .2, () => K.pildora(s, C.pBlanco, 40)); }); const d = t('gancho', 'dónde'); per(540, { ropa: C.morado, gesto: ya(d) ? 'piensa' : 'feliz' }, 1, 1810); K.pop(740, 1330, d, () => K.globo('?')); } },
+    una('8741a1c5', 'HERMOSILLO', 'foto1', 'naranja', 760, -.02, t('foto1', 'aprobada')),
+    una('d83dc533', 'TIJUANA', 'foto2', 'marino', 800, .02, t('foto2', 'aprobada')),
+    una('a7d494b1', 'MONTERREY', 'foto3', 'verde', 720, -.02, t('foto3', 'monterrey') + .1),
+    { desde: 'foto4', fondo: 'morado', dibuja(q, t0) { const l = t('foto4', 'laredo') - .3, j = t('foto4', 'juárez') - .5, m = t('foto4', 'méxico') - .8; evid('72c44acd', 290, 960, l, { w: 430, h: 560, rot: -.05 }); evid('59eabea9', 800, 960, j, { w: 430, h: 560, rot: .05 }); evid('9476857e', 540, 1400, m, { w: 430, h: 480, rot: -.01 }); K.pop(280, 625, l + .2, () => K.pildora('NUEVO LAREDO', C.pAmarillo, 44)); K.pop(800, 625, j + .2, () => K.pildora('CD. JUÁREZ', C.pAmarillo, 44)); K.pop(540, 1700, m + .2, () => K.pildora('CIUDAD DE MÉXICO', C.pAmarillo, 48)); } },
+    { desde: 'ref', fondo: 'rojo', dibuja(q, t0) { K.pop(540, 960, t0, () => K.txt('+' + K.numero(0, 1500, t0, 1.6), 0, 0, 260, '#fff')); P('REFERENCIAS DE TODO EL PAÍS', 'pAmarillo', t('ref', 'todo'), 1160, 54); [[C.rosa, 170], [C.azul, 355], [C.naranja, 540], [C.verde, 725], [C.amarillo, 910]].forEach(([c, X], i) => K.sube(X, 1740, t0 + .3 + i * .12, () => K.persona({ ropa: c, brazos: 'arriba' }), { s: .85 })); } },
+    { desde: 'lejos', fondo: 'azul', dibuja(q, t0) { const e = t('lejos', 'escribes'), o = t('lejos', 'orientamos'); K.sube(540, 1180, t0, () => K.telefono(() => { K.rr(-300, -500, 600, 1000, 0, '#efe7dd'); K.pop(40, -190, e, () => { K.rr(-150, -48, 300, 96, 26, '#d8f5cf'); K.txt('Quiero mi visa', 0, 2, 36, C.tinta); }); K.pop(-20, -40, o, () => { K.rr(-160, -48, 320, 96, 26, '#fff'); K.txt('¡Te orientamos!', 0, 2, 36, C.tinta); }); K.pop(0, 150, o + .3, () => K.whatsapp(80)); }), { s: 1 }); P('DESDE CUALQUIER ESTADO', 'pAmarillo', t('lejos', 'vivas') - .2, 650, 58); } },
+    cta({ linea: 'TE AYUDAMOS DONDE ESTÉS' }),
+  ]); };

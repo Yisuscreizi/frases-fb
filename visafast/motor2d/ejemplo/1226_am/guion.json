@@ -1,0 +1,40 @@
+{
+ "slug": "1226_am",
+ "titulo": "¿Hermosillo, Tijuana o Monterrey?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "¿Hermosillo, Tijuana o Monterrey? ¿Dónde te toca tu *cita?*"
+  },
+  {
+   "id": "foto1",
+   "texto": "De Hermosillo nos llegó esta: una más *aprobada.*"
+  },
+  {
+   "id": "foto2",
+   "texto": "Esta es de *Tijuana.* También aprobada."
+  },
+  {
+   "id": "foto3",
+   "texto": "Y esta, de *Monterrey.*"
+  },
+  {
+   "id": "foto4",
+   "texto": "También nos llegan de Nuevo Laredo, de Ciudad *Juárez* y de la Ciudad de México."
+  },
+  {
+   "id": "ref",
+   "texto": "Ya son más de 1,500 referencias, de todo el *país.*",
+   "decir": "Ya son más de mil quinientas referencias, de todo el país."
+  },
+  {
+   "id": "lejos",
+   "texto": "No importa dónde vivas: nos escribes, y te *orientamos.*"
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}

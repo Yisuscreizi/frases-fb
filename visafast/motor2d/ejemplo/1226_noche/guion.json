@@ -1,0 +1,44 @@
+{
+ "slug": "1226_noche",
+ "titulo": "¿Qué llevas a tu cita de la visa?",
+ "frases": [
+  {
+   "id": "gancho",
+   "texto": "Mañana es tu cita de la visa. ¿Qué *llevas?*"
+  },
+  {
+   "id": "uno",
+   "texto": "Uno: tu *pasaporte* vigente. Sin él, no hay nada que hacer."
+  },
+  {
+   "id": "dos",
+   "texto": "Dos: la hoja de confirmación del *DS-160.* Es la que trae código de barras.",
+   "decir": "Dos: la hoja de confirmación del de ese ciento sesenta. Es la que trae código de barras."
+  },
+  {
+   "id": "tres",
+   "texto": "Tres: tu confirmación de *cita.*"
+  },
+  {
+   "id": "cuatro",
+   "texto": "Y cuatro: papeles que demuestren tu trabajo, tus estudios o tu *familia.*"
+  },
+  {
+   "id": "ojo",
+   "texto": "No siempre te los piden. Pero si te los piden y no los traes, la cosa se *complica.*"
+  },
+  {
+   "id": "celular",
+   "texto": "¿Y el *celular?* Pregunta antes: en muchos consulados no te dejan entrar con él."
+  },
+  {
+   "id": "oferta",
+   "texto": "Nosotros te decimos exactamente qué llevar en *tu* caso."
+  },
+  {
+   "id": "cta",
+   "texto": "Escríbenos al WhatsApp: 642 109 2078",
+   "decir": "Escríbenos al WhatsApp: sesenta y cuatro, veintiuno, cero nueve, veinte, setenta y ocho."
+  }
+ ]
+}
