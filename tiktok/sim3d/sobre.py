@@ -14,7 +14,8 @@ W, H, FPS = 1080, 1920, 30
 G = json.load(open(f'{D}/guion.json', encoding='utf8')); TM = json.load(open(f'{D}/out/tiempos.json', encoding='utf8'))
 E = json.load(open(f'{D}/escena.json', encoding='utf8'))
 FR = {f['id']: f for f in TM['frases']}
-DUR = max(TM['duracion'] + 0.6, 61.5)
+_fin = max(p['t1'] for f in TM['frases'] for p in f['palabras'])
+DUR = max(min(TM['duracion'], _fin + 1.2) + 0.6, 61.5)
 FB, FX = 'FigB', 'FigX'
 def T(fid, word=None, k=1):
     f = FR[fid]
@@ -29,7 +30,8 @@ def ease(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
 def hexc(h): h = h.lstrip('#'); return tuple(int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
 YEL = hexc('#ffd23f')
 ALT = PAR.get('alt')
-KF = sorted([(T(fid, w) if w else T(fid), v) for fid, w, v in E['claves']])
+TXT = sorted([(T(fid, w) if w else T(fid), v) for fid, w, v in E.get('textos', [])])
+KF = sorted([(T(fid, w) if w else T(fid), v) for fid, w, v in E['claves']]) if E.get('claves') else [(0, 0)]
 def valor(t):
     if ALT:
         i = min(len(ALT) - 1, max(0, int(t * FPS))); return ALT[i]
@@ -83,7 +85,12 @@ def overlay(c, t):
     rr(c, mx, my, mw, mh, 22); c.set_source_rgba(0, 0, 0, .55); c.fill()
     rr(c, mx, my, mw, mh, 22); c.set_source_rgba(1, 1, 1, .25); c.set_line_width(2); c.stroke()
     c.rectangle(mx + 18, my + 22, 8, mh - 44); c.set_source_rgb(*YEL); c.fill()
-    c.select_font_face(FX, 0, 1); c.set_font_size(66); s_ = fmt(v); e = c.text_extents(s_)
+    s_ = fmt(v)
+    if TXT:
+        s_ = TXT[0][1]
+        for tt_, vv in TXT:
+            if t >= tt_: s_ = vv
+    c.select_font_face(FX, 0, 1); c.set_font_size(66); e = c.text_extents(s_)
     sz = 66 if e.width < mw - 70 else 66 * (mw - 70) / e.width
     c.set_font_size(sz); e = c.text_extents(s_)
     c.move_to(mx + 40, my + 88); c.text_path(s_); c.set_source_rgb(*YEL); c.fill(); c.new_path()
@@ -102,8 +109,10 @@ def overlay(c, t):
     t1 = T(G['frases'][1]['id'])
     if t < t1:
         a = ease(t / .35); s3 = 0.8 + 0.2 * a
+        c.select_font_face(FX, 0, 1); c.set_font_size(96)
+        wmax = max(c.text_extents(l).width for l in E['titulo']); fs_ = 96 * min(1.0, 960 / wmax)
         for k, line in enumerate(E['titulo']):
-            stroke_text(c, line, 540, 820 + k * 120, 96 * s3, YEL if k == len(E['titulo']) - 1 else (1, 1, 1), sw=16, a=a)
+            stroke_text(c, line, 540, 820 + k * 120, fs_ * s3, YEL if k == len(E['titulo']) - 1 else (1, 1, 1), sw=16, a=a)
     # subtítulo chico arriba (frase actual, cajita negra)
     fa = None
     for f in TM['frases']:
