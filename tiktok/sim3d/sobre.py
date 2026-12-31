@@ -154,9 +154,31 @@ def overlay(c, t):
                 c.restore()
             x += ww + sp
 
+# ---- capa 8: posproceso de cine (bloom, aberración cromática, viñeta, grano) ----
+REALP = E.get('real', False)
+_yy, _xx = np.mgrid[0:H, 0:W]
+_vig = (1 - 0.22 * (((_xx - W / 2) / (H / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2) ** 1.5).clip(0.7, 1).astype(np.float32)[..., None]
+_rng = np.random.default_rng(7)
+def post_real(bg):
+    f = bg.astype(np.float32)
+    small = cv2.resize(f, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    hi = np.clip(small - 225, 0, None)
+    bloom = cv2.GaussianBlur(hi, (0, 0), 9) * 0.8 + cv2.GaussianBlur(hi, (0, 0), 25) * 0.5
+    f += cv2.resize(bloom, (W, H), interpolation=cv2.INTER_LINEAR)
+    # aberración cromática leve (rojo y azul se separan en los bordes)
+    M1 = np.float32([[1.003, 0, -W * 0.0015], [0, 1.003, -H * 0.0015]]); M2 = np.float32([[0.997, 0, W * 0.0015], [0, 0.997, H * 0.0015]])
+    f[..., 0] = cv2.warpAffine(f[..., 0], M1, (W, H), borderMode=cv2.BORDER_REFLECT)
+    f[..., 2] = cv2.warpAffine(f[..., 2], M2, (W, H), borderMode=cv2.BORDER_REFLECT)
+    # contraste tipo película
+    f = 255 * (1 / (1 + np.exp(-(f / 255 - 0.5) * 3.6)) - 0.142) / 0.716
+    f *= _vig
+    f += _rng.normal(0, 3.0, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1)
+    return np.clip(f, 0, 255).astype(np.uint8)
+
 surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
 buf = np.ndarray((H, W, 4), np.uint8, surf.get_data())
 def componer(bg_rgb, t):
+    if REALP: bg_rgb = post_real(bg_rgb)
     buf[:, :, 0] = bg_rgb[:, :, 2]; buf[:, :, 1] = bg_rgb[:, :, 1]; buf[:, :, 2] = bg_rgb[:, :, 0]; buf[:, :, 3] = 255
     surf.mark_dirty(); c = cairo.Context(surf); overlay(c, t); surf.flush()
     return buf[:, :, :3].copy()  # BGR

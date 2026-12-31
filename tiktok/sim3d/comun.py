@@ -100,14 +100,18 @@ def camara(f, pos, tgt):
     co.keyframe_insert('location', frame=f); co.keyframe_insert('rotation_quaternion', frame=f)
     d = (pos - tgt).length
     cam.clip_start = 0.1 if d < 300 else 2.0; cam.keyframe_insert('clip_start', frame=f)
+SKY = [None]; SKY_K = [1.0]
 def luz(f, rx, rz, e=4.5, col=(1, 0.97, 0.92)):
+    if SKY[0] is not None:
+        SKY[0].sun_elevation = math.radians(max(1, 90 - rx)); SKY[0].sun_rotation = math.radians(rz - 180)
+        SKY[0].keyframe_insert('sun_elevation', frame=f); SKY[0].keyframe_insert('sun_rotation', frame=f)
     so.rotation_euler = (math.radians(rx), 0, math.radians(rz)); so.keyframe_insert('rotation_euler', frame=f)
     sun.energy = e; sun.keyframe_insert('energy', frame=f); sun.color = col; sun.keyframe_insert('color', frame=f)
 def cielo(f, espacio=0.0, s=1.0, plano=0.0, col=(0.02, 0.02, 0.03)):
     fac.default_value = espacio; fac.keyframe_insert('default_value', frame=f)
     facC.default_value = plano; facC.keyframe_insert('default_value', frame=f)
     colC.default_value = (*col, 1); colC.keyframe_insert('default_value', frame=f)
-    strn.default_value = s; strn.keyframe_insert('default_value', frame=f)
+    strn.default_value = s * SKY_K[0]; strn.keyframe_insert('default_value', frame=f)
 def lerp(a, b, x): return a + (b - a) * x
 def ss(x): x = max(0, min(1, x)); return x * x * (3 - 2 * x)
 def vis(o, f, on):
@@ -144,12 +148,22 @@ def finalizar(extra_ids=()):
         for k, v in [('taa_render_samples', 10), ('use_shadows', True), ('use_raytracing', False), ('shadow_resolution_scale', 0.5)]:
             try: setattr(ee, k, v)
             except Exception: pass
+        if P.get('real'): r_render(P['real'].get('muestras', 24))
         im = sc.render.image_settings
         try: im.media_type = 'VIDEO'
         except Exception: pass
         im.file_format = 'FFMPEG'
         sc.render.ffmpeg.format = 'MPEG4'; sc.render.ffmpeg.codec = 'H264'
         sc.render.ffmpeg.constant_rate_factor = 'HIGH'; sc.render.ffmpeg.ffmpeg_preset = 'GOOD'
-        sc.render.filepath = OUT
-        bpy.ops.render.render(animation=True)
+        if P.get('stills'):
+            try: im.media_type = 'IMAGE'
+            except Exception: pass
+            im.file_format = 'JPEG'; im.quality = 92
+            import time
+            for fr in P['stills']:
+                sc.frame_set(fr); sc.render.filepath = OUT + '%04d.jpg' % fr
+                t0 = time.time(); bpy.ops.render.render(write_still=True); print('TIEMPO', fr, round(time.time() - t0, 2))
+        else:
+            sc.render.filepath = OUT
+            bpy.ops.render.render(animation=True)
     print('LISTO_RENDER')

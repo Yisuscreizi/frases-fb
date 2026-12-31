@@ -13,3 +13,11 @@ NUNCA subir voz_eduardo.wav.
 - Niebla/vapor con esferas transparentes se ve como bolas grises en Eevee: no usar.
 - Para arreglar partes: params con f_ini/f_fin, render del rango y kit/empalmar.py base.mp4 out.mp4 parche.mp4:f0.
 - Si la voz de Chatterbox se salta frases (alineación <90%), volver a grabar ese texto.
+
+## Capas de realismo (31-dic) — realismo.py
+Activar con "real": {"muestras": 16} en params (y "real": true en escena.json para el posproceso de sobre.py).
+1 r_detalle_geom (bisel)  2 r_pbr (rugosidad/suciedad/micro relieve)  3 r_cielo_fisico (cielo MULTIPLE_SCATTERING, fuerza 0.07)
+4 r_render (raytracing + GI rápida)  5 r_nubes_vol (volumen)  6 r_oceano (modificador Ocean, sin espuma)
+7 r_camara_cine (motion blur, DOF, vibración)  8 post_real en sobre.py/post.py (bloom, aberración, viñeta, grano).
+Costo: ~2.8 s/cuadro en la RTX 3060 (un video de 70 s ≈ 1.6 h). "stills": [frames] en params renderiza fotos de prueba.
+No usar neblina en el mundo (en Cycles pone todo negro): r_neblina usa una caja.

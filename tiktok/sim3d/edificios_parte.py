@@ -1,6 +1,9 @@
 
 # ================= ESCENA: lo más alto que hemos construido =================
 random.seed(9)
+if REAL:
+    r_cielo_fisico(fuerza=1.0)
+    r_neblina(0.00004, (0.78, 0.84, 0.95), centro=(1200, 2000, 0))
 from mathutils import noise as mnoise
 # Suelo ciudad + edificios en fila (x), todos en el plano z=0, escala real (1 BU = 1 m)
 suelo = prim(bpy.ops.mesh.primitive_plane_add, mat_terreno(), None, (0, 0, -0.05), sca=(30000, 30000, 1), size=2, sm=False)
@@ -150,4 +153,9 @@ for nombre, f0, f1_ in SEG:
         else:
             luz(f, 50, -40, 4.0); cielo(f, 0, 1.0)
 suelo.visible_shadow = False
+if REAL:
+    r_detalle_geom([o for o in bpy.data.objects if o.type == 'MESH' and o.name not in ('EVEREST',)], 0.01)
+    r_pbr()
+    r_nubes_vol((1200, 4000, 1600), (9000, 7000, 500), dens=0.05, escala=2.5, cobertura=0.55)
+    r_camara_cine(None, temblor=0.25)
 finalizar()
